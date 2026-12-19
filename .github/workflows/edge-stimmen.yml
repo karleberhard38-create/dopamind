@@ -1,0 +1,29 @@
+name: Edge-Stimmen Hörprobe (kostenlos, nur Test)
+
+on:
+  push:
+    branches: [piper-test]
+    paths: [tools/edge_proben.py, .github/workflows/edge-stimmen.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  edge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts
+      - run: python tools/edge_proben.py
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "dopamind-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add video/stimmen/edge
+          git diff --cached --quiet || git commit -m "Edge-Stimmen Hörprobe"
+          git pull --rebase -q || true
+          git push
