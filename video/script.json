@@ -1,0 +1,103 @@
+{
+ "deck": "himmel",
+ "scenes": [
+  {
+   "tag": "Wissenschaft",
+   "lines": [
+    {
+     "text": "Schau mal nach oben."
+    },
+    {
+     "text": "Da oben ist nur Luft. Kein Dach, keine Farbe."
+    },
+    {
+     "text": "Und trotzdem ist der Himmel *blau*."
+    },
+    {
+     "text": "Wie kann das sein?"
+    }
+   ]
+  },
+  {
+   "tag": "Streuung",
+   "lines": [
+    {
+     "text": "Sonnenlicht rast durch die Luft."
+    },
+    {
+     "text": "Dabei prallt es an winzigen Luftteilchen ab."
+    },
+    {
+     "text": "Und fliegt in *alle Richtungen* weiter."
+    },
+    {
+     "text": "Das nennt man *Rayleigh-Streuung*.",
+     "say": "Das nennt man Rehli-Streuung."
+    }
+   ]
+  },
+  {
+   "tag": "Wellen",
+   "lines": [
+    {
+     "text": "Sonnenlicht ist ein Mix aus allen Farben."
+    },
+    {
+     "text": "Und jede Farbe ist eine Welle."
+    },
+    {
+     "text": "Rot hat *lange*, gemütliche Wellen."
+    },
+    {
+     "text": "Blau hat *kurze*, schnelle Wellen."
+    },
+    {
+     "text": "Und genau die kurzen werden viel stärker gestreut."
+    },
+    {
+     "text": "Deshalb kommt Blau von überall am Himmel zu dir."
+    }
+   ]
+  },
+  {
+   "tag": "Dein Auge",
+   "lines": [
+    {
+     "text": "Moment mal."
+    },
+    {
+     "text": "Violett hat noch kürzere Wellen. Warum ist der Himmel dann nicht lila?"
+    },
+    {
+     "text": "Erstens: Im Sonnenlicht steckt *weniger Violett* als Blau."
+    },
+    {
+     "text": "Zweitens: Deine Augen sehen *Blau viel besser*."
+    },
+    {
+     "text": "Also gewinnt Blau."
+    }
+   ]
+  },
+  {
+   "tag": "Sonnenuntergang",
+   "lines": [
+    {
+     "text": "Und abends?"
+    },
+    {
+     "text": "Dann steht die Sonne tief. Ihr Licht muss einen *viel längeren Weg* durch die Luft."
+    },
+    {
+     "text": "Unterwegs wird fast das ganze Blau weggestreut."
+    },
+    {
+     "text": "Übrig bleiben *Rot und Orange*."
+    },
+    {
+     "text": "Achte beim nächsten Sonnenuntergang mal drauf."
+    }
+   ]
+  }
+ ]
+}

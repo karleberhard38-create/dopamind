@@ -1,0 +1,37 @@
+name: Stimmen erzeugen (Piper, kostenlos)
+
+on:
+  push:
+    branches: [piper-test]
+    paths: [video/script.json, tools/vertonen.py, .github/workflows/stimmen.yml]
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "proben = ein Satz pro Stimme zum Vergleichen. deck = ganzes Video-Deck vertonen"
+        type: choice
+        options: [proben, deck]
+        default: proben
+
+permissions:
+  contents: write
+
+jobs:
+  stimmen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install piper-tts
+      - name: Vertonen
+        run: python tools/vertonen.py ${{ (github.event.inputs.modus == 'deck') && '' || '--proben' }}
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "dopamind-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add video/stimmen
+          git diff --cached --quiet || git commit -m "Stimmen erzeugt (Piper)"
+          git push

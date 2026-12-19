@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Warum ist der Himmel blau? · Dopamind Video</title>
+<meta name="claude:search" content="Ein vertontes Lern-Video im Hochformat zur Frage, warum der Himmel blau ist. Animierte Szenen zu Lichtstreuung, Wellenlängen, Auge und Sonnenuntergang laufen mit Sprecherstimme und großen Untertiteln, dazwischen zwei Quizfragen. Wirkt wie ein TikTok- oder Story-Clip mit Tippsteuerung.">
+<style>@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+<style>
+:root{--fg:#fff;--brand:#a78bfa;--ok:#4ade80;--bad:#f87171;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#000;color:var(--fg);font-family:var(--font);overflow:hidden}
+body{display:flex;align-items:center;justify-content:center}
+#app{position:relative;width:min(460px,100%);height:min(100%,900px);overflow:hidden;background:#000}
+@media(min-width:600px){#app{border-radius:26px;box-shadow:0 0 80px #000}}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#bars{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));left:12px;right:12px;display:flex;gap:4px;z-index:5}
+#bars i{flex:1;height:3px;border-radius:2px;background:#ffffff40;overflow:hidden}
+#bars i b{display:block;height:100%;width:0;background:#fff;transition:width .3s linear}
+#top{position:absolute;top:calc(22px + env(safe-area-inset-top,0px));left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;z-index:5;font-size:13px;font-weight:700}
+#top .lg{letter-spacing:-.02em}#top .lg span{color:var(--brand)}
+#top button{border:0;background:#0005;color:#fff;border-radius:20px;padding:6px 12px;font:600 13px var(--font);cursor:pointer;backdrop-filter:blur(8px)}
+#tag{position:absolute;top:calc(58px + env(safe-area-inset-top,0px));left:16px;z-index:5;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:#0004;border:1px solid #fff6;padding:4px 10px;border-radius:20px;backdrop-filter:blur(6px)}
+#cap{position:absolute;left:18px;right:18px;bottom:calc(96px + env(safe-area-inset-bottom,0px));z-index:5;text-align:center;font-size:clamp(22px,6.4vw,29px);line-height:1.25;font-weight:800;letter-spacing:-.01em;text-shadow:0 2px 3px #000c,0 0 22px #000a;min-height:3em;display:flex;align-items:flex-end;justify-content:center}
+#cap span{display:inline-block;animation:pop .32s cubic-bezier(.3,1.5,.6,1)}
+#cap em{font-style:normal;color:#ffe066}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+#hint{position:absolute;bottom:calc(40px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:12px;color:#ffffffa0;z-index:5}
+#paused{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:70px;z-index:6;pointer-events:none;opacity:0;transition:opacity .2s;text-shadow:0 0 30px #000}
+#paused.on{opacity:.9}
+.ov{position:absolute;inset:0;z-index:10;display:flex;flex-direction:column;justify-content:center;padding:28px 24px;background:radial-gradient(circle at 50% 30%,#2b1d5c,#07070d 75%)}
+.ov h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin-bottom:10px}
+.ov p{color:#ffffffb8;line-height:1.5;font-size:15px}
+.big{margin-top:26px;border:0;border-radius:18px;padding:17px;font:800 18px var(--font);background:var(--brand);color:#160a33;cursor:pointer;width:100%}
+.big.sec{background:#ffffff1a;color:#fff;margin-top:10px}
+.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);border:1px solid var(--brand);border-radius:20px;padding:4px 11px;margin-bottom:16px;align-self:flex-start}
+#quiz{background:#000000c0;backdrop-filter:blur(10px);justify-content:flex-end;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+#quiz h2{font-size:23px;line-height:1.3;margin-bottom:18px}
+#quiz .opt{display:block;width:100%;text-align:left;border:2px solid #ffffff30;background:#ffffff12;color:#fff;border-radius:16px;padding:15px 16px;margin-top:10px;font:600 16px/1.35 var(--font);cursor:pointer}
+#quiz .opt.ok{border-color:var(--ok);background:#4ade8030}
+#quiz .opt.bad{border-color:var(--bad);background:#f8717130}
+#quiz .fb{min-height:26px;margin-top:14px;font-weight:700;font-size:16px}
+.src a{display:block;color:#c4b5fd;font-size:13px;margin-top:6px;text-decoration:none}
+#voice{font-size:12px;color:#ffffff80;margin-top:14px}
+#voice select{margin-top:6px;width:100%;background:#ffffff14;color:#fff;border:1px solid #ffffff30;border-radius:10px;padding:8px;font:500 13px var(--font)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="app">
+  <canvas id="cv"></canvas>
+  <div id="bars"></div>
+  <div id="top"><div class="lg">dopa<span>mind</span></div><button id="mute" aria-label="Ton an oder aus">🔊 Ton</button></div>
+  <div id="tag">Wissenschaft</div>
+  <div id="cap" aria-live="polite"></div>
+  <div id="hint">Tippen: Pause · rechts: weiter · links: zurück</div>
+  <div id="paused">⏸</div>
+
+  <div class="ov" id="start">
+    <span class="chip">Video-Deck · ca. 1 Minute · Ton an 🔊</span>
+    <h1>Warum ist der Himmel blau?</h1>
+    <p>Lehn dich zurück, hör zu und schau hin. Zwischendurch kommt eine kurze Frage.</p>
+    <button class="big" id="play">▶ Abspielen</button>
+    <div id="voice">Gesprochen von Karl</div>
+  </div>
+
+  <div class="ov" id="quiz" hidden>
+    <span class="chip">Kurzfrage</span>
+    <h2 id="qq"></h2>
+    <div id="qo"></div>
+    <div class="fb" id="qf"></div>
+  </div>
+
+  <div class="ov" id="end" hidden>
+    <span class="chip">Deck geschafft 🎉</span>
+    <h1>Jetzt weißt du, warum der Himmel blau ist.</h1>
+    <p id="score"></p>
+    <button class="big" id="again">↺ Nochmal ansehen</button>
+    <div class="src" style="margin-top:26px"><p style="font-size:12px;color:#ffffff80">Quellen</p>
+      <a href="https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue" target="_blank" rel="noopener">NOAA NESDIS: Why is the sky blue?</a>
+      <a href="https://www.weather.gov/fgz/SkyBlue" target="_blank" rel="noopener">National Weather Service: Why the Sky is Blue</a>
+      <a href="https://hyperphysics.gsu.edu/hbase/atmos/blusky.html" target="_blank" rel="noopener">HyperPhysics: Blue Sky and Rayleigh Scattering</a>
+    </div>
+  </div>
+</div>
+
+<script>
+// ---------- Drehbuch ----------
+// Jede Szene: Bild (draw) + Sätze. Sätze werden gesprochen und als Untertitel gezeigt.
+// *Wort* wird im Untertitel gelb hervorgehoben.
+const SCENES=[
+ {tag:'Wissenschaft',draw:'sky',t0:0,t1:7.54,at:[0.05, 1.13, 4.76, 6.11],lines:[
+  'Schau mal nach oben.',
+  'Da oben ist nur Luft. Kein Dach, keine Farbe.',
+  'Und trotzdem ist der Himmel *blau*.',
+  'Wie kann das sein?']},
+ {tag:'Streuung',draw:'scatter',t0:0,t1:9.28,at:[0.05, 1.72, 4.05, 7.04],lines:[
+  'Sonnenlicht rast durch die Luft.',
+  'Dabei prallt es an winzigen Luftteilchen ab.',
+  'Und fliegt in *alle Richtungen* weiter.',
+  'Das nennt man *Rayleigh-Streuung*.']},
+ {quiz:1},
+ {tag:'Wellen',draw:'waves',t0:0,t1:14.23,at:[0.05, 2.05, 4.35, 6.47, 7.83, 10.69],lines:[
+  'Sonnenlicht ist ein Mix aus allen Farben.',
+  'Und jede Farbe ist eine Welle.',
+  'Rot hat *lange*, gemütliche Wellen.',
+  'Blau hat *kurze*, schnelle Wellen.',
+  'Und genau die kurzen werden viel stärker gestreut.',
+  'Deshalb kommt Blau von überall am Himmel zu dir.']},
+ {tag:'Dein Auge',draw:'eye',t0:0,t1:13.69,at:[0.05, 0.77, 5.19, 8.72, 12.27],lines:[
+  'Moment mal.',
+  'Violett hat noch kürzere Wellen. Warum ist der Himmel dann nicht lila?',
+  'Erstens: Im Sonnenlicht steckt *weniger Violett* als Blau.',
+  'Zweitens: Deine Augen sehen *Blau viel besser*.',
+  'Also gewinnt Blau.']},
+ {tag:'Sonnenuntergang',draw:'sunset',t0:0,t1:12.4,at:[0.05, 0.99, 5.81, 8.01, 10.16],lines:[
+  'Und abends?',
+  'Dann steht die Sonne tief. Ihr Licht muss einen *viel längeren Weg* durch die Luft.',
+  'Unterwegs wird fast das ganze Blau weggestreut.',
+  'Übrig bleiben *Rot und Orange*.',
+  'Achte beim nächsten Sonnenuntergang mal drauf.']},
+ {quiz:4},
+];
+const QUIZ=[
+ ["Woher kommt das Blau des Himmels?","Von gestreutem Sonnenlicht in der Luft","Von einem blauen Gas hoch oben in der Luft","Von der Spiegelung der Meere auf der Erde"],
+ ["Was passiert mit dem Sonnenlicht in der Luft?","Es prallt an Luftteilchen ab und streut in alle Richtungen","Es wird von der Luft komplett aufgesaugt","Es wird wie durch Glas blau eingefärbt"],
+ ["Warum sehen wir mehr Blau als Rot?","Blaues Licht hat kürzere Wellen und wird stärker gestreut","Blau ist die hellste Farbe im Sonnenlicht","Rotes Licht wird in der Luft fast ganz verschluckt"],
+ ["Warum ist der Himmel blau und nicht violett?","Unsere Augen sehen Blau besser, und es gibt mehr Blau im Sonnenlicht","Violett wird in der Luft überhaupt nicht gestreut","Violett gibt es nur nachts"],
+ ["Warum wird der Himmel abends rot?","Das Licht muss weiter durch die Luft, Blau wird dabei weggestreut","Die Sonne wird abends kälter und leuchtet rot","Abends ist mehr rotes Gas in der Luft"],
+];
+const nScenes=SCENES.filter(s=>!s.quiz).length;
+
+// ---------- Stimme: Karls Aufnahme ----------
+// Ein einziger Player (auf dem iPhone reicht dann ein Tipp zum Freischalten), Quelle wechselt pro Szene
+let n=0;SCENES.forEach(x=>{if(!x.quiz)x.src='voice'+(++n)+'.mp3'});
+const audio=new Audio(SCENES[0].src);audio.preload='auto';let muted=false,tok=0;
+function stopSpeech(){tok++;audio.pause()}
+// Spielt eine Szene aus der Aufnahme ab und blendet die Untertitel passend ein.
+function playScene(s,my,onLine){
+  return new Promise(res=>{
+    let last=-1,done=false;
+    const fin=()=>{if(done)return;done=true;audio.pause();res()};
+    audio.pause();if(!audio.src.endsWith(s.src))audio.src=s.src;audio.muted=muted;try{audio.currentTime=0}catch(e){}
+    const p=audio.play();if(p&&p.catch)p.catch(()=>{});
+    const startWall=performance.now();
+    (function tick(){
+      if(done)return;if(my!==tok){done=true;return}
+      // Falls der Ton nicht startet (z. B. blockiert), läuft die Zeit trotzdem weiter
+      const now=(audio.paused&&!paused&&performance.now()-startWall>1500)?s.t0+(performance.now()-startWall)/1000:audio.currentTime;
+      let k=0;for(let j=0;j<s.at.length;j++)if(now>=s.at[j])k=j;
+      if(k!==last){last=k;onLine(k)}
+      setBars(sceneIdx,Math.min(1,(now-s.t0)/(s.t1-s.t0)));
+      if(now>=s.t1||audio.ended)return fin();
+      requestAnimationFrame(tick);
+    })();
+  });
+}
+// ---------- Ablauf ----------
+const $=id=>document.getElementById(id);
+const cap=$('cap');
+let step=0,running=false,paused=false,scoreOk=0,scoreN=0,sceneIdx=0,sceneT0=0,curDraw='sky';
+$('bars').innerHTML=Array.from({length:nScenes},()=>'<i><b></b></i>').join('');
+const bars=[...document.querySelectorAll('#bars b')];
+
+function setBars(si,frac){bars.forEach((b,i)=>b.style.width=(i<si?100:i===si?Math.round(frac*100):0)+'%')}
+function showCap(t){cap.innerHTML='<span>'+t.replace(/[<&]/g,'').replace(/\*(.+?)\*/g,'<em>$1</em>')+'</span>'}
+const waitWhilePaused=()=>new Promise(r=>{const c=()=>paused?setTimeout(c,150):r();c()});
+
+async function run(from){
+  const my=++tok;step=from;running=true;
+  while(step<SCENES.length){
+    const s=SCENES[step];
+    if(s.quiz!==undefined){await quiz(QUIZ[s.quiz],my);if(my!==tok)return;step++;continue}
+    sceneIdx=SCENES.slice(0,step).filter(x=>!x.quiz).length;
+    curDraw=s.draw;sceneT0=performance.now();$('tag').textContent=s.tag;
+    await waitWhilePaused();if(my!==tok)return;
+    await playScene(s,my,k=>showCap(s.lines[k]));if(my!==tok)return;
+    setBars(sceneIdx,1);await new Promise(r=>setTimeout(r,350));if(my!==tok)return;
+    step++;
+  }
+  running=false;finish();
+}
+function quiz(q,my){
+  return new Promise(res=>{
+    const ov=$('quiz');ov.hidden=false;$('qq').textContent=q[0];$('qf').textContent='';
+    const opts=q.slice(1).map((t,i)=>({t,ok:i===0})).sort(()=>Math.random()-.5);
+    $('qo').innerHTML=opts.map((o,i)=>`<button class="opt" data-i="${i}">${o.t}</button>`).join('');
+    let done=false;
+    $('qo').onclick=async e=>{
+      const b=e.target.closest('.opt');if(!b||done)return;done=true;
+      const o=opts[+b.dataset.i];scoreN++;if(o.ok)scoreOk++;
+      [...$('qo').children].forEach((x,i)=>{if(opts[i].ok)x.classList.add('ok');else if(x===b)x.classList.add('bad')});
+      const msg=o.ok?'Genau richtig!':'Fast. Richtig ist: '+opts.find(x=>x.ok).t+'.';
+      $('qf').textContent=(o.ok?'✅ ':'💡 ')+msg;
+      await new Promise(r=>setTimeout(r,1800));
+      ov.hidden=true;res();
+    };
+  });
+}
+function finish(){
+  curDraw='sky';$('cap').innerHTML='';
+  $('score').textContent=scoreN?`Kurzfragen: ${scoreOk} von ${scoreN} richtig.`:'';
+  $('end').hidden=false;
+}
+$('play').onclick=()=>{$('start').hidden=true;scoreOk=scoreN=0;run(0)};
+$('again').onclick=()=>{$('end').hidden=true;stopSpeech();scoreOk=scoreN=0;run(0)};
+$('mute').onclick=e=>{e.stopPropagation();muted=!muted;$('mute').textContent=muted?'🔇 Stumm':'🔊 Ton';audio.muted=muted};
+// Tippen: links zurück, rechts weiter, Mitte Pause
+document.getElementById('app').addEventListener('click',e=>{
+  if(!$('start').hidden||!$('end').hidden||!$('quiz').hidden||e.target.closest('button,select,a'))return;
+  const r=e.currentTarget.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;
+  const sceneSteps=SCENES.map((s,i)=>s.quiz===undefined?i:-1).filter(i=>i>=0);
+  if(x>.7){stopSpeech();paused=false;$('paused').classList.remove('on');const nx=SCENES.findIndex((s,i)=>i>step);run(nx<0?SCENES.length:nx)}
+  else if(x<.3){stopSpeech();paused=false;$('paused').classList.remove('on');const pv=sceneSteps.filter(i=>i<step).pop();run(pv===undefined?0:pv)}
+  else{paused=!paused;$('paused').classList.toggle('on',paused);if(paused)audio.pause();else{const p=audio.play();if(p&&p.catch)p.catch(()=>{})}}
+});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const r=$('app').getBoundingClientRect();$('app').dispatchEvent(new MouseEvent('click',{clientX:r.left+r.width*(e.key==='ArrowRight'?.9:.1),bubbles:true}))}});
+
+// ---------- Bilder (Canvas) ----------
+const cv=$('cv'),cx=cv.getContext('2d');let W=0,H=0,DPR=1;
+function fit(){DPR=Math.min(2,window.devicePixelRatio||1);const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0)}
+addEventListener('resize',fit);fit();
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const COLS=['#ff3b30','#ff9500','#ffcc00','#34c759','#0a84ff','#5e5ce6','#bf5af2'];
+let parts=[],mols=[];
+const MP=[[.35,.18],[.62,.12],[.82,.3],[.48,.34],[.7,.46],[.3,.5],[.56,.6],[.86,.62],[.4,.72],[.2,.32],[.68,.78]];
+function initParts(){mols=MP.map(([x,y])=>({x:W*x,y:H*y}));parts=[]}
+function grad(stops){const g=cx.createLinearGradient(0,0,0,H);stops.forEach((c,i)=>g.addColorStop(i/(stops.length-1),c));cx.fillStyle=g;cx.fillRect(0,0,W,H)}
+function sun(x,y,r,col,glow){const g=cx.createRadialGradient(x,y,r*.2,x,y,r*glow);g.addColorStop(0,col);g.addColorStop(.35,col+'aa');g.addColorStop(1,col+'00');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,r*glow,0,7);cx.fill();cx.fillStyle='#fffbe6';cx.beginPath();cx.arc(x,y,r,0,7);cx.fill()}
+function cloud(x,y,s,a){cx.fillStyle=`rgba(255,255,255,${a})`;[[0,0,1],[.8,-.3,.8],[1.6,0,.9],[.8,.25,.9]].forEach(([dx,dy,r])=>{cx.beginPath();cx.arc(x+dx*s,y+dy*s,r*s,0,7);cx.fill()})}
+function label(t,x,y,col,size){cx.font=`800 ${size||16}px ${getComputedStyle(document.body).fontFamily}`;cx.fillStyle=col||'#fff';cx.textAlign='center';cx.shadowColor='#0008';cx.shadowBlur=8;cx.fillText(t,x,y);cx.shadowBlur=0}
+let lastScene='';
+const DRAW={
+ sky(t){grad(['#0b4fb3','#2f86e8','#8fd0ff']);sun(W*.74,H*.2,34,'#fff3b0',4);
+   for(let i=0;i<4;i++)cloud(((t*0.012*(i+1)+i*W*.4)%(W+200))-120,H*(.32+i*.09),26+i*6,.75-i*.12);
+   label('?',W*.5,H*.5+Math.sin(t/400)*8,'#ffffffcc',110)},
+ scatter(t){grad(['#06143a','#0d2f6e','#1d5fb8']);sun(-10,H*.25,46,'#fff1a8',3.4);
+   if(parts.length<170)for(let k=0;k<3;k++){const c=COLS[Math.floor(Math.random()*7)];parts.push({x:20,y:H*.25+rnd(-30,30),vx:rnd(2.4,3.2),vy:rnd(-.25,.45),c,blue:COLS.indexOf(c)>=4,hit:false})}
+   mols.forEach(m=>{cx.fillStyle='#ffffff30';cx.beginPath();cx.arc(m.x,m.y,9,0,7);cx.fill();cx.strokeStyle='#ffffff70';cx.lineWidth=1.5;cx.stroke()});
+   parts.forEach(p=>{if(!p.hit)for(const m of mols){if(Math.hypot(p.x-m.x,p.y-m.y)<16){if(Math.random()<(p.blue?.9:.12)){const a=rnd(0,6.28),v=rnd(1.8,3);p.vx=Math.cos(a)*v;p.vy=Math.sin(a)*v;p.hit=true}break}}
+     p.x+=p.vx;p.y+=p.vy;cx.fillStyle=p.c;cx.shadowColor=p.c;cx.shadowBlur=8;cx.beginPath();cx.arc(p.x,p.y,p.hit?3.6:2.6,0,7);cx.fill()});
+   cx.shadowBlur=0;parts=parts.filter(p=>p.x>-20&&p.x<W+20&&p.y>-20&&p.y<H+20)},
+ waves(t){grad(['#0a0f2e','#141b4d','#0a0f2e']);
+   const wave=(y,len,col,amp,lab)=>{cx.strokeStyle=col;cx.lineWidth=5;cx.shadowColor=col;cx.shadowBlur=14;cx.beginPath();for(let x=0;x<=W;x+=3){const yy=y+Math.sin((x/len)*6.283-t/260)*amp;x?cx.lineTo(x,yy):cx.moveTo(x,yy)}cx.stroke();cx.shadowBlur=0;label(lab,W*.5,y-amp-18,col,17)};
+   wave(H*.28,170,'#ff453a',26,'Rot: lange Welle');
+   wave(H*.52,58,'#0a84ff',26,'Blau: kurze Welle');
+   const k=(t/1400)%1;for(let i=0;i<6;i++){const a=i*1.047+t/1500,r=30+k*90;cx.fillStyle=`rgba(80,160,255,${1-k})`;cx.beginPath();cx.arc(W*.5+Math.cos(a)*r,H*.66+Math.sin(a)*r*.5,4,0,7);cx.fill()}},
+ eye(t){grad(['#120b2e','#1e1452','#120b2e']);
+   const cxm=W*.5,cy=H*.28,ew=Math.min(W*.36,150),blink=Math.abs(Math.sin(t/1700))>.985?.1:1;
+   cx.fillStyle='#fff';cx.beginPath();cx.ellipse(cxm,cy,ew,ew*.5*blink,0,0,7);cx.fill();
+   const ir=cx.createRadialGradient(cxm,cy,4,cxm,cy,ew*.42);ir.addColorStop(0,'#0b1b3f');ir.addColorStop(.35,'#1f6feb');ir.addColorStop(1,'#0a3c91');
+   cx.fillStyle=ir;cx.beginPath();cx.arc(cxm,cy,ew*.42*Math.min(1,blink*1.5),0,7);cx.fill();cx.fillStyle='#000';cx.beginPath();cx.arc(cxm,cy,ew*.16*blink,0,7);cx.fill();
+   const base=H*.66,bw=Math.min(70,W*.17),grow=Math.min(1,(performance.now()-sceneT0)/2500);
+   [['Violett',.35,'#bf5af2'],['Blau',1,'#0a84ff']].forEach(([n,h,c],i)=>{const x=W*.5+(i?1:-1)*bw*.9,hh=H*.2*h*grow;cx.fillStyle=c;cx.shadowColor=c;cx.shadowBlur=16;cx.fillRect(x-bw/2,base-hh,bw,hh);cx.shadowBlur=0;label(n,x,base+24,'#fff',15)});
+   label('so viel siehst du',W*.5,base-H*.2-22,'#ffffffb0',14)},
+ sunset(t){grad(['#14123a','#5b2a86','#e0567a','#ff9a3c','#ffd27a']);
+   const sy=H*.6+Math.sin(t/3000)*6;sun(W*.5,sy,44,'#ff7a2f',3.2);
+   cx.fillStyle='#1a0f24';cx.beginPath();cx.moveTo(0,H*.62);for(let x=0;x<=W;x+=20)cx.lineTo(x,H*.62+Math.sin(x/60)*8+10);cx.lineTo(W,H);cx.lineTo(0,H);cx.fill();
+   cx.strokeStyle='#ffffffaa';cx.lineWidth=2;cx.setLineDash([8,8]);cx.lineDashOffset=-t/40;cx.beginPath();cx.moveTo(W*.5,sy);cx.quadraticCurveTo(W*.28,H*.44,W*.08,H*.6);cx.stroke();cx.font='28px sans-serif';cx.fillText('🧍',W*.08,H*.6);cx.setLineDash([]);
+   label('langer Weg durch die Luft',W*.5,H*.36,'#fff',15)},
+};
+function loop(t){if(curDraw!==lastScene){lastScene=curDraw;initParts()}
+  if(!paused)(DRAW[curDraw]||DRAW.sky)(t);requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
