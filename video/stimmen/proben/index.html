@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stimmenprobe · Dopamind</title>
+<meta name="claude:search" content="Eine Hörprobe mit sieben kostenlosen deutschen Computerstimmen für die Lern-App Dopamind. Jede Stimme spricht denselben Satz über den blauen Himmel, man tippt auf eine Nummer und hört sie, normal oder etwas schneller. Dient zur Auswahl der Sprecherstimme für Lernvideos.">
+<style>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--ink:#fff;--brand:#a78bfa;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{font:16px/1.5 var(--font);color:var(--ink);background:linear-gradient(#0b4fb3,#2f86e8 45%,#8fd0ff);min-height:100vh}
+main{max-width:520px;margin:0 auto;padding:28px 16px 40px}
+h1{font-size:32px;line-height:1.1;letter-spacing:-.02em;text-shadow:0 2px 12px #0004}
+.lead{margin-top:8px;color:#ffffffd9}
+.cap{margin:20px 0 6px;font-weight:800;font-size:21px;line-height:1.3;text-shadow:0 2px 3px #0008;min-height:2.6em}
+.tempo{display:flex;gap:8px;margin:14px 0 6px}
+.tempo button{flex:1;border:0;border-radius:12px;padding:11px;font:700 15px var(--font);background:#ffffff26;color:#fff;cursor:pointer}
+.tempo button.on{background:#fff;color:#0b3c86}
+ol{list-style:none;padding:0;display:grid;gap:10px;margin-top:12px}
+li button{width:100%;display:flex;align-items:center;gap:14px;text-align:left;border:0;border-radius:18px;padding:14px 16px;background:#0a2a5ccc;color:#fff;cursor:pointer;backdrop-filter:blur(8px);font:inherit;min-height:64px}
+li button.on{outline:3px solid #ffe066}
+.nr{flex:none;width:40px;height:40px;border-radius:50%;background:var(--brand);color:#160a33;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+.nm{font-weight:800;font-size:17px}.nm small{display:block;font-weight:500;font-size:13px;color:#ffffffb0}
+.pl{margin-left:auto;font-size:22px}
+.note{margin-top:22px;font-size:13px;color:#0b2a55}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Welche Stimme soll erklären?</h1>
+  <p class="lead">Sieben kostenlose deutsche Stimmen, alle mit demselben Satz. Tipp auf eine Nummer.</p>
+  <div class="tempo"><button id="t1" class="on">Normal</button><button id="t2">Etwas schneller</button></div>
+  <p class="cap" id="cap" aria-live="polite"></p>
+  <ol id="list"></ol>
+  <p class="note">Erzeugt mit Piper auf GitHub, ohne Kosten. Qualität laut Hersteller: hoch, mittel oder niedrig.</p>
+</main>
+<script>
+{
+const TEXT='Schau mal nach oben. Da oben ist nur Luft, und trotzdem ist der Himmel blau. Wie kann das sein?';
+const V=[
+ ['thorsten-high','Thorsten','männlich · Qualität hoch'],
+ ['thorsten-medium','Thorsten','männlich · Qualität mittel'],
+ ['kerstin','Kerstin','weiblich · Qualität niedrig'],
+ ['ramona','Ramona','weiblich · Qualität niedrig'],
+ ['eva','Eva','weiblich · Qualität sehr niedrig'],
+ ['karlsson','Karlsson','männlich · Qualität niedrig'],
+ ['pavoque','Pavoque','männlich · Qualität niedrig'],
+];
+const list=document.getElementById('list'),cap=document.getElementById('cap');
+list.innerHTML=V.map(([id,n,d],i)=>`<li><button data-i="${i}"><span class="nr">${i+1}</span><span class="nm">${n}<small>${d}</small></span><span class="pl">▶</span></button></li>`).join('');
+const audio=new Audio();let fast=false,cur=-1;
+function play(i){
+  const [id]=V[i];audio.pause();audio.src=id+(fast?'-schnell':'')+'.mp3';
+  const p=audio.play();if(p&&p.catch)p.catch(()=>{});cur=i;cap.textContent=TEXT;
+  list.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',j===i);b.querySelector('.pl').textContent=j===i?'🔊':'▶'});
+}
+list.addEventListener('click',e=>{const b=e.target.closest('button');if(b)play(+b.dataset.i)});
+audio.onended=()=>{list.querySelectorAll('.pl').forEach(x=>x.textContent='▶')};
+const t1=document.getElementById('t1'),t2=document.getElementById('t2');
+t1.onclick=()=>{fast=false;t1.classList.add('on');t2.classList.remove('on');if(cur>=0)play(cur)};
+t2.onclick=()=>{fast=true;t2.classList.add('on');t1.classList.remove('on');if(cur>=0)play(cur)};
+}
+</script>
+</body>
+</html>
