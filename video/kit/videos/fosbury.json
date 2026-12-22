@@ -113,5 +113,54 @@
    "t": "Wikipedia: Dick Fosbury",
    "u": "https://en.wikipedia.org/wiki/Dick_Fosbury"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/fosbury-v0.mp3",
+   "at": [
+    0,
+    5.23,
+    10.93
+   ],
+   "t1": 14.4
+  },
+  {
+   "src": "audio/fosbury-v1.mp3",
+   "at": [
+    0,
+    2.55,
+    6.09,
+    11.8
+   ],
+   "t1": 13.6
+  },
+  {
+   "src": "audio/fosbury-v2.mp3",
+   "at": [
+    0,
+    3.99,
+    7.87
+   ],
+   "t1": 12.1
+  },
+  {
+   "src": "audio/fosbury-v3.mp3",
+   "at": [
+    0,
+    1.89,
+    8.01
+   ],
+   "t1": 10.67
+  },
+  {
+   "src": "audio/fosbury-v4.mp3",
+   "at": [
+    0,
+    3.04,
+    5.47
+   ],
+   "t1": 9.29
+  }
+ ],
+ "voiceName": "Gemini TTS · Bodi"
 }
