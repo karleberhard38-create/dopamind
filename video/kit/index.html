@@ -82,6 +82,29 @@ function bg(pal,t){const g=X.createLinearGradient(0,0,W*.3,H);g.addColorStop(0,p
 function rr(x,y,w,h,r){X.beginPath();X.roundRect?X.roundRect(x,y,w,h,r):X.rect(x,y,w,h)}
 const fmt=(v,dec)=>v.toLocaleString('de-DE',{minimumFractionDigits:dec||0,maximumFractionDigits:dec||0});
 
+
+// ---------- Zeichnungen (statt Emojis) ----------
+function coin(x,y,r,col){col=col||'gold';const c=col==='green'?['#7ee2a8','#2f9e63','#1e7a49']:['#ffe27a','#f2b632','#c98a12'];
+  X.fillStyle=c[2];X.beginPath();X.ellipse(x,y+r*.18,r,r*.5,0,0,7);X.fill();
+  X.fillStyle=c[1];X.beginPath();X.ellipse(x,y,r,r*.5,0,0,7);X.fill();
+  X.fillStyle=c[0];X.beginPath();X.ellipse(x,y-r*.04,r*.78,r*.38,0,0,7);X.fill();
+  X.fillStyle=c[2];X.font=`900 ${r*.55}px ${FONT}`;X.textAlign='center';X.textBaseline='middle';X.fillText(col==='green'?'%':'€',x,y-r*.03)}
+function stack(x,base,n,col,r){for(let i=0;i<n;i++)coin(x,base-i*r*.36,r,typeof col==='function'?col(i):col)}
+function note(x,y,w,rot){const h=w*.5;X.save();X.translate(x,y);X.rotate(rot||0);X.fillStyle='#5fbf8a';rr(-w/2,-h/2,w,h,6);X.fill();X.strokeStyle='#2f7d55';X.lineWidth=3;rr(-w/2+6,-h/2+6,w-12,h-12,4);X.stroke();
+  X.fillStyle='#1f5c3d';X.font=`900 ${h*.42}px ${FONT}`;X.textAlign='center';X.textBaseline='middle';X.fillText('100 €',0,1);X.restore()}
+function piggy(cx,cy,s,t){X.save();X.translate(cx,cy);X.scale(s,s);
+  X.fillStyle='#d9739a';[[-50,48],[-15,56],[25,56],[55,48]].forEach(([x,y])=>{rr(x-11,y-12,22,30,7);X.fill()});
+  X.strokeStyle='#d9739a';X.lineWidth=6;X.lineCap='round';X.beginPath();X.moveTo(-92,-5);X.bezierCurveTo(-118,-20,-112,-42,-98,-34);X.stroke();
+  X.fillStyle='#f6a6c1';X.beginPath();X.ellipse(0,0,95,70,0,0,7);X.fill();
+  X.fillStyle='#ef94b4';X.beginPath();X.ellipse(0,26,80,36,0,0,Math.PI);X.fill();
+  X.fillStyle='#ffd0df';X.beginPath();X.ellipse(-22,-30,38,18,-.25,0,7);X.fill();
+  X.fillStyle='#e9849f';X.beginPath();X.moveTo(30,-58);X.lineTo(62,-86);X.lineTo(66,-48);X.closePath();X.fill();
+  X.fillStyle='#f39ab9';X.beginPath();X.ellipse(96,4,22,26,0,0,7);X.fill();X.fillStyle='#b9506f';X.beginPath();X.ellipse(90,0,4,7,0,0,7);X.ellipse(102,0,4,7,0,0,7);X.fill();
+  X.fillStyle='#3a1f2b';X.beginPath();X.arc(56,-18,6,0,7);X.fill();X.fillStyle='#fff';X.beginPath();X.arc(58,-20,2,0,7);X.fill();
+  X.fillStyle='#7a2f4a';rr(-26,-73,52,9,4);X.fill();X.restore()}
+function arrowUp(x,y,h,a){X.globalAlpha=a;X.strokeStyle='#ffe066';X.lineWidth=8;X.lineCap='round';X.beginPath();X.moveTo(x,y);X.lineTo(x,y-h);X.stroke();
+  X.fillStyle='#ffe066';X.beginPath();X.moveTo(x-16,y-h+8);X.lineTo(x,y-h-14);X.lineTo(x+16,y-h+8);X.fill();X.globalAlpha=1}
+
 // ---------- Bausteine ----------
 // Jeder Baustein bekommt: p (Parameter aus dem Drehbuch), S (Szenenzeit in s), li (aktueller Satz), lt (Zeit im Satz)
 const B={
@@ -95,6 +118,28 @@ const B={
      glow(x,y,56,'#ffffff40');X.fillStyle='#0006';X.beginPath();X.arc(x,y,40*a,0,7);X.fill();emo(o.i,x,y,40*a);txt(o.l,x,y+58,15,'#fff',700)});
    const k=(S*.5)%1,ang=-Math.PI/2+k*2*Math.PI;emo('🪙',cx+Math.cos(ang)*R,cy+Math.sin(ang)*R,26);
    if(li>=1){const s=1+.06*Math.sin(S*5);txt('Zinsen auf Zinsen',cx,cy,20*s,'#ffe066')}},
+ piggy(p,S,li,lt){const cx=W*.5,cy=H*.4,slotY=cy-73*.95;
+   const grow=1+(li>=2?.3*ease(lt/2.2):0)+(li>=1?.06:0),bounce=li===0&&lt>.8&&lt<1.2?Math.sin((lt-.8)*Math.PI/.4)*.05:0;
+   if(li>=2)arrowUp(W*.15,H*.56,H*.3*ease(lt/1.6),.9);
+   piggy(cx,cy,(.95+bounce)*grow*Math.min(1,W/420),S);
+   if(li===0&&lt<1){const y=lerp(H*.06,slotY-20,ease(lt/.9));note(cx,y,Math.min(130,W*.3),Math.sin(lt*8)*.15*(1-lt))}
+   if(li>=0&&!(li===0&&lt<1))txt('100 €',cx,cy-110*grow,30,'#fff');
+   if(li>=1){const per=li===1?.65:.35;for(let k=0;k<5;k++){const ph=((li===1?lt:lt+.3)-k*per)%(per*5);if(ph<0||ph>.6)continue;const y=lerp(H*.06,slotY-10,ph/.6);coin(cx+(k%2?12:-12),y,16,'green');X.globalAlpha=1-ph/.6;txt('+ Zins',cx+70,y,15,'#7ee2a8',800,'left');X.globalAlpha=1}}
+   if(li>=2&&lt>1.6){const a=ease((lt-1.6)/.4);txt('?',W*.82,H*.2,90*a,'#ffe066')}},
+ coins(p,S,li,lt){const base=H*.52,r=Math.min(36,W*.085);
+   if(li<2){const years=li===0?1:3,cols=[W*.24,W*.5,W*.76];
+     for(let y=0;y<years;y++){const x=cols[y],app=li===0?1:ease((lt-y*.6)/.5);if(app<=0)continue;
+       const gold=5,green=y===0?1:y===1?2:4;X.globalAlpha=app;
+       stack(x,base,gold,'gold',r);stack(x,base-gold*r*.36,green,'green',r);
+       txt('Jahr '+(y+1),x,base+r*1.3,15,'#ffffffd0',700);X.globalAlpha=1}
+     if(li===0){const ph=Math.min(1,lt/.8);coin(cols[0],lerp(H*.12,base-5*r*.36-r*.36,ease(ph)),r,'green');txt('Zins bleibt drauf',cols[0]+r*1.6,base-7*r*.36,15,'#7ee2a8',800,'left')}
+     if(li===1&&lt>1.6){const a=ease((lt-1.6)/.5);X.globalAlpha=a;txt('Zinsen auf Zinsen',W/2,H*.16,24,'#ffe066');X.globalAlpha=1}
+     return}
+   // Schneeball rollt den Hang hinunter und wird größer
+   const x0=W*.12,y0=H*.18,x1=W*.9,y1=H*.56;X.fillStyle='#dbeeff';X.beginPath();X.moveTo(x0-40,y0+18);X.quadraticCurveTo(W*.5,H*.3,x1+40,y1+22);X.lineTo(x1+40,y1+70);X.quadraticCurveTo(W*.5,H*.36+50,x0-40,y0+60);X.closePath();X.fill();
+   const t=Math.min(1,lt/2.2),x=lerp(x0,x1-40,t),y=lerp(y0,y1,t),R=lerp(10,52,t);
+   X.save();X.translate(x,y+20-R);X.rotate(t*12);X.fillStyle='#fff';X.beginPath();X.arc(0,0,R,0,7);X.fill();X.strokeStyle='#c9dcf0';X.lineWidth=3;X.beginPath();X.arc(0,0,R*.6,0,2);X.stroke();X.restore();
+   txt('Zinseszins',W/2,H*.12,30,'#ffe066')},
  growth(p,S,li,lt){const L=W*.14,R=W*.88,T=H*.17,Bt=H*.55,yr=p.years,val=y=>p.start*Math.pow(1+p.rate,y),maxV=val(yr)*1.08,minV=p.rate<.02?p.start*.995:0;
    const sx=y=>L+(R-L)*y/yr,sy=v=>Bt-(Bt-T)*(v-minV)/(maxV-minV);
    const target=p.steps[Math.min(li,p.steps.length-1)],prev=li?p.steps[Math.min(li-1,p.steps.length-1)]:0,cur=lerp(prev,target,ease(lt/1.1));
@@ -106,7 +151,7 @@ const B={
    X.beginPath();X.moveTo(sx(0),Bt);for(let i=0;i<=steps;i++){const y=cur*i/steps;X.lineTo(sx(y),sy(val(y)))}X.lineTo(sx(cur),Bt);X.closePath();X.fillStyle=g;X.fill();
    X.beginPath();for(let i=0;i<=steps;i++){const y=cur*i/steps;i?X.lineTo(sx(y),sy(val(y))):X.moveTo(sx(y),sy(val(y)))}X.strokeStyle='#4ade80';X.lineWidth=5;X.shadowColor='#4ade80';X.shadowBlur=16;X.stroke();X.shadowBlur=0;
    p.marks.forEach(m=>{if(cur>=m-.01){const x=sx(m),y=sy(val(m));X.fillStyle='#fff';X.beginPath();X.arc(x,y,7,0,7);X.fill();txt(fmt(val(m),p.dec)+' '+p.unit,clamp(x,60,W-60),y-26,20,'#fff')}});
-   const coins=Math.min(14,Math.round(3+cur/yr*11));for(let i=0;i<coins;i++)emo('🪙',W*.5+(i%2?10:-10),H*.66-i*7,26);
+   const nc=Math.min(16,Math.round(3+cur/yr*13));stack(W*.86,H*.66,Math.min(5,nc),'gold',18);if(nc>5)stack(W*.86,H*.66-5*18*.36,nc-5,'green',18);
    txt(fmt(val(cur),p.dec)+' '+p.unit,W/2,H*.12,30,'#ffe066');txt(Math.round(cur)+(Math.round(cur)===1?' Jahr':' Jahre')+' · '+fmt(p.rate*100)+' % Zins',W/2,H*.12+30,14,'#ffffffc0',600)},
  jump(p,S,li,lt){
    // Strichfigur von der Seite. Flop: Kopf und Schultern zuerst über die Latte, Rücken zur Latte, Beine zum Schluss hochgekickt, Landung auf dem Rücken.

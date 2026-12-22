@@ -9,15 +9,8 @@
  ],
  "scenes": [
   {
-   "block": "hook",
-   "p": {
-    "icons": [
-     "💶",
-     "🏦",
-     "⏳"
-    ],
-    "label": "100 €"
-   },
+   "block": "piggy",
+   "p": {},
    "lines": [
     "Stell dir vor, du legst 100 Euro an und rührst sie nie wieder an.",
     "Jedes Jahr kommen Zinsen dazu.",
@@ -25,24 +18,8 @@
    ]
   },
   {
-   "block": "flow",
-   "p": {
-    "loop": true,
-    "nodes": [
-     {
-      "i": "💰",
-      "l": "Dein Geld"
-     },
-     {
-      "i": "➕",
-      "l": "Zinsen"
-     },
-     {
-      "i": "🔁",
-      "l": "bleiben drauf"
-     }
-    ]
-   },
+   "block": "coins",
+   "p": {},
    "lines": [
     "Der Trick: Die Zinsen bleiben einfach auf dem Konto.",
     "Im nächsten Jahr bekommst du Zinsen auf dein Geld *und* auf die alten Zinsen.",
