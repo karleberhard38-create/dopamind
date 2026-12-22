@@ -13,7 +13,8 @@
    "p": {
     "mode": "flop",
     "bar": "Olympia 1968",
-    "crowd": true
+    "crowd": true,
+    "at": 1
    },
    "lines": [
     "Mexiko-Stadt, 1968. Olympia, Hochsprung.",
@@ -73,11 +74,22 @@
    ]
   },
   {
-   "block": "jump",
+   "block": "measure",
    "p": {
-    "mode": "flop",
-    "bar": "2,24 m",
-    "medal": true
+    "v": 2.24,
+    "max": 2.5,
+    "cmp": [
+     {
+      "i": "🚪",
+      "l": "Tür 2,00 m",
+      "v": 2.0
+     },
+     {
+      "i": "🧍",
+      "l": "Mensch 1,80 m",
+      "v": 1.8
+     }
+    ]
    },
    "lines": [
     "In Mexiko schafft er 2,24 Meter.",
