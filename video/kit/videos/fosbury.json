@@ -1,0 +1,105 @@
+{
+ "title": "Fosbury Flop: Der Sprung, über den alle lachten",
+ "k": "Sport",
+ "voice": "de-DE-FlorianMultilingualNeural",
+ "pal": [
+  "#2a0d05",
+  "#8a2f12",
+  "#e0703a"
+ ],
+ "scenes": [
+  {
+   "block": "jump",
+   "p": {
+    "mode": "flop",
+    "bar": "Olympia 1968",
+    "crowd": true
+   },
+   "lines": [
+    "Mexiko-Stadt, 1968. Olympia, Hochsprung.",
+    "Ein 21-Jähriger läuft an und springt *rückwärts* über die Latte.",
+    "Erst schauen alle komisch. Dann gewinnt er Gold."
+   ]
+  },
+  {
+   "block": "jump",
+   "p": {
+    "mode": "compare",
+    "left": "Scherensprung",
+    "right": "Fosbury"
+   },
+   "lines": [
+    "Sein Name: Dick Fosbury.",
+    "Früher sprang man vorwärts, zum Beispiel mit dem *Scherensprung*.",
+    "Fosbury drehte sich schon als Schüler mit etwa 16 so, dass sein *Rücken* zur Latte zeigt.",
+    "Die anderen haben ihn dafür ausgelacht."
+   ]
+  },
+  {
+   "block": "compare",
+   "p": {
+    "left": {
+     "i": "🪵",
+     "l": "Sägemehl-Grube",
+     "bad": true
+    },
+    "right": {
+     "i": "🧽",
+     "l": "Schaumstoffmatte"
+    },
+    "reveal": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    "Aber auf dem Rücken landen? Das ging lange gar nicht.",
+    "Früher landete man in Gruben mit Sägemehl und Holzspänen.",
+    "Erst die weichen *Schaumstoffmatten* Anfang der 60er machten die Landung sicher."
+   ]
+  },
+  {
+   "block": "headline",
+   "p": {
+    "paper": "Lokalzeitung · 1964",
+    "head": "Fosbury Flops Over Bar",
+    "icon": "📰"
+   },
+   "lines": [
+    "Und woher kommt der Name?",
+    "1964 schreibt eine Zeitung unter sein Foto: *Fosbury Flops Over Bar*.",
+    "So heißt der Sprung bis heute: Fosbury Flop."
+   ]
+  },
+  {
+   "block": "jump",
+   "p": {
+    "mode": "flop",
+    "bar": "2,24 m",
+    "medal": true
+   },
+   "lines": [
+    "In Mexiko schafft er 2,24 Meter.",
+    "Gold und olympischer Rekord.",
+    "Und heute springt fast jeder Hochspringer der Welt genau so."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum wurde die Landung auf dem Rücken erst möglich?",
+  "Weiche Schaumstoffmatten ersetzten die Sägemehlgruben",
+  "Die Latte wurde niedriger gehängt",
+  "Der Anlauf wurde verlängert"
+ ],
+ "sources": [
+  {
+   "t": "Berliner Zeitung",
+   "u": "https://www.berliner-zeitung.de/article/hochsprung-der-erfinder-des-flops-dick-fosbury-gestorben-mit-seiner-technik-hat-er-den-hochsprung-revolutioniert-327275"
+  },
+  {
+   "t": "Wikipedia: Dick Fosbury",
+   "u": "https://en.wikipedia.org/wiki/Dick_Fosbury"
+  }
+ ]
+}
