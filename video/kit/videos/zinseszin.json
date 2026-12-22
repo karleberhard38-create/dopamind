@@ -135,5 +135,54 @@
    "t": "Sparkasse: Zinseszins",
    "u": "https://www.sparkasse.at/oberoesterreich/finanziell-gesund/anlegen/zinseszins"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/zinseszin-v0.mp3",
+   "at": [
+    0,
+    4.37,
+    6.61
+   ],
+   "t1": 9.95
+  },
+  {
+   "src": "audio/zinseszin-v1.mp3",
+   "at": [
+    0,
+    3.62,
+    8.35
+   ],
+   "t1": 9.84
+  },
+  {
+   "src": "audio/zinseszin-v2.mp3",
+   "at": [
+    0,
+    3.04,
+    6.01
+   ],
+   "t1": 11.92
+  },
+  {
+   "src": "audio/zinseszin-v3.mp3",
+   "at": [
+    0,
+    1.82,
+    5.13
+   ],
+   "t1": 11.81
+  },
+  {
+   "src": "audio/zinseszin-v4.mp3",
+   "at": [
+    0,
+    2.26,
+    4.64,
+    9.79
+   ],
+   "t1": 14.63
+  }
+ ],
+ "voiceName": "Gemini TTS · Bodi"
 }
