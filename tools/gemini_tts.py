@@ -52,7 +52,7 @@ def main():
             wav = f'{out}/s{si}.wav'
             with wave.open(wav, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
             mp3 = f'{out}/s{si}.mp3'
-            subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5', '-ac', '1', '-ar', '44100', '-b:a', '128k', mp3], check=True)
+            subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5,afade=t=in:d=0.04,areverse,afade=t=in:d=0.12,areverse,apad=pad_dur=0.15', '-ac', '1', '-ar', '44100', '-b:a', '128k', mp3], check=True)
             S, st = align(wav, lines); os.remove(wav)
             dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3], capture_output=True, text=True).stdout)
             timing.append({'src': f"s{si}.mp3", 'at': [round(max(0, t - .05), 2) for t in st], 't1': round(dur, 2)})
