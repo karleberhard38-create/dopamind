@@ -133,25 +133,28 @@ const nScenes=SCENES.filter(s=>!s.quiz).length;
 
 // ---------- Stimme: Karls Aufnahme ----------
 // Ein einziger Player (auf dem iPhone reicht dann ein Tipp zum Freischalten), Quelle wechselt pro Szene
-let n=0;SCENES.forEach(x=>{if(!x.quiz)x.src='voice'+(++n)+'.mp3?v=4'});
+// Eine durchgehende Tonspur für das ganze Video: kein Umschalten zwischen Dateien, daher kein Knacken
+const OFFS=[0.0, 7.701678, 18.723356, 34.156054, 48.077732];let n=0;SCENES.forEach(x=>{if(!x.quiz){x.o=OFFS[n++];x.src='voice.mp3?v=5'}});
 const audio=new Audio(SCENES[0].src);audio.preload='auto';let muted=false,tok=0;
 function stopSpeech(){tok++;audio.pause()}
 // Spielt eine Szene aus der Aufnahme ab und blendet die Untertitel passend ein.
 function playScene(s,my,onLine){
   return new Promise(res=>{
     let last=-1,done=false;
-    const fin=()=>{if(done)return;done=true;audio.pause();res()};
-    audio.pause();if(!audio.src.endsWith(s.src))audio.src=s.src;audio.muted=muted;try{audio.currentTime=0}catch(e){}
-    const p=audio.play();if(p&&p.catch)p.catch(()=>{});
+    // Nur am Video-Ende oder vor einem Quiz anhalten; sonst läuft die Tonspur einfach weiter
+    const nextIsScene=()=>{const i=SCENES.indexOf(s);const nx=SCENES[i+1];return nx&&!nx.quiz};
+    const fin=()=>{if(done)return;done=true;if(!nextIsScene())audio.pause();res()};
+    if(!audio.src.includes('voice.mp3'))audio.src=s.src;audio.muted=muted;
+    if(Math.abs(audio.currentTime-s.o)>.35){try{audio.currentTime=s.o}catch(e){}}
+    if(audio.paused){const p=audio.play();if(p&&p.catch)p.catch(()=>{})}
     const startWall=performance.now();
     (function tick(){
       if(done)return;if(my!==tok){done=true;return}
-      // Falls der Ton nicht startet (z. B. blockiert), läuft die Zeit trotzdem weiter
-      const now=(audio.paused&&!paused&&performance.now()-startWall>1500)?s.t0+(performance.now()-startWall)/1000:audio.currentTime;
+      const now=(audio.paused&&!paused&&performance.now()-startWall>1500)?(performance.now()-startWall)/1000:audio.currentTime-s.o;
       let k=0;for(let j=0;j<s.at.length;j++)if(now>=s.at[j])k=j;
       if(k!==last){last=k;onLine(k)}
-      setBars(sceneIdx,Math.min(1,(now-s.t0)/(s.t1-s.t0)));
-      if(now>=s.t1||audio.ended)return fin();
+      setBars(sceneIdx,Math.min(1,now/s.t1));
+      if(now>=s.t1-.05||audio.ended)return fin();
       requestAnimationFrame(tick);
     })();
   });
