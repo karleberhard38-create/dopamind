@@ -43,16 +43,35 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #nx{margin-top:12px;border:0;border-radius:16px;padding:15px;font:800 16px var(--font);background:var(--brand);color:#160a33;cursor:pointer}
 .src{margin-top:10px;font-size:12px;color:#ffffff90}.src a{color:#c4b5fd}
 #mute{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:14px;z-index:7;border:0;background:#0005;border-radius:20px;padding:6px 11px;font:600 13px var(--font);cursor:pointer}
+#stage{position:absolute;inset:0;will-change:transform}
+#peek{position:absolute;left:0;right:0;height:100%;z-index:9;overflow:hidden;background:#000;will-change:transform}
+#peek .pm{position:absolute;top:calc(24px + env(safe-area-inset-top,0px));left:14px;right:14px;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700}
+#peek .pm .tag{text-transform:uppercase;letter-spacing:.08em;border:1px solid #ffffff90;border-radius:20px;padding:3px 10px;background:#0003}
+#peek .pt{position:absolute;left:20px;right:20px;bottom:calc(120px + env(safe-area-inset-bottom,0px));text-align:center;font-size:24px;font-weight:800;line-height:1.25;text-shadow:0 2px 6px #000}
+#tap{position:absolute;inset:0;z-index:12;display:flex;align-items:center;justify-content:center;background:#0006;border:0;font:800 18px var(--font);color:#fff;cursor:pointer}
+#tap span{background:var(--brand);color:#160a33;border-radius:30px;padding:14px 22px}
+body.emb #bars{top:calc(64px + env(safe-area-inset-top,0px))}body.emb #meta{top:calc(76px + env(safe-area-inset-top,0px))}body.emb #peek .pm{top:calc(76px + env(safe-area-inset-top,0px))}
+body.emb #cap{right:74px;bottom:calc(64px + env(safe-area-inset-bottom,0px))}body.emb #qz{padding-right:78px;padding-bottom:24px}body.emb #hint{display:none}
+body.emb #app{width:100%;height:100%;border-radius:0}
+body.emb #cv,body.emb #pc{top:52px;height:calc(100% - 52px)}body.emb #peek .pt{bottom:calc(90px + env(safe-area-inset-bottom,0px))}
 </style>
 </head>
 <body>
 <div id="app">
+<div id="stage">
 <canvas id="cv"></canvas>
 <div id="bars"></div>
 <div id="meta"><span class="tag" id="tag"></span><span class="ti" id="ti"></span></div>
 <div id="cap" aria-live="polite"></div>
 <div id="hint">Tippen: Pause · rechts weiter · links zurück · hochwischen: nächstes Video</div>
 <div id="pz">⏸</div>
+<div class="ov" id="qz" hidden>
+  <span class="chip">Kurzfrage</span><h2 id="qq"></h2><div id="qo"></div><div id="qf"></div>
+  <button id="nx" hidden>Nächstes Video ↑</button><div class="src" id="src"></div>
+</div>
+</div>
+<div id="peek" hidden><canvas id="pc"></canvas><div class="pm"><span class="tag" id="ptag"></span></div><div class="pt" id="pti"></div></div>
+<button id="tap" type="button" hidden><span>▶ Tippen zum Abspielen</span></button>
 
 <div class="ov" id="st">
   <span class="chip">Test · 20 Videos · mit Stimme 🔊</span>
@@ -60,18 +79,14 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
   <p>Jede Szene hat ihre eigene Animation. Mit Stimme und Untertiteln. Ganz oben: das Neueste.</p>
   <div class="vl" id="vl"></div>
 </div>
-<div class="ov" id="qz" hidden>
-  <span class="chip">Kurzfrage</span><h2 id="qq"></h2><div id="qo"></div><div id="qf"></div>
-  <button id="nx" hidden>Nächstes Video ↑</button><div class="src" id="src"></div>
-</div>
 
 <script>
 function softStop(a,cb){const v0=a.volume;let k=0;const t=setInterval(()=>{k++;a.volume=Math.max(0,v0*(1-k/4));if(k>=4){clearInterval(t);a.pause();a.volume=v0;cb&&cb()}},15)}
 {
 const VIDS=['kuckuckei','chamaeleon','axolotl','fotosynthese','satnav','zugvogel','gezeiten','apollo11','kolibri','schwarzloch','bienentanz','ezb2','vulkan','oktopus','etf','polarlicht','bolt958','zinseszin','fosbury','luftbruecke'];
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const cv=$('#cv'),X=cv.getContext('2d');let W=0,H=0;
-function fit(){const d=Math.min(2,devicePixelRatio||1),r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0)}
+const cv=$('#cv');let X=cv.getContext('2d');let W=0,H=0;const pc=$('#pc'),PX=pc.getContext('2d');
+function fit(){const d=Math.min(2,devicePixelRatio||1),r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0);pc.width=W*d;pc.height=H*d;PX.setTransform(d,0,0,d,0,0)}
 addEventListener('resize',fit);fit();
 const FONT=getComputedStyle(document.body).fontFamily;
 const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), lerp=(a,b,t)=>a+(b-a)*t;
@@ -647,12 +662,12 @@ const B={
 const RATE=1.2,SPEED=1.25;let lineClock=0,lastF=performance.now(),V=null,AUD=null,vi=0,si=0,li=0,run=0,paused=false,muted=false,sceneT0=0,lineT0=0,words=null,lab=null,lines=[],ended=false;
 const audio=new Audio();audio.preload='auto';window.__dmAudio=audio;
 const load=id=>fetch('videos/'+id+'.json').then(r=>r.json()).then(v=>[v,null]); // ohne Stimme: Untertitel im Lesetempo
-Promise.all(VIDS.map(load)).then(all=>{window.__ALL=all;$('#vl').innerHTML=all.map(([v],i)=>`<button data-i="${i}"><span class="n">${i+1}</span><span>${esc(v.title)}<small>${esc(v.k)} · ${v.scenes.length} Szenen</small></span></button>`).join('')});
+Promise.all(VIDS.map(load)).then(all=>{window.__ALL=all;if(EMB){const q=new URLSearchParams(location.search).get('v'),i=Math.max(0,VIDS.indexOf(q));$('#st').hidden=true;start(i)}$('#vl').innerHTML=all.map(([v],i)=>`<button data-i="${i}"><span class="n">${i+1}</span><span>${esc(v.title)}<small>${esc(v.k)} · ${v.scenes.length} Szenen</small></span></button>`).join('')});
 $('#vl').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('#st').hidden=true;start(+b.dataset.i)};
 function start(i){vi=(i+VIDS.length)%VIDS.length;[V,AUD]=window.__ALL[vi];$('#qz').hidden=true;ended=false;
-  $('#tag').textContent=V.k;$('#ti').textContent=V.title;$('#bars').innerHTML=V.scenes.map(()=>'<i><b></b></i>').join('');scene(0)}
+  post({t:'pos',id:VIDS[vi]});stage.style.background=V.pal[0];$('#tag').textContent=V.k;$('#ti').textContent=V.title;$('#bars').innerHTML=V.scenes.map(()=>'<i><b></b></i>').join('');scene(0)}
 function scene(s){si=s;sceneT0=performance.now();
-  if(V.audio){const A=V.audio[s];audio.pause();if(!audio.src.endsWith(A.src))audio.src=A.src;audio.muted=muted;try{audio.currentTime=0}catch(e){}const p=audio.play();if(p&&p.catch)p.catch(()=>{})}
+  if(V.audio){const A=V.audio[s];audio.pause();if(!audio.src.endsWith(A.src))audio.src=A.src;audio.muted=muted;try{audio.currentTime=0}catch(e){}if(!paused){const p=audio.play();if(p&&p.catch)p.catch(blocked)}}
   line(0)}
 function line(l){const my=++run;li=l;lineT0=performance.now();const sc=V.scenes[si],t=sc.lines[l],cap=t.replace(/\*/g,'');
   const a=null;{let t=0;words=cap.split(/\s+/).filter(Boolean).map(w=>{const d=(.11+.028*w.length)/SPEED;const r=[t,t+d,w];t+=d+(/[.?!:]$/.test(w)?.22:/,$/.test(w)?.1:0)/SPEED;return r})}
@@ -672,30 +687,58 @@ function captions(){if(!words)return;const t=V&&V.audio?audio.currentTime-V.audi
   const gi=Math.max(0,lines.findIndex(g=>g.includes(Math.max(0,wi))));
   if(gi!==shownLine){shownLine=gi;$('#cap').innerHTML=lines[gi].map(k=>`<span data-k="${k}">${esc(lab[k])}</span>`).join('')}
   $('#cap').querySelectorAll('span').forEach(s=>{const k=+s.dataset.k;s.className=k<wi?'d':k===wi?'on':''})}
-function finish(){run++;ended=true;audio.pause();const q=V.quiz,opts=q.slice(1).map((t,i)=>({t,ok:!i})).sort(()=>Math.random()-.5);
+function finish(){run++;ended=true;audio.pause();post({t:'done',id:VIDS[vi]});const q=V.quiz,opts=q.slice(1).map((t,i)=>({t,ok:!i})).sort(()=>Math.random()-.5);
   $('#qq').textContent=q[0];$('#qf').textContent='';$('#nx').hidden=true;$('#cap').innerHTML='';
   $('#qo').innerHTML=opts.map((o,i)=>`<button class="o" data-i="${i}">${esc(o.t)}</button>`).join('');
   $('#src').innerHTML='Quellen: '+V.sources.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(' · ');
   $('#qz').hidden=false;let done=false;
   $('#qo').onclick=e=>{const b=e.target.closest('.o');if(!b||done)return;done=true;const o=opts[+b.dataset.i];
     [...$('#qo').children].forEach((x,i)=>{if(opts[i].ok)x.classList.add('ok');else if(x===b)x.classList.add('bad')});
-    $('#qf').textContent=o.ok?'✅ Genau richtig!':'💡 Richtig ist: '+opts.find(x=>x.ok).t;$('#nx').hidden=false}}
-$('#nx').onclick=()=>start(vi+1);
+    post({t:'quiz',id:VIDS[vi],ok:o.ok});$('#qf').textContent=o.ok?'✅ Genau richtig!':'💡 Richtig ist: '+opts.find(x=>x.ok).t;$('#nx').hidden=false}}
+$('#nx').onclick=()=>slide(1);
 
-// Bedienung
-let ty=null;$('#app').addEventListener('touchstart',e=>{ty=e.touches[0].clientY},{passive:true});
-$('#app').addEventListener('touchend',e=>{if(ty==null||!V)return;const dy=ty-e.changedTouches[0].clientY;ty=null;if(Math.abs(dy)>70&&$('#st').hidden){e.preventDefault();start(vi+(dy>0?1:-1))}});
-$('#app').addEventListener('click',e=>{if(!V||ended||!$('#st').hidden||e.target.closest('button,a'))return;const r=$('#app').getBoundingClientRect(),x=(e.clientX-r.left)/r.width;
+// Bedienung: TikTok-artiges Wischen
+const EMB=new URLSearchParams(location.search).has('embed');if(EMB)document.body.classList.add('emb');
+const post=o=>{try{if(parent!==window)parent.postMessage(Object.assign({dmv:1},o),location.origin)}catch(e){}};
+const stage=$('#stage'),peek=$('#peek'),app=$('#app');let anim=false,peekI=null;
+function renderPeek(i){i=(i+VIDS.length)%VIDS.length;if(peekI===i)return;peekI=i;const v=window.__ALL&&window.__ALL[i]&&window.__ALL[i][0];if(!v)return;
+  const X0=X;X=PX;try{const sc=v.scenes[0];bg(v.pal,1.6);B[sc.block](sc.p,1.6,0,1.4)}catch(e){}X=X0;peek.style.background=v.pal[0];$('#ptag').textContent=v.k;$('#pti').textContent=v.title}
+function place(dy,dir){stage.style.transform=`translateY(${dy}px)`;peek.style.transform=`translateY(${dy+dir*app.clientHeight}px)`}
+function slide(dir){if(anim||!window.__ALL)return;anim=true;renderPeek(vi+dir);peek.hidden=false;const H0=app.clientHeight;
+  if(!stage.style.transform)place(0,dir);void peek.offsetWidth;
+  const tr='transform .36s cubic-bezier(.2,.85,.25,1)';stage.style.transition=peek.style.transition=tr;place(-dir*H0,dir);
+  try{audio.pause()}catch(e){}run++;
+  setTimeout(()=>{stage.style.transition=peek.style.transition='none';start(vi+dir);stage.style.transform='';requestAnimationFrame(()=>{peek.hidden=true;peek.style.transform='';anim=false;peekI=null})},370)}
+function snapBack(dir){stage.style.transition=peek.style.transition='transform .25s ease-out';place(0,dir);setTimeout(()=>{stage.style.transition=peek.style.transition='none';stage.style.transform='';peek.hidden=true;peekI=null},260)}
+let t0=null,drag=0,dirNow=0,noClick=0;
+app.addEventListener('touchstart',e=>{if(anim||!V||!$('#st').hidden)return;const p=e.touches[0];t0={x:p.clientX,y:p.clientY,t:performance.now()};drag=0},{passive:true});
+app.addEventListener('touchmove',e=>{if(!t0)return;const p=e.touches[0],dx=p.clientX-t0.x,dy=p.clientY-t0.y;
+  if(!drag){if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)*1.2){drag=1;stage.style.transition=peek.style.transition='none'}else return}
+  const dir=dy<0?1:-1;if(dir!==dirNow){dirNow=dir;peekI=null;renderPeek(vi+dir)}peek.hidden=false;place(dy,dir);e.preventDefault()},{passive:false});
+app.addEventListener('touchend',e=>{if(!t0)return;const st=t0;t0=null;if(!drag)return;drag=0;noClick=performance.now();const dy=e.changedTouches[0].clientY-st.y,v=dy/(performance.now()-st.t),dir=dy<0?1:-1;
+  if(Math.abs(dy)>app.clientHeight*.18||Math.abs(v)>.5)slide(dir);else snapBack(dir)});
+let wheelT=0;addEventListener('wheel',e=>{if(!V||!$('#st').hidden||Math.abs(e.deltaY)<30||performance.now()-wheelT<700)return;wheelT=performance.now();slide(e.deltaY>0?1:-1)},{passive:true});
+app.addEventListener('click',e=>{if(performance.now()-noClick<350)return;if(!V||ended||!$('#st').hidden||e.target.closest('button,a'))return;const r=app.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;
   if(x>.72){paused=false;$('#pz').classList.remove('on');si<V.scenes.length-1?scene(si+1):finish()}
   else if(x<.28){paused=false;$('#pz').classList.remove('on');scene(Math.max(0,si-(performance.now()-sceneT0<1500?1:0)))}
   else{paused=!paused;$('#pz').classList.toggle('on',paused);if(V.audio){if(paused)audio.pause();else{const p=audio.play();if(p&&p.catch)p.catch(()=>{})}}}});
-addEventListener('keydown',e=>{if(!V||!$('#st').hidden)return;if(e.key==='ArrowDown')start(vi+1);if(e.key==='ArrowUp')start(vi-1);
+addEventListener('keydown',e=>{if(!V||!$('#st').hidden)return;if(e.key==='ArrowDown')slide(1);if(e.key==='ArrowUp')slide(-1);
   if(e.key==='ArrowRight'&&!ended)si<V.scenes.length-1?scene(si+1):finish();if(e.key==='ArrowLeft'&&!ended)scene(Math.max(0,si-1))});
+// Ton blockiert (Browser verlangt erst eine Berührung)
+let appHold=false;
+function blocked(){paused=true;$('#tap').hidden=false}
+$('#tap').onclick=e=>{e.stopPropagation();$('#tap').hidden=true;if(appHold)return;paused=false;const p=audio.play();if(p&&p.catch)p.catch(()=>{})};
+// Einbettung in die App
+addEventListener('message',e=>{if(e.origin!==location.origin)return;const m=e.data||{};if(!m.dmv)return;
+  if(m.t==='pause'){appHold=true;paused=true;try{audio.pause()}catch(x){}}
+  if(m.t==='play'){appHold=false;if($('#tap').hidden&&!ended){paused=false;$('#pz').classList.remove('on');if(V&&V.audio){const p=audio.play();if(p&&p.catch)p.catch(blocked)}}}
+  if(m.t==='goto'){const i=VIDS.indexOf(m.id);if(i>=0&&i!==vi){$('#st').hidden=true;start(i)}}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&V){paused=true;try{audio.pause()}catch(x){};$('#pz').classList.add('on')}});
 window.__dm={start,scene,get s(){return {vi,si,li,ended}}};
 // Zeichnen
 function frame(){const now=performance.now(),dt=Math.min(.1,(now-lastF)/1000);lastF=now;if(paused){sceneT0+=dt*1000;lineT0+=dt*1000}
   if(V&&V.audio&&!paused&&!ended&&!audio.paused)lineClock=audio.currentTime-V.audio[si].at[li]-dt;
-  if(V&&!paused){lineClock+=dt;const S=(now-sceneT0)/1000,lt=lineClock,sc=V.scenes[si];
+  if(V){if(!paused)lineClock+=dt;const S=(now-sceneT0)/1000,lt=lineClock,sc=V.scenes[si];
   bg(V.pal,S);try{B[sc.block](sc.p,S,li,lt)}catch(err){console.error(err)}
   document.querySelectorAll('#bars b').forEach((b,k)=>b.style.width=k<si?'100%':k===si?Math.round((li+clamp(words?lineClock/(words[words.length-1][1]+.3):0,0,1))/sc.lines.length*100)+'%':'0%');
   captions()}else if(!V){X.fillStyle='#07070d';X.fillRect(0,0,W,H)}requestAnimationFrame(frame)}
