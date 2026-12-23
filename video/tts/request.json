@@ -1,18 +1,17 @@
 {
- "model": "models/gemini-3.8-flash-tts",
+ "models": [
+  "models/gemini-3.8-flash-lite-tts",
+  "models/gemini-3.8-flash-tts"
+ ],
  "voice": "Bodi",
  "videos": [
   {
-   "id": "etf",
-   "script": "video/kit/videos/etf.json"
+   "id": "ezb2",
+   "script": "video/kit/videos/ezb2.json"
   },
   {
-   "id": "polarlicht",
-   "script": "video/kit/videos/polarlicht.json"
-  },
-  {
-   "id": "bolt958",
-   "script": "video/kit/videos/bolt958.json"
+   "id": "vulkan",
+   "script": "video/kit/videos/vulkan.json"
   }
  ]
 }

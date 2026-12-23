@@ -52,7 +52,7 @@ def main():
     ms = modelle(); log('TTS-Modelle:', ms)
     if not ms: raise SystemExit('Kein TTS-Modell verfügbar')
     wunsch = req.get('models') or [req.get('model') or ms[0]]
-    reihe = [m for m in wunsch if m in ms] + [m for m in ('models/gemini-3.8-flash-lite-tts', 'models/gemini-3.1-flash-tts-preview') if m in ms and m not in wunsch]
+    reihe = [m for m in wunsch if m in ms] + [m for m in ('models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview') if m in ms and m not in wunsch]
     voice = req.get('voice') or VOICE; log('Reihenfolge', reihe, voice)
     for v in req['videos']:
         sk = json.load(open(v['script'], encoding='utf-8')); out = f"video/tts/{v['id']}"; os.makedirs(out, exist_ok=True); timing = []
