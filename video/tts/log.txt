@@ -1,14 +1,32 @@
 TTS-Modelle: ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-2.5-pro-preview-tts']
 Reihenfolge ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview'] Bodi
-vulkan Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.28, 8.69], 't1': 10.0} 
-vulkan Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.93, 7.27], 't1': 9.74} 
-vulkan Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.22, 5.15], 't1': 8.02} 
-vulkan Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.8, 5.5], 't1': 9.53} 
-vulkan Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.3, 6.29], 't1': 9.85} 
-vulkan fertig models/gemini-2.5-flash-preview-tts Charon
-oktopus Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.7, 4.41], 't1': 5.52} 
-oktopus Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.77, 9.51], 't1': 10.72} 
-oktopus Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.52, 5.89], 't1': 9.34} 
-oktopus Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 6.01, 10.63], 't1': 12.38} 
-oktopus Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.86, 4.13], 't1': 5.23} 
-oktopus fertig models/gemini-2.5-flash-preview-tts Aoede
+gezeiten Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.86, 6.14], 't1': 9.2} 
+gezeiten Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 1.94, 5.73], 't1': 8.94} 
+gezeiten Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.21, 9.39], 't1': 13.6} 
+gezeiten Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.19, 10.61], 't1': 14.79} 
+gezeiten Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.74, 4.57], 't1': 7.37} 
+gezeiten fertig models/gemini-2.5-flash-preview-tts Kore
+apollo11 Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 0.61, 3.56], 't1': 6.36} 
+apollo11 Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.41, 7.49], 't1': 14.6} 
+apollo11 Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.03, 6.48], 't1': 8.05} 
+apollo11 Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.32, 5.7], 't1': 7.81} 
+apollo11 Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.59, 9.3], 't1': 10.9} 
+apollo11 fertig models/gemini-2.5-flash-preview-tts Charon
+kolibri Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.33, 7.71], 't1': 9.57} 
+kolibri Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.75, 8.15], 't1': 12.19} 
+kolibri Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.26, 5.36], 't1': 7.88} 
+kolibri Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.34, 5.19], 't1': 8.32} 
+kolibri Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.42, 6.67], 't1': 10.35} 
+kolibri fertig models/gemini-2.5-flash-preview-tts Leda
+schwarzloch Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 6.08, 12.15], 't1': 15.83} 
+schwarzloch Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.95, 6.33], 't1': 10.18} 
+schwarzloch Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.43], 't1': 4.98} 
+schwarzloch Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.58, 8.74], 't1': 11.54} 
+schwarzloch Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.03, 4.45], 't1': 9.81} 
+schwarzloch fertig models/gemini-2.5-flash-preview-tts Puck
+bienentanz Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.92, 6.08], 't1': 7.76} 
+bienentanz Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.74], 't1': 6.96} 
+bienentanz Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.65, 6.94], 't1': 9.92} 
+bienentanz Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.22, 4.68], 't1': 9.21} 
+bienentanz Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.49], 't1': 8.11} 
+bienentanz fertig models/gemini-2.5-flash-preview-tts Aoede
