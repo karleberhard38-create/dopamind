@@ -27,12 +27,12 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #hint{animation:hh 1s 5s forwards;position:absolute;bottom:calc(40px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:12px;color:#ffffff99;z-index:5}
 @keyframes hh{to{opacity:0}}
 #pz{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;font-size:72px;pointer-events:none;opacity:0;transition:opacity .2s}#pz.on{opacity:.9}
-.ov{position:absolute;inset:0;z-index:10;display:flex;flex-direction:column;justify-content:center;padding:26px 22px;background:radial-gradient(circle at 50% 28%,#2b1d5c,#07070d 75%)}
+.ov{position:absolute;inset:0;z-index:10;display:flex;flex-direction:column;justify-content:safe center;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:26px 22px;background:radial-gradient(circle at 50% 28%,#2b1d5c,#07070d 75%)}
 .ov h1{font-size:32px;line-height:1.1;letter-spacing:-.02em}.ov h1 span{color:var(--brand)}
 .ov p{margin-top:10px;color:#ffffffb8;line-height:1.5}
 .chip{align-self:flex-start;font-size:12px;font-weight:700;color:var(--brand);border:1px solid var(--brand);border-radius:20px;padding:4px 11px;margin-bottom:14px}
-.vl{margin-top:22px;display:grid;gap:10px}
-.vl button{display:flex;align-items:center;gap:14px;text-align:left;border:0;border-radius:18px;padding:14px 16px;background:#ffffff14;cursor:pointer;min-height:64px;font:700 16px/1.3 var(--font)}
+.vl{margin-top:18px;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.vl button{display:flex;align-items:center;gap:14px;text-align:left;border:0;border-radius:18px;padding:10px 14px;background:#ffffff14;cursor:pointer;min-height:54px;font:700 16px/1.3 var(--font)}
 .vl button small{display:block;font-weight:500;font-size:12px;color:#ffffffa0;margin-top:2px}
 .vl .n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--brand);color:#160a33;display:flex;align-items:center;justify-content:center;font-weight:800}
 #qz{justify-content:flex-end;background:linear-gradient(#0000,#000e 40%);padding-bottom:calc(36px + env(safe-area-inset-bottom,0px))}
@@ -57,7 +57,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 <div class="ov" id="st">
   <span class="chip">Test · 6 Videos · mit Stimme 🔊</span>
   <h1>dopa<span>mind</span> Videos</h1>
-  <p>Jede Szene hat ihre eigene Animation. Die Untertitel laufen im Lesetempo mit, eine Stimme kommt später dazu.</p>
+  <p>Jede Szene hat ihre eigene Animation. Mit Stimme und Untertiteln. Die ersten drei sind neu.</p>
   <div class="vl" id="vl"></div>
 </div>
 <div class="ov" id="qz" hidden>
@@ -68,7 +68,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 <script>
 function softStop(a,cb){const v0=a.volume;let k=0;const t=setInterval(()=>{k++;a.volume=Math.max(0,v0*(1-k/4));if(k>=4){clearInterval(t);a.pause();a.volume=v0;cb&&cb()}},15)}
 {
-const VIDS=['zinseszin','fosbury','luftbruecke','etf','polarlicht','bolt958'];
+const VIDS=['etf','polarlicht','bolt958','zinseszin','fosbury','luftbruecke'];
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cv=$('#cv'),X=cv.getContext('2d');let W=0,H=0;
 function fit(){const d=Math.min(2,devicePixelRatio||1),r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0)}
