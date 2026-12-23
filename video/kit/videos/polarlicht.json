@@ -1,0 +1,76 @@
+{
+ "title": "Wie entstehen Polarlichter?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#020611",
+  "#071a2e",
+  "#0c2f3d"
+ ],
+ "scenes": [
+  {
+   "block": "aurora",
+   "p": {
+    "ruler": true
+   },
+   "lines": [
+    "Polarlichter schimmern grün, manchmal auch rot.",
+    "Sie leuchten in etwa *80 bis 500 Kilometern* Höhe, weit über den Wolken.",
+    "Aber woher kommt die Energie?"
+   ]
+  },
+  {
+   "block": "solarwind",
+   "p": {},
+   "lines": [
+    "Von der *Sonne*.",
+    "Geladene Teilchen des Sonnenwinds treffen auf das Magnetfeld der Erde.",
+    "Das lenkt sie zu den *Polen*."
+   ]
+  },
+  {
+   "block": "glow",
+   "p": {},
+   "lines": [
+    "Dort stoßen sie mit Gasen der Atmosphäre zusammen.",
+    "Die Gase werden angeregt und senden *Licht* aus.",
+    "Welche Farbe entsteht, hängt vom Gas und von der Höhe ab."
+   ]
+  },
+  {
+   "block": "aurora",
+   "p": {
+    "layers": true
+   },
+   "lines": [
+    "Grün leuchtet es meist zwischen *100 und 150 Kilometern*.",
+    "Rot meist *über 200 Kilometern*.",
+    "Die Farbe verrät also die Höhe."
+   ]
+  },
+  {
+   "block": "cycle",
+   "p": {},
+   "lines": [
+    "Gibt es einen Rhythmus?",
+    "Ja: Die Sonnenaktivität folgt einem Zyklus von etwa *11 Jahren*.",
+    "Polarlichter sind ein sichtbares Zeichen der Sonne."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie lang ist der Zyklus der Sonnenaktivität etwa?",
+  "11 Jahre",
+  "1 Jahr",
+  "110 Jahre"
+ ],
+ "sources": [
+  {
+   "t": "DLR",
+   "u": "https://www.dlr.de/de/medien/publikationen/magazine/alle-magazine-webversion/dlrmagazin-177/rasende-feuerfuechse-am-firmament"
+  },
+  {
+   "t": "Canadian Space Agency",
+   "u": "https://asc-csa.gc.ca/eng/astronomy/auroramax/sun-aurora.asp"
+  }
+ ]
+}

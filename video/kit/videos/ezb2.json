@@ -1,0 +1,75 @@
+{
+ "title": "Warum will die EZB genau 2 % Inflation?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#1a1033",
+  "#3b2470",
+  "#6b4bb8"
+ ],
+ "scenes": [
+  {
+   "block": "price",
+   "p": {},
+   "lines": [
+    "Inflation heißt: Die Preise steigen im Schnitt.",
+    "Die EZB will auf mittlere Sicht *2 Prozent*, nicht null.",
+    "Dein Brötchen wird also langsam etwas teurer.",
+    "Aber warum nicht einfach null?"
+   ]
+  },
+  {
+   "block": "gauge",
+   "p": {},
+   "lines": [
+    "Null wäre riskant.",
+    "Ist die Inflation in einer Krise schon sehr niedrig, können die Preise sogar *sinken*.",
+    "Die 2 Prozent sind ein *Puffer* nach unten."
+   ]
+  },
+  {
+   "block": "spiral",
+   "p": {},
+   "lines": [
+    "Und warum sind sinkende Preise ein Problem?",
+    "Viele warten mit dem Kauf, weil es bald billiger wird.",
+    "So kann eine *Spirale* fallender Preise entstehen.",
+    "Laut EZB wäre steigende Arbeitslosigkeit die Folge."
+   ]
+  },
+  {
+   "block": "balance",
+   "p": {},
+   "lines": [
+    "Und wenn die Preise zu schnell steigen?",
+    "Für die EZB ist zu niedrige Inflation genauso schlecht wie zu hohe.",
+    "Deshalb ist ihr Ziel *symmetrisch*: Es gilt in beide Richtungen."
+   ]
+  },
+  {
+   "block": "shrink",
+   "p": {},
+   "lines": [
+    "Und was heißt das für dich?",
+    "Dein Geld ist morgen fast so viel wert wie heute.",
+    "Aber in vielen Jahren kaufst du mit demselben Betrag *etwas weniger*.",
+    "Notier dir mal, was dein Wocheneinkauf heute kostet, und schau in einem Jahr nach."
+   ]
+  }
+ ],
+ "quiz": [
+  "Du lässt 1.000 Euro zehn Jahre im Schrank liegen, und die EZB erreicht jedes Jahr ihr Ziel. Was kannst du danach damit kaufen?",
+  "Etwas weniger als heute",
+  "Ungefähr genauso viel wie heute",
+  "Etwas mehr als heute"
+ ],
+ "sources": [
+  {
+   "t": "EZB: Stabile Preise",
+   "u": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/stableprices.de.html"
+  },
+  {
+   "t": "Deutsche Bundesbank",
+   "u": "https://www.bundesbank.de/resource/blob/876220/cf7706593b35d1ea8afa75822a8fb31b/mL/2021-09-strategie-data.pdf"
+  }
+ ]
+}
