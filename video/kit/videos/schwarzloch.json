@@ -1,0 +1,77 @@
+{
+ "title": "Wie entstand das erste Bild eines Schwarzen Lochs?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#030308",
+  "#120b24",
+  "#2a1240"
+ ],
+ "scenes": [
+  {
+   "block": "bh",
+   "p": {
+    "mode": "image"
+   },
+   "lines": [
+    "Am *10. April 2019* wurde das erste Bild eines Schwarzen Lochs veröffentlicht.",
+    "Es liegt in der Galaxie *Messier 87*, rund *55 Millionen* Lichtjahre entfernt.",
+    "Und es ist etwa *6,5 Milliarden* Mal so schwer wie unsere Sonne."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "scopes"
+   },
+   "lines": [
+    "Aufgenommen wurde es schon *2017*.",
+    "Mit acht Radioteleskopen an sechs Orten der Welt.",
+    "Zusammengeschaltet wirkten sie wie *ein Teleskop fast so groß wie die Erde*."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "clock"
+   },
+   "lines": [
+    "Damit das klappt, mussten alle exakt im Takt sein.",
+    "Dafür sorgten *Atomuhren*, auf die Nanosekunde genau."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "data"
+   },
+   "lines": [
+    "Dabei kamen etwa *vier Petabyte* Daten zusammen.",
+    "Per Post verschickt waren sie schneller als übers Internet.",
+    "Ausgewertet wurde in *Bonn*, mit einem Supercomputer."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "shadow"
+   },
+   "lines": [
+    "Und was zeigt das Bild?",
+    "Einen hellen Ring aus heißem Gas.",
+    "Die dunkle Mitte ist der *Schatten* des Schwarzen Lochs, denn dort wird das Licht extrem stark abgelenkt."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie wurden die Teleskope für das Bild im Takt gehalten?",
+  "Mit Atomuhren",
+  "Mit Funkuhren",
+  "Mit Sonnenuhren"
+ ],
+ "sources": [
+  {
+   "t": "Max-Planck-Gesellschaft: Bild eines Schwarzen Lochs",
+   "u": "https://www.mpg.de/13326591/bild-eines-schwarzen-lochs"
+  }
+ ]
+}

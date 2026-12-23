@@ -1,0 +1,78 @@
+{
+ "title": "Ebbe und Flut: Was zieht das Meer hin und her?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#04182b",
+  "#0a3557",
+  "#1a6a8f"
+ ],
+ "scenes": [
+  {
+   "block": "tide",
+   "p": {
+    "mode": "coast"
+   },
+   "lines": [
+    "An der Nordsee zieht sich das Meer regelmäßig zurück.",
+    "Ein paar Stunden später ist es wieder da.",
+    "Das sind *Ebbe und Flut*. Aber wer zieht da?"
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "moon"
+   },
+   "lines": [
+    "Vor allem der *Mond*.",
+    "Seine Anziehungskraft zieht das Wasser der Erde zu sich hin.",
+    "Auf der Mondseite wölbt sich das Meer zu einem *Flutberg*."
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "spring"
+   },
+   "lines": [
+    "Auch die Sonne zieht mit.",
+    "Stehen Sonne und Mond in einer Linie, bei Vollmond und Neumond, gibt es *Springtiden* mit besonders hohen Fluten.",
+    "Stehen sie im rechten Winkel, fällt alles schwach aus. Das heißt *Nipptide*."
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "gauge"
+   },
+   "lines": [
+    "An Orten wie Cuxhaven steigt und fällt das Wasser um bis zu *vier Meter*.",
+    "Von der höchsten Flut bis zur tiefsten Ebbe vergehen etwa *6 Stunden und 12 Minuten*.",
+    "An den meisten Küsten gibt es deshalb zweimal am Tag Ebbe und zweimal Flut."
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "clock"
+   },
+   "lines": [
+    "Und jeden Tag verschiebt sich das Ganze.",
+    "Um etwa *50 Minuten*.",
+    "Die Ebbe kommt morgen also nicht zur selben Uhrzeit wie heute."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wann entstehen Springtiden?",
+  "Bei Vollmond und Neumond",
+  "Bei Halbmond und Sturm",
+  "Bei starkem Westwind"
+ ],
+ "sources": [
+  {
+   "t": "Planet Wissen: Ebbe und Flut",
+   "u": "https://www.planet-wissen.de/natur/meer/meer-gezeiten-ebbe-flut-100.html"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "title": "Apollo 11: Wie lief die erste Mondlandung ab?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#05060d",
+  "#141a33",
+  "#2a3360"
+ ],
+ "scenes": [
+  {
+   "block": "apollo",
+   "p": {
+    "mode": "land"
+   },
+   "lines": [
+    "20. Juli 1969.",
+    "Die Mondfähre *Eagle* landet im *Meer der Ruhe*.",
+    "An Bord: Neil Armstrong und Buzz Aldrin."
+   ]
+  },
+  {
+   "block": "apollo",
+   "p": {
+    "mode": "orbit"
+   },
+   "lines": [
+    "Moment, die Besatzung hatte doch drei Leute.",
+    "*Michael Collins* blieb im Kommandomodul in der Mondumlaufbahn.",
+    "Er machte Experimente und Fotos, während die anderen unten waren."
+   ]
+  },
+  {
+   "block": "apollo",
+   "p": {
+    "mode": "step"
+   },
+   "lines": [
+    "Etwa *sechseinhalb Stunden* nach der Landung",
+    "setzt Neil Armstrong als *Erster* den Fuß auf den Mond.",
+    "Dann geht auch Aldrin hinaus."
+   ]
+  },
+  {
+   "block": "apollo",
+   "p": {
+    "mode": "samples"
+   },
+   "lines": [
+    "Rund *drei Stunden* sind die beiden draußen.",
+    "Sie stellen wissenschaftliche Instrumente auf",
+    "und sammeln *Gesteins- und Bodenproben* ein."
+   ]
+  },
+  {
+   "block": "apollo",
+   "p": {
+    "mode": "return"
+   },
+   "lines": [
+    "Nach *22 Stunden* startet die Eagle wieder und dockt bei Collins an.",
+    "Am *24. Juli* landet Apollo 11 im *Pazifik*.",
+    "Nach gut acht Tagen Mission."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wer blieb während der Landung in der Mondumlaufbahn?",
+  "Michael Collins",
+  "Neil Armstrong",
+  "Buzz Aldrin"
+ ],
+ "sources": [
+  {
+   "t": "NASA Goddard (StarChild): Apollo 11",
+   "u": "https://starchild.gsfc.nasa.gov/docs/StarChild/space_level2/apollo11.html"
+  }
+ ]
+}

@@ -2,8 +2,17 @@
  "voice": "Bodi",
  "videos": [
   {
-   "id": "vulkan",
-   "script": "video/kit/videos/vulkan.json",
+   "id": "gezeiten",
+   "script": "video/kit/videos/gezeiten.json",
+   "voice": "Kore",
+   "models": [
+    "models/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-pro-preview-tts"
+   ]
+  },
+  {
+   "id": "apollo11",
+   "script": "video/kit/videos/apollo11.json",
    "voice": "Charon",
    "models": [
     "models/gemini-2.5-flash-preview-tts",
@@ -11,8 +20,26 @@
    ]
   },
   {
-   "id": "oktopus",
-   "script": "video/kit/videos/oktopus.json",
+   "id": "kolibri",
+   "script": "video/kit/videos/kolibri.json",
+   "voice": "Leda",
+   "models": [
+    "models/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-pro-preview-tts"
+   ]
+  },
+  {
+   "id": "schwarzloch",
+   "script": "video/kit/videos/schwarzloch.json",
+   "voice": "Puck",
+   "models": [
+    "models/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-pro-preview-tts"
+   ]
+  },
+  {
+   "id": "bienentanz",
+   "script": "video/kit/videos/bienentanz.json",
    "voice": "Aoede",
    "models": [
     "models/gemini-2.5-flash-preview-tts",

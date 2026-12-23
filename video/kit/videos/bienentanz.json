@@ -1,0 +1,80 @@
+{
+ "title": "Bienentanz: Wie sagen Bienen, wo das Futter ist?",
+ "k": "Biologie",
+ "pal": [
+  "#1f1405",
+  "#4a3108",
+  "#8a5a10"
+ ],
+ "scenes": [
+  {
+   "block": "bee",
+   "p": {
+    "mode": "hive"
+   },
+   "lines": [
+    "Im dunklen Bienenstock wird *getanzt*.",
+    "Und die anderen Bienen erfahren dadurch, wo es Futter gibt.",
+    "Der Tanz ist also eine *Nachricht*."
+   ]
+  },
+  {
+   "block": "bee",
+   "p": {
+    "mode": "round"
+   },
+   "lines": [
+    "Liegt das Futter näher als *100 Meter*, tanzen sie den *Rundtanz*.",
+    "Über 100 Meter wird es der *Schwänzeltanz*."
+   ]
+  },
+  {
+   "block": "bee",
+   "p": {
+    "mode": "angle"
+   },
+   "lines": [
+    "Der Winkel der Schwänzelstrecke zeigt die *Richtung*.",
+    "Er entspricht dem Winkel zwischen Sonne und Futterquelle.",
+    "Wandert die Sonne, ändert sich auch die Tanzrichtung."
+   ]
+  },
+  {
+   "block": "bee",
+   "p": {
+    "mode": "distance"
+   },
+   "lines": [
+    "Und wie weit ist es?",
+    "Das zeigt die *Länge* der Schwänzelstrecke.",
+    "Je weiter das Futter weg ist, desto länger die Strecke und desto langsamer der Rhythmus."
+   ]
+  },
+  {
+   "block": "bee",
+   "p": {
+    "mode": "nobel"
+   },
+   "lines": [
+    "Entschlüsselt hat diese Sprache *Karl von Frisch*.",
+    "Dafür bekam er *1973* den Nobelpreis, zusammen mit zwei weiteren Forschern."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was zeigt der Winkel beim Schwänzeltanz an?",
+  "Die Richtung des Futters",
+  "Die Menge des Futters",
+  "Die Art der Blüte"
+ ],
+ "sources": [
+  {
+   "t": "Lernhelfer: Karl von Frisch",
+   "u": "https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/karl-von-frisch"
+  },
+  {
+   "t": "FU Berlin: 100 Jahre Schwänzeltanz",
+   "u": "https://www.bcp.fu-berlin.de/en/biologie/arbeitsgruppen/neurobiologie/ag_menzel/publications/100-Jahre-Schwaenzeltanz_Feb24.pdf"
+  }
+ ]
+}
