@@ -74,5 +74,53 @@
    "t": "waldwissen.net: Kuckuck, rufts aus dem Wald",
    "u": "https://www.waldwissen.net/de/lebensraum-wald/tiere-im-wald/voegel/kuckuck-rufts-aus-dem-wald"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/kuckuckei-v0.mp3",
+   "at": [
+    0,
+    2.93,
+    7.06
+   ],
+   "t1": 9.01
+  },
+  {
+   "src": "audio/kuckuckei-v1.mp3",
+   "at": [
+    0,
+    2.98,
+    4.86
+   ],
+   "t1": 7.32
+  },
+  {
+   "src": "audio/kuckuckei-v2.mp3",
+   "at": [
+    0,
+    4.42,
+    7.08
+   ],
+   "t1": 11.9
+  },
+  {
+   "src": "audio/kuckuckei-v3.mp3",
+   "at": [
+    0,
+    4.55,
+    6.26
+   ],
+   "t1": 9.54
+  },
+  {
+   "src": "audio/kuckuckei-v4.mp3",
+   "at": [
+    0,
+    3.05,
+    5.79
+   ],
+   "t1": 7.41
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -55,9 +55,9 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 <div id="pz">⏸</div>
 
 <div class="ov" id="st">
-  <span class="chip">Test · 19 Videos · mit Stimme 🔊</span>
+  <span class="chip">Test · 20 Videos · mit Stimme 🔊</span>
   <h1>dopa<span>mind</span> Videos</h1>
-  <p>Jede Szene hat ihre eigene Animation. Mit Stimme und Untertiteln. Die ersten fünf sind neu.</p>
+  <p>Jede Szene hat ihre eigene Animation. Mit Stimme und Untertiteln. Ganz oben: das Neueste.</p>
   <div class="vl" id="vl"></div>
 </div>
 <div class="ov" id="qz" hidden>
@@ -68,7 +68,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 <script>
 function softStop(a,cb){const v0=a.volume;let k=0;const t=setInterval(()=>{k++;a.volume=Math.max(0,v0*(1-k/4));if(k>=4){clearInterval(t);a.pause();a.volume=v0;cb&&cb()}},15)}
 {
-const VIDS=['chamaeleon','axolotl','fotosynthese','satnav','zugvogel','gezeiten','apollo11','kolibri','schwarzloch','bienentanz','ezb2','vulkan','oktopus','etf','polarlicht','bolt958','zinseszin','fosbury','luftbruecke'];
+const VIDS=['kuckuckei','chamaeleon','axolotl','fotosynthese','satnav','zugvogel','gezeiten','apollo11','kolibri','schwarzloch','bienentanz','ezb2','vulkan','oktopus','etf','polarlicht','bolt958','zinseszin','fosbury','luftbruecke'];
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cv=$('#cv'),X=cv.getContext('2d');let W=0,H=0;
 function fit(){const d=Math.min(2,devicePixelRatio||1),r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0)}
@@ -624,6 +624,23 @@ const B={
      else txt('Magnetfeld?',W/2,H*.08,24,'#9fd0ff');if(li>=2){X.fillStyle='#ffffffe0';rr(W*.08,H*.1,96,34,10);X.fill();txt('nur Labor',W*.08+48,H*.1+17,14,'#1a2f55',900)}}
    if(m==='open'){const cx=W/2,cy=H*.36;X.fillStyle='#f6f2e8';X.beginPath();X.ellipse(cx,cy,W*.26,H*.09,0,0,7);X.fill();X.fillStyle='#d9733a';X.beginPath();X.arc(cx,cy,H*.07,0,7);X.fill();X.fillStyle='#111';X.beginPath();X.arc(cx,cy,H*.035,0,7);X.fill();
      txt('?',cx+W*.3,cy-H*.08,48,'#ffe066');txt(li>=1?'Forschung läuft':'noch nicht nachgewiesen',W/2,H*.62,22,'#fff')}},
+ // ---- Kuckuck ----
+ cuckoo(p,S,li,lt){const m=p.mode;const bird=(x,y,s,col,flip)=>{X.save();X.translate(x,y);X.scale(flip?-s:s,s);X.fillStyle=col||'#7a8590';X.beginPath();X.ellipse(0,0,30,16,-.15,0,7);X.fill();X.beginPath();X.moveTo(-26,-2);X.lineTo(-58,6);X.lineTo(-24,10);X.fill();
+     X.beginPath();X.arc(26,-12,12,0,7);X.fill();X.fillStyle='#e8c34a';X.beginPath();X.moveTo(36,-14);X.lineTo(48,-11);X.lineTo(36,-8);X.fill();X.fillStyle='#111';X.beginPath();X.arc(30,-14,2.5,0,7);X.fill();
+     if(!col){X.strokeStyle='#4a525a';X.lineWidth=2;for(let k=0;k<5;k++){X.beginPath();X.moveTo(-10+k*6,6);X.lineTo(-6+k*6,12);X.stroke()}}X.restore()};
+   const nest=(x,y,s)=>{X.save();X.translate(x,y);X.scale(s,s);X.fillStyle='#8a5a2a';X.beginPath();X.ellipse(0,0,60,22,0,0,Math.PI);X.fill();X.strokeStyle='#a8743f';X.lineWidth=3;for(let k=-2;k<=2;k++){X.beginPath();X.moveTo(-55,4+k*3);X.quadraticCurveTo(0,18+k*4,55,4+k*3);X.stroke()}X.restore()};
+   const egg=(x,y,col,big)=>{X.fillStyle=col;X.beginPath();X.ellipse(x,y-4,big?14:11,big?18:15,0,0,7);X.fill();X.fillStyle='#0003';X.beginPath();X.arc(x+3,y-2,2,0,7);X.arc(x-2,y+4,1.5,0,7);X.fill()};
+   const branch=()=>{X.strokeStyle='#5a3a22';X.lineWidth=9;X.beginPath();X.moveTo(0,H*.5);X.quadraticCurveTo(W*.5,H*.44,W,H*.52);X.stroke()};
+   if(m==='intro'){branch();nest(W*.6,H*.47,1.5);[0,1,2].forEach(i=>egg(W*.6-22+i*22,H*.47,'#bfe3f2'));bird(W*.28,H*.3+Math.sin(S*2)*4,1.3);txt(li===2?'Brutparasit':li===1?'fremde Nester':'Kuckuck',W/2,H*.1,24,'#ffe066');if(li===0){X.strokeStyle='#f87171';X.lineWidth=5;X.beginPath();X.arc(W*.6,H*.47,48,0,7);X.stroke()}}
+   if(m==='lay'){branch();nest(W/2,H*.47,1.6);const t=li===0?ease(lt/1.2):1;egg(W/2-24,H*.47,'#bfe3f2');egg(W/2+24,H*.47,'#bfe3f2');if(li<2)egg(W/2,H*.47,'#bfe3f2');egg(W/2+(li>=2?0:44),H*.47-(1-t)*40,'#c9d9c0',true);
+     bird(W/2+60,H*.34,1.2,null,true);if(li===1)txt('wenige Sekunden',W/2,H*.1,22,'#ffe066');else if(li>=2){const k=ease(lt/1.2);egg(lerp(W/2+60,W*.9,k),lerp(H*.36,H*.2,k),'#bfe3f2');txt('Wirtsei weg',W/2,H*.1,22,'#ffe066')}else txt('1 Ei pro Nest',W/2,H*.1,22,'#ffe066')}
+   if(m==='hosts'){const n=li>=1?12:5;for(let i=0;i<n;i++){const x=W*(.14+(i%4)*.24),y=H*(.2+Math.floor(i/4)*.15);bird(x,y+Math.sin(S*3+i)*3,.6,['#c98a4a','#7aa36a','#a86a4a','#d9b34a'][i%4])}
+     if(li>=1)txt('≈ 90 Arten',W/2,H*.1,24,'#ffe066');if(li>=2){egg(W*.4,H*.66,'#bfe3f2');egg(W*.6,H*.66,'#bfe3f2',true);txt('=',W/2,H*.66,22,'#fff')}}
+   if(m==='hatch'){branch();nest(W/2,H*.47,1.6);if(li===0){X.fillStyle='#ffffffe0';rr(W*.3,H*.12,W*.4,40,12);X.fill();txt('≈ 12 Tage',W/2,H*.12+20,18,'#283a16',900);[0,1,2].forEach(i=>egg(W/2-30+i*30,H*.47,i===1?'#c9d9c0':'#bfe3f2',i===1))}
+     else{X.fillStyle='#f2b98a';X.beginPath();X.ellipse(W/2,H*.44,22,16,0,0,7);X.fill();X.fillStyle='#ffb020';X.beginPath();X.moveTo(W/2+14,H*.42);X.lineTo(W/2+30,H*.41);X.lineTo(W/2+14,H*.45);X.fill();txt(li===1?'schlüpft zuerst':'raus aus dem Nest',W/2,H*.1,22,'#ffe066');
+       if(li>=2){const t=(lt*.6)%1;egg(W/2+40+t*30,H*.47+t*t*H*.2,'#bfe3f2')}else{egg(W/2-36,H*.47,'#bfe3f2');egg(W/2+36,H*.47,'#bfe3f2')}}}
+   if(m==='migrate'){X.fillStyle='#ffffff14';X.beginPath();X.ellipse(W*.55,H*.2,W*.18,H*.07,0,0,7);X.fill();X.beginPath();X.ellipse(W*.5,H*.5,W*.22,H*.14,.2,0,7);X.fill();txt('Europa',W*.55,H*.2,14,'#fff',700);txt('Afrika',W*.5,H*.52,14,'#fff',700);
+     const t=li===0?ease(lt/1.6):li===1?1-ease(lt/1.6):(S*.3)%1;bird(lerp(W*.55,W*.48,t),lerp(H*.22,H*.6,t),.7,null,false);txt(li===0?'südliches Afrika':li===1?'Mitte April zurück':'Hochsommer: weg',W/2,H*.08,22,'#ffe066');if(li===1)txt('Kuckuck!',W*.75,H*.3,18,'#fff')}},
 };
 
 // ---------- Ablauf ----------
