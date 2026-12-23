@@ -1,0 +1,26 @@
+name: Gemini-Stimme (Bodi)
+on:
+  push:
+    branches: [piper-test]
+    paths: [video/tts/request.json, tools/gemini_tts.py, .github/workflows/gemini-tts.yml]
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python tools/gemini_tts.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - if: always()
+        run: |
+          git config user.name "dopamind-bot"; git config user.email "bot@users.noreply.github.com"
+          git add video/tts
+          git diff --cached --quiet || git commit -m "Gemini-Stimme erzeugt"
+          git pull --rebase -q || true
+          git push
