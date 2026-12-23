@@ -14,7 +14,7 @@
    },
    "lines": [
     "Der Kuckuck zieht seine Jungen *nicht selbst* auf.",
-    "Er ist Europas einziger Vogel, der *zwingend* auf fremde Nester setzt.",
+    "In Mitteleuropa ist er der einzige Vogel, der *zwingend* auf fremde Nester setzt.",
     "Ein sogenannter *Brutparasit*."
    ]
   },
@@ -46,8 +46,8 @@
     "mode": "hatch"
    },
    "lines": [
-    "Der Kuckuck brütet nur etwa *zwölf Tage*, kürzer als die Wirte.",
-    "Deshalb schlüpft er *zuerst*.",
+    "Ein Kuckucksei braucht nur etwa *zwölf Tage* bis zum Schlüpfen, weniger als die Eier der Wirte.",
+    "Deshalb schlüpft der junge Kuckuck *zuerst*.",
     "Und binnen Stunden schiebt er die anderen Eier und Jungen *aus dem Nest*."
    ]
   },
@@ -65,9 +65,9 @@
  ],
  "quiz": [
   "Warum schlüpft der junge Kuckuck vor den Jungen der Wirtsvögel?",
-  "Seine Brutzeit ist kürzer",
+  "Sein Ei braucht weniger Zeit bis zum Schlüpfen",
   "Er wird im Nest zuerst gelegt",
-  "Die Wirte bebrüten ihn wärmer"
+  "Die Wirte wärmen sein Ei stärker"
  ],
  "sources": [
   {
@@ -80,46 +80,46 @@
    "src": "audio/kuckuckei-v0.mp3",
    "at": [
     0,
-    2.93,
-    7.06
+    2.83,
+    7.34
    ],
-   "t1": 9.01
+   "t1": 9.17
   },
   {
    "src": "audio/kuckuckei-v1.mp3",
    "at": [
     0,
-    2.98,
-    4.86
+    2.8,
+    4.59
    ],
-   "t1": 7.32
+   "t1": 7.04
   },
   {
    "src": "audio/kuckuckei-v2.mp3",
    "at": [
     0,
-    4.42,
-    7.08
+    3.49,
+    6.04
    ],
-   "t1": 11.9
+   "t1": 11.37
   },
   {
    "src": "audio/kuckuckei-v3.mp3",
    "at": [
     0,
-    4.55,
-    6.26
+    5.23,
+    7.19
    ],
-   "t1": 9.54
+   "t1": 11.19
   },
   {
    "src": "audio/kuckuckei-v4.mp3",
    "at": [
     0,
-    3.05,
-    5.79
+    2.94,
+    6.21
    ],
-   "t1": 7.41
+   "t1": 7.07
   }
  ],
  "voiceName": "Bodi"

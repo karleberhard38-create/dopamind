@@ -651,11 +651,12 @@ let vPending=null;
 function vComplete(id){const d=DATA.find(x=>x.id===id);if(!d)return;F.forEach((f,n)=>{if(f.d===d)markRead(n);});}
 function vSelect(id){const di=DATA.findIndex(d=>d.id===id);if(di<0)return;curD=di;const n=F.findIndex(f=>f.d.id===id);if(n<0)return;cur=n;try{S.pos={id,i:0};persistLocal();}catch(x){}try{syncFeed();}catch(x){}}
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const m=e.data||{};if(!m.dmv)return;
- if(m.t==='pos'){if(vPending&&vPending!==m.id){vComplete(vPending);vPending=null;}vSelect(m.id);}
+ if(m.t==='pos'){vPending=null;vSelect(m.id);}
  else if(m.t==='done'){vPending=m.id;}
- else if(m.t==='quiz'){if(vPending===m.id){vPending=null;vComplete(m.id);}}
+ else if(m.t==='quiz'){if(vPending===m.id){vPending=null;if(m.ok)vComplete(m.id);else{try{const d=DATA.find(x=>x.id===m.id);if(d){queueRev(d);save();syncBadges();}}catch(x){}toast('Knapp daneben. Die Frage kommt später unter „Üben“ nochmal.');}}}
 });
-function vInit(){if(!VMODE)return;const st=S.pos&&isVid(S.pos.id)?S.pos.id:VIDEO_IDS[0];$('#vf').src='video/kit/?embed=1&v='+encodeURIComponent(st);}
+function vInit(){if(!VMODE)return;const st=S.pos&&isVid(S.pos.id)?S.pos.id:VIDEO_IDS[0];let ord=VIDEO_IDS.slice();try{const rk=id=>{const d=DATA.find(x=>x.id===id);return d&&inPrefs(d)?0:1;};ord=VIDEO_IDS.map((id,i)=>[id,i]).sort((a,b)=>rk(a[0])-rk(b[0])||a[1]-b[1]).map(x=>x[0]);}catch(e){}
+ $('#vf').src='video/kit/?embed=1&v='+encodeURIComponent(st)+'&order='+ord.join(',');}
 function build(){
  if(!DATA.length)return;
  if(curD>=DATA.length||curD<0)curD=0;
@@ -2000,7 +2001,8 @@ function hideOnb(){const o=$('#onb');if(o)o.hidden=true;}
 function onbStep(n){
  const o=$('#onb');o.hidden=false;
  if(n===1){
-  o.innerHTML='<div class="ob-in"><h1>Dopamind</h1><p style="font-size:19px;line-height:1.35;color:var(--fg);font-weight:600">Kein Bock mehr auf Doomscrollen? Nutze deine Scrollzeit, um jeden Tag etwas Neues zu lernen.</p><p>Dopamind fühlt sich an wie TikTok, macht dich aber schlauer: Du wischst nicht durch endlose Videos, sondern durch kurze Wissens-Decks aus 5 Karten. Kurz, spannend und geprüft, ohne Fachchinesisch.</p><div class="ob-pt"><div><span>⚡</span>Eine Minute pro Deck, die Zeit, die du sonst wegscrollst</div><div><span>🧠</span>Cliffhanger-Fragen machen neugierig, ein Quiz zeigt, was hängen bleibt</div><div><span>🐵</span>Serie, Level und ein Tier, das mit dir wächst, halten dich dran</div></div><div class="ob-proto"><b>Prototyp</b>Dopamind ist noch in der Testphase, Fehler sind möglich. Plus, Muscheln kaufen und die Freunde-Liste sind nur Vorschau, dort ist nichts echt. Uns interessiert, ob sie dich ansprechen. Deine Meinung hilft uns sehr: Tippe unter <i>Fortschritt</i> auf dein Profil, dort findest du in den Einstellungen <i>Feedback geben</i>.</div><button class="btn pri big" type="button" data-ob="next">Los geht’s</button><p class="ob-legal"><a href="impressum.html" target="_blank" rel="noopener">Impressum</a> · <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></p></div>';
+  if(VMODE)o.innerHTML='<div class="ob-in"><h1>Dopamind</h1><p style="font-size:19px;line-height:1.35;color:var(--fg);font-weight:600">Lerne jeden Tag etwas Neues, in der Zeit, die du sonst wegscrollst.</p><p>Kurze Wissensvideos von etwa einer Minute, mit Zeichnungen, Stimme und Untertiteln.</p><div class="ob-pt"><div><span>▶️</span>Wischen wie bei TikTok</div><div><span>✅</span>Am Ende eine Frage, die zeigt, was hängen bleibt</div><div><span>🐵</span>Dein Tier wächst mit, wenn du dranbleibst</div></div><div class="ob-proto"><b>Testphase</b>Es gibt erst 20 Videos, neue kommen laufend dazu. Deine Meinung hilft sehr: unter <i>Fortschritt</i> → Profil → <i>Feedback geben</i>.</div>'+'<button class="btn pri big" type="button" data-ob="next">Los geht’s</button><p class="ob-legal"><a href="impressum.html" target="_blank" rel="noopener">Impressum</a> · <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></p></div>';
+  else o.innerHTML='<div class="ob-in"><h1>Dopamind</h1><p style="font-size:19px;line-height:1.35;color:var(--fg);font-weight:600">Kein Bock mehr auf Doomscrollen? Nutze deine Scrollzeit, um jeden Tag etwas Neues zu lernen.</p><p>Dopamind fühlt sich an wie TikTok, macht dich aber schlauer: Du wischst nicht durch endlose Videos, sondern durch kurze Wissens-Decks aus 5 Karten. Kurz, spannend und geprüft, ohne Fachchinesisch.</p><div class="ob-pt"><div><span>⚡</span>Eine Minute pro Deck, die Zeit, die du sonst wegscrollst</div><div><span>🧠</span>Cliffhanger-Fragen machen neugierig, ein Quiz zeigt, was hängen bleibt</div><div><span>🐵</span>Serie, Level und ein Tier, das mit dir wächst, halten dich dran</div></div><div class="ob-proto"><b>Prototyp</b>Dopamind ist noch in der Testphase, Fehler sind möglich. Plus, Muscheln kaufen und die Freunde-Liste sind nur Vorschau, dort ist nichts echt. Uns interessiert, ob sie dich ansprechen. Deine Meinung hilft uns sehr: Tippe unter <i>Fortschritt</i> auf dein Profil, dort findest du in den Einstellungen <i>Feedback geben</i>.</div><button class="btn pri big" type="button" data-ob="next">Los geht’s</button><p class="ob-legal"><a href="impressum.html" target="_blank" rel="noopener">Impressum</a> · <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></p></div>';
  }else{
   o.innerHTML='<div class="ob-in"><h1>Was interessiert dich?</h1><p>Wähle so viele Themen, wie du magst. Daraus bauen wir deinen Feed. Du kannst es später jederzeit ändern.</p><div class="ob-ch">'+CHIPS.map(c=>'<button type="button" data-chip="'+c.n+'" class="'+(onbSel.includes(c.n)?'on':'')+'"><span>'+c.e+'</span>'+c.n+'</button>').join('')+'</div><button class="btn pri big" type="button" data-ob="done" style="margin-top:8px"'+(onbSel.length?'':' disabled')+'>'+(onbSel.length?'Feed starten':'Wähle mindestens ein Thema')+'</button><button class="ob-skip" type="button" data-ob="skip">'+(onbChange?'Abbrechen':'Überspringen')+'</button></div>';
  }
@@ -2008,7 +2010,7 @@ function onbStep(n){
 function applyPrefs(){
  indexDecks();build();io.disconnect();$$('.c').forEach(c=>io.observe(c));showDeck(firstOpenDeck(),0);syncBadges();if(S.onb&&noneLeft())showEmpty();
 }
-function finishOnb(skip){
+function finishOnb(skip){setTimeout(()=>{try{vInit();}catch(e){}},50);
  setTimeout(maybeHint,300);
  onbChange=false;S.prefs=skip?[]:onbSel.slice();S.seed=String(Math.random()).slice(2);S.seen={};S.onb=true;save();hideOnb();
  try{applyPrefs();}catch(e){}
@@ -2026,7 +2028,7 @@ updateMeBtn();maybeHint();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.target.isConnected){const n=+e.target.dataset.n;if(!F[n]||F[n].d!==DATA[curD])return;cur=n;syncFeed();startDwell();}}),{root:$('#feed'),threshold:.6});
 ioRef=io;
 showDeck(startDeck(),S.pos&&S.pos.i||0);if(!VMODE&&S.onb&&noneLeft())showEmpty();vInit();
-$('#bl').onclick=openSave;
+$('#bl').onclick=()=>{if(VMODE)quickSave();else openSave();};
 $('#bs').onclick=share;
 let tx0=0,ty0=0,tT0=0,tOn=false,tLock=false;
 const BACK_K=1,FWD_MIN=55,BACK_MIN=55;
