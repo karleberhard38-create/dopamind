@@ -1,0 +1,10 @@
+{"title": "Oktopus: Warum hat er drei Herzen und blaues Blut?", "k": "Biologie", "pal": ["#03121f", "#06304a", "#0d5a73"],
+ "scenes": [
+  {"block": "octo", "p": {"mode": "intro"}, "lines": ["Ein Oktopus hat *drei Herzen*.", "Und sein Blut ist *blau*.", "Wie passt das zusammen?"]},
+  {"block": "octo", "p": {"mode": "blood"}, "lines": ["Unser Blut ist rot, weil es *eisenhaltiges Hämoglobin* enthält.", "Beim Oktopus steckt stattdessen *kupferhaltiges Hämocyanin* direkt im Blut.", "Das färbt es bläulich."]},
+  {"block": "octo", "p": {"mode": "gills"}, "lines": ["Zwei der Herzen sitzen an den *Kiemen*.", "Sie pumpen das Blut durch die Kiemen, wo es Sauerstoff aufnimmt.", "Das dritte Herz schickt es weiter zu Organen und Muskeln."]},
+  {"block": "octo", "p": {"mode": "pressure"}, "lines": ["Der Haken: Hämocyanin transportiert Sauerstoff *weniger effizient*.", "Also pumpen die drei Herzen mit *höherem Druck*.", "So kann der Oktopus trotzdem aktiv leben."]},
+  {"block": "octo", "p": {"mode": "sum"}, "lines": ["Kurz zusammengefasst:", "*Zwei* Herzen für die Kiemen, *eins* für den Rest des Körpers.", "Dazu blaues Blut mit Kupfer."]}
+ ],
+ "quiz": ["Welcher Stoff färbt das Blut eines Oktopus blau?", "Kupferhaltiges Hämocyanin", "Eisenhaltiges Hämoglobin", "Blaues Chlorophyll"],
+ "sources": [{"t": "BBC Science Focus: How many hearts does an octopus have?", "u": "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart"}]}

@@ -1,17 +1,23 @@
 {
- "models": [
-  "models/gemini-3.8-flash-lite-tts",
-  "models/gemini-3.8-flash-tts"
- ],
  "voice": "Bodi",
  "videos": [
   {
-   "id": "ezb2",
-   "script": "video/kit/videos/ezb2.json"
+   "id": "vulkan",
+   "script": "video/kit/videos/vulkan.json",
+   "voice": "Charon",
+   "models": [
+    "models/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-pro-preview-tts"
+   ]
   },
   {
-   "id": "vulkan",
-   "script": "video/kit/videos/vulkan.json"
+   "id": "oktopus",
+   "script": "video/kit/videos/oktopus.json",
+   "voice": "Aoede",
+   "models": [
+    "models/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-pro-preview-tts"
+   ]
   }
  ]
 }
