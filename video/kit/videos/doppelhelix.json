@@ -1,0 +1,74 @@
+{
+ "title": "Wie wurde 1953 die Doppelhelix entdeckt?",
+ "k": "Biologie",
+ "pal": [
+  "#081420",
+  "#122a40",
+  "#1e4a6a"
+ ],
+ "scenes": [
+  {
+   "block": "dna",
+   "p": {
+    "mode": "photo"
+   },
+   "lines": [
+    "Dieses Röntgenbild veränderte die Biologie: *Foto 51*.",
+    "Entstanden im Labor von *Rosalind Franklin*."
+   ]
+  },
+  {
+   "block": "dna",
+   "p": {
+    "mode": "spiral"
+   },
+   "lines": [
+    "Es zeigte: Die Erbsubstanz DNA muss *spiralförmig* gebaut sein."
+   ]
+  },
+  {
+   "block": "dna",
+   "p": {
+    "mode": "shared"
+   },
+   "lines": [
+    "Anfang 1953 bekam *James Watson* das Bild zu sehen.",
+    "Franklin wusste davon *nichts*."
+   ]
+  },
+  {
+   "block": "dna",
+   "p": {
+    "mode": "model"
+   },
+   "lines": [
+    "Watson und *Francis Crick* bauten daraus ihr Modell:",
+    "*Zwei Stränge*, gegenläufig, dazwischen die vier Basen.",
+    "Die *Doppelhelix*."
+   ]
+  },
+  {
+   "block": "dna",
+   "p": {
+    "mode": "nobel"
+   },
+   "lines": [
+    "*1962* gab es dafür den Nobelpreis, für Watson, Crick und Maurice Wilkins.",
+    "Franklin war schon 1958 gestorben.",
+    "Ihr Beitrag wurde lange kaum gewürdigt."
+   ]
+  }
+ ],
+ "quiz": [
+  "Welche Rolle spielte Rosalind Franklin bei der Entdeckung der Doppelhelix?",
+  "Ihr Röntgenbild Foto 51 zeigte die Spiralform der DNA",
+  "Sie baute als Erste das Modell aus zwei Strängen",
+  "Sie entdeckte die vier Basen der DNA"
+ ],
+ "sources": [
+  {
+   "t": "DPMA: Rosalind Franklin",
+   "u": "https://dpma.de/dpma/veroeffentlichungen/patentefrauen/rosalindfranklin/index.html"
+  }
+ ]
+}

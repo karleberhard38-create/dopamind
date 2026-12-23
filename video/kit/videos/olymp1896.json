@@ -1,0 +1,74 @@
+{
+ "title": "Die ersten Olympischen Spiele der Neuzeit",
+ "k": "Sport",
+ "pal": [
+  "#0c1630",
+  "#1a2c5a",
+  "#30488a"
+ ],
+ "scenes": [
+  {
+   "block": "olympia",
+   "p": {
+    "mode": "idea"
+   },
+   "lines": [
+    "Die Idee hatte ein Franzose: *Pierre de Coubertin*.",
+    "*1894* schlug er sie auf einer Sportkonferenz in Paris vor."
+   ]
+  },
+  {
+   "block": "olympia",
+   "p": {
+    "mode": "athens"
+   },
+   "lines": [
+    "Zwei Jahre später ging es los: *1896 in Athen*.",
+    "Über *60.000 Zuschauer* kamen ins Stadion."
+   ]
+  },
+  {
+   "block": "olympia",
+   "p": {
+    "mode": "athletes"
+   },
+   "lines": [
+    "Es traten rund *250 Sportler* an.",
+    "Und alle waren *Männer*.",
+    "Frauen durften erst ab *1900* in Paris mitmachen."
+   ]
+  },
+  {
+   "block": "olympia",
+   "p": {
+    "mode": "sports"
+   },
+   "lines": [
+    "Auf dem Programm standen *neun Sportarten*.",
+    "Zum Beispiel Fechten, Schwimmen, Turnen und Ringen."
+   ]
+  },
+  {
+   "block": "olympia",
+   "p": {
+    "mode": "cancel"
+   },
+   "lines": [
+    "Fußball und Kricket fielen aus: zu wenig Teilnehmer.",
+    "Rudern und Segeln wurden wegen *schlechten Wetters* abgesagt."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was war bei den ersten Spielen 1896 anders als heute?",
+  "Es durften nur Männer teilnehmen",
+  "Sie fanden in Paris statt",
+  "Es gab nur eine einzige Sportart"
+ ],
+ "sources": [
+  {
+   "t": "wissen.de: Olympische Spiele 1896",
+   "u": "https://www.wissen.de/olympische-spiele-premiere-der-neuzeit"
+  }
+ ]
+}

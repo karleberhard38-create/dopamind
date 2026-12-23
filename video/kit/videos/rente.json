@@ -1,0 +1,74 @@
+{
+ "title": "Wie funktioniert die gesetzliche Rente?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#0f1a2e",
+  "#1d3358",
+  "#335a8a"
+ ],
+ "scenes": [
+  {
+   "block": "pension",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Dein Rentenbeitrag liegt nicht auf einem Konto für dich.",
+    "Er wird *sofort ausgezahlt*, an die Menschen, die heute in Rente sind."
+   ]
+  },
+  {
+   "block": "pension",
+   "p": {
+    "mode": "umlage"
+   },
+   "lines": [
+    "Das heißt *Umlageverfahren*, oder auch *Generationenvertrag*.",
+    "Wer heute einzahlt, erwirbt dafür einen Anspruch auf seine eigene Rente später."
+   ]
+  },
+  {
+   "block": "pension",
+   "p": {
+    "mode": "robust"
+   },
+   "lines": [
+    "Der Vorteil: Börsencrashs treffen dieses System kaum.",
+    "Dafür hängt alles an *Jobs und Löhnen*.",
+    "Für Schwankungen gibt es eine kleine Reserve."
+   ]
+  },
+  {
+   "block": "pension",
+   "p": {
+    "mode": "demo"
+   },
+   "lines": [
+    "Das Problem: Es gibt immer *mehr Rentner* und *weniger Beschäftigte*.",
+    "Das nennt man *demografischen Wandel*."
+   ]
+  },
+  {
+   "block": "pension",
+   "p": {
+    "mode": "help"
+   },
+   "lines": [
+    "Helfen würden mehr sozialversicherte Jobs, mehr Frauen im Beruf und Einwanderung.",
+    "Merke: Die Rente von heute bezahlen die Beschäftigten von heute."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was passiert mit deinem Rentenbeitrag im Umlageverfahren?",
+  "Er wird direkt an die heutigen Rentner ausgezahlt",
+  "Er wird für dich an der Börse angelegt",
+  "Er liegt auf einem Sparkonto mit deinem Namen"
+ ],
+ "sources": [
+  {
+   "t": "Deutsche Rentenversicherung: Umlageverfahren",
+   "u": "https://www.deutsche-rentenversicherung.de/SharedDocs/FAQ/65_Jahre_Rentenreform/faq_liste_65_jahre_rentenreform_umlageverfahren.html"
+  }
+ ]
+}

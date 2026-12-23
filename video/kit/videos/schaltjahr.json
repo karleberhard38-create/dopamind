@@ -1,0 +1,73 @@
+{
+ "title": "Schaltjahr: Warum fehlt 1900, aber nicht 2000?",
+ "k": "Alltag",
+ "pal": [
+  "#101a24",
+  "#1e3448",
+  "#30547a"
+ ],
+ "scenes": [
+  {
+   "block": "leap",
+   "p": {
+    "mode": "rule"
+   },
+   "lines": [
+    "Alle vier Jahre gibt es einen *29. Februar*.",
+    "Ein Jahr mit *366 Tagen*."
+   ]
+  },
+  {
+   "block": "leap",
+   "p": {
+    "mode": "century"
+   },
+   "lines": [
+    "Aber: Jahre, die durch *100* teilbar sind, sind *keine* Schaltjahre."
+   ]
+  },
+  {
+   "block": "leap",
+   "p": {
+    "mode": "400"
+   },
+   "lines": [
+    "Außer, sie sind auch durch *400* teilbar.",
+    "Deshalb war *2000* ein Schaltjahr."
+   ]
+  },
+  {
+   "block": "leap",
+   "p": {
+    "mode": "1900"
+   },
+   "lines": [
+    "*1900* dagegen nicht.",
+    "Durch 100 teilbar, aber nicht durch 400."
+   ]
+  },
+  {
+   "block": "leap",
+   "p": {
+    "mode": "check"
+   },
+   "lines": [
+    "Und *2028*?",
+    "Durch vier teilbar, nicht durch 100. Also: *Schaltjahr*.",
+    "Diese Regel gilt seit dem Kalender von Papst Gregor, *1582*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Ist das Jahr 2100 ein Schaltjahr?",
+  "Nein, es ist durch 100, aber nicht durch 400 teilbar",
+  "Ja, weil es durch vier teilbar ist",
+  "Ja, weil jedes Jahrhundert mit einem Schaltjahr beginnt"
+ ],
+ "sources": [
+  {
+   "t": "Spektrum: Gregorianischer Kalender",
+   "u": "https://www.spektrum.de/lexikon/geowissenschaften/gregorianischer-kalender/6306"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Wie funktioniert der Treibhauseffekt?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#0a1628",
+  "#16304e",
+  "#2a5070"
+ ],
+ "scenes": [
+  {
+   "block": "green",
+   "p": {
+    "mode": "cold"
+   },
+   "lines": [
+    "Ohne Treibhauseffekt wäre die Erde eine *Eiskugel*.",
+    "Im Schnitt etwa *minus 18 Grad* statt plus 15."
+   ]
+  },
+  {
+   "block": "green",
+   "p": {
+    "mode": "blanket"
+   },
+   "lines": [
+    "Treibhausgase wie CO₂ halten einen Teil der Wärme fest.",
+    "Wie eine *Decke* um die Erde.",
+    "Dieser natürliche Effekt ist *lebenswichtig*."
+   ]
+  },
+  {
+   "block": "green",
+   "p": {
+    "mode": "more"
+   },
+   "lines": [
+    "Das Problem: Es werden *immer mehr* dieser Gase.",
+    "Bis 2019 stieg CO₂ um *fast die Hälfte* gegenüber vorindustriellen Werten."
+   ]
+  },
+  {
+   "block": "green",
+   "p": {
+    "mode": "sun"
+   },
+   "lines": [
+    "Ist es vielleicht die Sonne?",
+    "Kaum. Ihre Strahlung schwankt nur um etwa *0,1 Prozent*."
+   ]
+  },
+  {
+   "block": "green",
+   "p": {
+    "mode": "long"
+   },
+   "lines": [
+    "Und CO₂ bleibt lange.",
+    "Selbst nach *1.000 Jahren* ist noch ein großer Teil in der Luft."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was ist am Treibhauseffekt das eigentliche Problem?",
+  "Dass sich immer mehr Treibhausgase anreichern",
+  "Dass es ihn überhaupt gibt",
+  "Dass die Sonne stärker strahlt"
+ ],
+ "sources": [
+  {
+   "t": "Umweltbundesamt: Treibhauseffekt",
+   "u": "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt"
+  }
+ ]
+}

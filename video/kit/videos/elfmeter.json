@@ -1,0 +1,73 @@
+{
+ "title": "Elfmeter: Welche Regeln gelten beim Strafstoß?",
+ "k": "Sport",
+ "pal": [
+  "#0a1a0e",
+  "#14361c",
+  "#1f5a2e"
+ ],
+ "scenes": [
+  {
+   "block": "penalty",
+   "p": {
+    "mode": "intro"
+   },
+   "lines": [
+    "Den Elfmeter gibt es seit *1891*.",
+    "Vorher dachte man: Ein echter Gentleman foult nicht absichtlich."
+   ]
+  },
+  {
+   "block": "penalty",
+   "p": {
+    "mode": "ball"
+   },
+   "lines": [
+    "Der Ball muss *ruhig* auf der Strafstoßmarke liegen.",
+    "Und er muss nach *vorne* gespielt werden."
+   ]
+  },
+  {
+   "block": "penalty",
+   "p": {
+    "mode": "keeper"
+   },
+   "lines": [
+    "Der Torwart muss auf der *Torlinie* stehen, bis geschossen wird.",
+    "Beim Schuss muss ein Teil eines Fußes die Linie berühren oder dahinter sein."
+   ]
+  },
+  {
+   "block": "penalty",
+   "p": {
+    "mode": "others"
+   },
+   "lines": [
+    "Alle anderen Spieler müssen mindestens *9,15 Meter* weg sein.",
+    "Außerhalb des Strafraums, hinter dem Ball."
+   ]
+  },
+  {
+   "block": "penalty",
+   "p": {
+    "mode": "twice"
+   },
+   "lines": [
+    "Und der Schütze darf den Ball nicht direkt *ein zweites Mal* spielen.",
+    "Erst muss ihn ein anderer Spieler berühren."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was darf der Torwart beim Elfmeter bis zum Schuss NICHT?",
+  "Mit beiden Füßen vor die Torlinie laufen",
+  "Sich auf der Linie seitlich bewegen",
+  "Den Schützen ansehen"
+ ],
+ "sources": [
+  {
+   "t": "IFAB: The Penalty Kick",
+   "u": "https://www.theifab.com/laws/latest/the-penalty-kick/"
+  }
+ ]
+}

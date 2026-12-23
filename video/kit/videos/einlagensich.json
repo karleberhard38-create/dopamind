@@ -1,0 +1,74 @@
+{
+ "title": "Wie sicher ist dein Geld, wenn eine Bank pleitegeht?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#0c1c1c",
+  "#16383a",
+  "#25605e"
+ ],
+ "scenes": [
+  {
+   "block": "deposit",
+   "p": {
+    "mode": "bust"
+   },
+   "lines": [
+    "Deine Bank geht pleite.",
+    "Ist dein Erspartes jetzt weg?",
+    "*Nein.*"
+   ]
+  },
+  {
+   "block": "deposit",
+   "p": {
+    "mode": "limit"
+   },
+   "lines": [
+    "In der EU sind bis zu *100.000 Euro* pro Kunde und Bank gesetzlich geschützt.",
+    "Das gilt für Girokonto, Tagesgeld und Festgeld."
+   ]
+  },
+  {
+   "block": "deposit",
+   "p": {
+    "mode": "perbank"
+   },
+   "lines": [
+    "Konten bei *derselben* Bank werden zusammengerechnet.",
+    "Bei zwei Banken sind es zweimal 100.000 Euro."
+   ]
+  },
+  {
+   "block": "deposit",
+   "p": {
+    "mode": "fast"
+   },
+   "lines": [
+    "Das Geld soll in der Regel innerhalb von *sieben Arbeitstagen* zurück sein."
+   ]
+  },
+  {
+   "block": "deposit",
+   "p": {
+    "mode": "notcovered"
+   },
+   "lines": [
+    "Aber Achtung: *Aktien und Fonds* sind nicht durch die Einlagensicherung geschützt.",
+    "Kursverluste an der Börse zahlt dir niemand zurück.",
+    "Geschützt ist nur Geld auf *Konten*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was schützt die gesetzliche Einlagensicherung NICHT?",
+  "Kursverluste bei Aktien und Fonds",
+  "Geld auf dem Girokonto",
+  "Festgeld bis 100.000 Euro"
+ ],
+ "sources": [
+  {
+   "t": "BaFin: Einlagensicherung",
+   "u": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einlagensicherung-anlegerentschaedigung/einlagensicherung-anlegerentschaedigung_node.html"
+  }
+ ]
+}

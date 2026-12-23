@@ -1,0 +1,74 @@
+{
+ "title": "Leitungswasser: Wirklich so sicher wie sein Ruf?",
+ "k": "Alltag",
+ "pal": [
+  "#06182a",
+  "#0e2e4e",
+  "#1a4e7a"
+ ],
+ "scenes": [
+  {
+   "block": "tap",
+   "p": {
+    "mode": "price"
+   },
+   "lines": [
+    "Leitungswasser ist etwa *100-mal günstiger* als Wasser aus der Flasche.",
+    "Aber kann man es auch bedenkenlos trinken?"
+   ]
+  },
+  {
+   "block": "tap",
+   "p": {
+    "mode": "quality"
+   },
+   "lines": [
+    "In Deutschland meistens *ja*.",
+    "Bis zum Hausanschluss ist die Qualität fast überall sehr gut."
+   ]
+  },
+  {
+   "block": "tap",
+   "p": {
+    "mode": "house"
+   },
+   "lines": [
+    "Probleme entstehen eher *im Haus*.",
+    "Ab der Wasseruhr ist der Hausbesitzer verantwortlich.",
+    "Kritisch sind vor allem alte *Bleileitungen*."
+   ]
+  },
+  {
+   "block": "tap",
+   "p": {
+    "mode": "stale"
+   },
+   "lines": [
+    "Wasser, das *länger als vier Stunden* im Rohr stand, ist nicht mehr frisch."
+   ]
+  },
+  {
+   "block": "tap",
+   "p": {
+    "mode": "run"
+   },
+   "lines": [
+    "Der Tipp: *Laufen lassen*, bis es kühl aus dem Hahn kommt.",
+    "Das dauert bis zu 30 Sekunden.",
+    "Und zum Trinken immer *kaltes* Wasser nehmen."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was solltest du tun, wenn das Wasser lange im Rohr stand?",
+  "Es laufen lassen, bis es kühl aus dem Hahn kommt",
+  "Es kurz aufkochen und dann trinken",
+  "Warmes Wasser nehmen, weil es sauberer ist"
+ ],
+ "sources": [
+  {
+   "t": "Umweltbundesamt: Trinkwasser",
+   "u": "https://www.umweltbundesamt.de/themen/trinkwasser-das-beste-lebensmittel"
+  }
+ ]
+}
