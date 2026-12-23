@@ -6,6 +6,7 @@ import base64, json, os, subprocess, sys, time, urllib.request, urllib.error, wa
 sys.path.insert(0, os.path.dirname(__file__))
 from align import align
 from trim_tts import schnitt
+from endfix import putzen
 
 KEY = os.environ['GEMINI_API_KEY']; BASE = 'https://generativelanguage.googleapis.com/v1beta'
 VOICE = os.environ.get('TTS_VOICE', 'Bodi'); LOG = []
@@ -66,7 +67,7 @@ def main():
             ende = schnitt(wav)  # Gemini hängt am Schluss ein Knacken an
             subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', wav, '-af', f'atrim=0:{ende:.3f},loudnorm=I=-16:TP=-1.5,afade=t=in:d=0.04,areverse,afade=t=in:d=0.04,areverse,apad=pad_dur=0.12,adelay=150:all=1', '-ac', '1', '-ar', '44100', '-b:a', '128k', mp3], check=True)
             S, st = align(wav, lines); os.remove(wav)
-            dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3], capture_output=True, text=True).stdout)
+            knack, dur = putzen(mp3); log('  End-Knacken', 'entfernt bei %.2f' % knack if knack else 'keins')
             timing.append({'src': f"s{si}.mp3", 'at': [round(max(0, t - .05) + (.15 if i else 0), 2) for i, t in enumerate(st)], 't1': round(dur, 2)})
             log(v['id'], 'Szene', si, 'fertig', model, timing[-1]); time.sleep(8)
         json.dump({'model': reihe[min(AKTIV['i'], len(reihe) - 1)], 'voice': voice, 'scenes': timing}, open(f'{out}/timing.json', 'w'), indent=1)

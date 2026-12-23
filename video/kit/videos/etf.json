@@ -83,5 +83,55 @@
    "t": "Verbraucherzentrale",
    "u": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/etf-fuer-anfaenger-die-haeufigsten-fragen-einfach-erklaert-109444"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/etf-v0.mp3",
+   "at": [
+    0,
+    3.15,
+    7.08,
+    10.29
+   ],
+   "t1": 12.59
+  },
+  {
+   "src": "audio/etf-v1.mp3",
+   "at": [
+    0,
+    2.74,
+    5.84
+   ],
+   "t1": 10.4
+  },
+  {
+   "src": "audio/etf-v2.mp3",
+   "at": [
+    0,
+    2.04,
+    8.22
+   ],
+   "t1": 9.96
+  },
+  {
+   "src": "audio/etf-v3.mp3",
+   "at": [
+    0,
+    4.0,
+    6.17
+   ],
+   "t1": 8.23
+  },
+  {
+   "src": "audio/etf-v4.mp3",
+   "at": [
+    0,
+    2.72,
+    8.75,
+    13.76
+   ],
+   "t1": 16.09
+  }
+ ],
+ "voiceName": "Bodi"
 }

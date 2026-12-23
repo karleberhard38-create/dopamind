@@ -79,5 +79,52 @@
    "t": "World Athletics",
    "u": "https://worldathletics.org/news/news/usain-bolt-958-sekunden-weltrekord-in-berli"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/bolt958-v0.mp3",
+   "at": [
+    0,
+    4.7,
+    8.34
+   ],
+   "t1": 10.22
+  },
+  {
+   "src": "audio/bolt958-v1.mp3",
+   "at": [
+    0,
+    1.13,
+    4.0
+   ],
+   "t1": 6.94
+  },
+  {
+   "src": "audio/bolt958-v2.mp3",
+   "at": [
+    0,
+    1.27,
+    3.45
+   ],
+   "t1": 5.36
+  },
+  {
+   "src": "audio/bolt958-v3.mp3",
+   "at": [
+    0,
+    3.11,
+    7.34
+   ],
+   "t1": 10.09
+  },
+  {
+   "src": "audio/bolt958-v4.mp3",
+   "at": [
+    0,
+    2.73
+   ],
+   "t1": 6.04
+  }
+ ],
+ "voiceName": "Bodi"
 }

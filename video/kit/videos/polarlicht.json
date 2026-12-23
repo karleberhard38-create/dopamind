@@ -72,5 +72,53 @@
    "t": "Canadian Space Agency",
    "u": "https://asc-csa.gc.ca/eng/astronomy/auroramax/sun-aurora.asp"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/polarlicht-v0.mp3",
+   "at": [
+    0,
+    3.16,
+    8.22
+   ],
+   "t1": 9.92
+  },
+  {
+   "src": "audio/polarlicht-v1.mp3",
+   "at": [
+    0,
+    0.92,
+    5.52
+   ],
+   "t1": 7.12
+  },
+  {
+   "src": "audio/polarlicht-v2.mp3",
+   "at": [
+    0,
+    3.23,
+    6.85
+   ],
+   "t1": 10.95
+  },
+  {
+   "src": "audio/polarlicht-v3.mp3",
+   "at": [
+    0,
+    4.77,
+    7.68
+   ],
+   "t1": 9.95
+  },
+  {
+   "src": "audio/polarlicht-v4.mp3",
+   "at": [
+    0,
+    2.08,
+    6.68
+   ],
+   "t1": 9.4
+  }
+ ],
+ "voiceName": "Bodi"
 }
