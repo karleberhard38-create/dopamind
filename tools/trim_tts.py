@@ -1,23 +1,32 @@
-"""Schneidet das Störgeräusch ab, das Gemini TTS ans Ende jeder Aufnahme hängt
-(kurze Pause, dann ein lauter Knack von ~50 ms). Gibt die Länge der sauberen Sprache zurück."""
+"""Schneidet das Störgeräusch ab, das Gemini TTS ans Ende jeder Aufnahme hängt.
+Erkennungsmerkmal (gemessen): nach mindestens 40 ms Stille kommen 3–6 Fenster (je 10 ms) mit fast
+gleich hohem Pegel um 0,8 – ein "flacher" Knack – und danach ein kurzer abklingender Nachhall.
+Echte Wörter (z. B. das letzte "Blau") haben einen schwankenden Pegel und bleiben erhalten."""
 import subprocess, sys, numpy as np
+
+def huelle(f, w=441):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 's16le', '-ac', '1', '-ar', '44100', '-'], capture_output=True).stdout
+    a = np.frombuffer(raw, np.int16).astype(float) / 32768
+    return [float(np.abs(a[i:i + w]).max()) for i in range(0, len(a) - w, w)]
+
 def sauberes_ende(f):
-    raw = subprocess.run(['ffmpeg','-v','error','-i',f,'-f','s16le','-ac','1','-ar','44100','-'],capture_output=True).stdout
-    a = np.frombuffer(raw, np.int16).astype(float) / 32768; w = 441
-    env = [np.abs(a[i:i+w]).max() for i in range(0, len(a) - w, w)]
-    n = len(env); last = max(i for i in range(n) if env[i] > .03)
-    # vom Ende rückwärts: Knack-Blöcke überspringen, die hinter einer Stille-Lücke liegen und kurz sind
-    end = last
-    for _ in range(3):
-        j = end
-        while j > 0 and env[j] > .03: j -= 1           # Anfang des letzten lauten Blocks
-        block = end - j
-        k = j
-        while k > 0 and env[k] <= .03: k -= 1          # Lücke davor
-        gap = j - k
-        if gap >= 2 and block <= 25 and n - j < 120:   # kurzer Block nach Lücke am Schluss = Störgeräusch
-            end = k
-        else: break
-    return (end + 1) * w / 44100
+    env = huelle(f); n = len(env); fenster = 0.01
+    start = max(0, n - 120)                       # nur in der letzten 1,2 s suchen
+    for i in range(n - 3, start, -1):
+        flach = env[i:i + 3]
+        if min(flach) > .7 and max(flach) - min(flach) < .06 and max(env[max(0, i - 3):i]) < .08:
+            return i * fenster                    # alles ab dem Knack weg; die Stille davor bleibt
+    letzte = max((i for i in range(n) if env[i] > .03), default=n - 1)
+    return (letzte + 1) * fenster                 # kein Knack gefunden: nur Stille am Ende kürzen
+
 if __name__ == '__main__':
-    for f in sys.argv[1:]: print(f, round(sauberes_ende(f), 3))
+    for f in sys.argv[1:]: print(f, round(sauberes_ende(f), 2))
+
+def sprachende(f, bis=None):
+    env = huelle(f); k = len(env) if bis is None else int(round(bis / .01))
+    return (max((i for i in range(min(k, len(env))) if env[i] > .03), default=0) + 1) * .01
+
+def schnitt(f):
+    """Schnittpunkt: hinter dem letzten Wort (plus 80 ms Ausklang), aber immer vor dem Knack."""
+    k = sauberes_ende(f)
+    return min(k, sprachende(f, k) + .08)
