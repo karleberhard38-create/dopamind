@@ -70,5 +70,53 @@
    "t": "LMU München",
    "u": "https://www.lmu.de/de/newsroom/newsuebersicht/news/zwischen-den-eruptionen-bohrungen-liefern-einblicke-ins-magma-2e5d6d90.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/vulkan-v0.mp3",
+   "at": [
+    0,
+    5.28,
+    8.69
+   ],
+   "t1": 10.0
+  },
+  {
+   "src": "audio/vulkan-v1.mp3",
+   "at": [
+    0,
+    2.93,
+    7.27
+   ],
+   "t1": 9.74
+  },
+  {
+   "src": "audio/vulkan-v2.mp3",
+   "at": [
+    0,
+    3.22,
+    5.15
+   ],
+   "t1": 8.02
+  },
+  {
+   "src": "audio/vulkan-v3.mp3",
+   "at": [
+    0,
+    3.8,
+    5.5
+   ],
+   "t1": 9.53
+  },
+  {
+   "src": "audio/vulkan-v4.mp3",
+   "at": [
+    0,
+    2.3,
+    6.29
+   ],
+   "t1": 9.85
+  }
+ ],
+ "voiceName": "Charon"
 }
