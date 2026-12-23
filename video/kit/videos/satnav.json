@@ -76,5 +76,51 @@
    "t": "DLR School Lab: Mit Satelliten navigieren",
    "u": "https://www.dlr.de/de/schoollab/standorte/neustrelitz/experimente/mit-satelliten-navigieren"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/satnav-v0.mp3",
+   "at": [
+    0,
+    2.6,
+    3.81
+   ],
+   "t1": 5.64
+  },
+  {
+   "src": "audio/satnav-v1.mp3",
+   "at": [
+    0,
+    4.34
+   ],
+   "t1": 7.68
+  },
+  {
+   "src": "audio/satnav-v2.mp3",
+   "at": [
+    0,
+    3.52,
+    8.14
+   ],
+   "t1": 10.35
+  },
+  {
+   "src": "audio/satnav-v3.mp3",
+   "at": [
+    0,
+    3.17
+   ],
+   "t1": 7.43
+  },
+  {
+   "src": "audio/satnav-v4.mp3",
+   "at": [
+    0,
+    1.76,
+    7.43
+   ],
+   "t1": 10.44
+  }
+ ],
+ "voiceName": "Charon"
 }

@@ -76,5 +76,51 @@
    "t": "Universität Oldenburg: Cryptochrom 4",
    "u": "https://idw-online.de/de/news771276"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/zugvogel-v0.mp3",
+   "at": [
+    0,
+    4.03
+   ],
+   "t1": 6.36
+  },
+  {
+   "src": "audio/zugvogel-v1.mp3",
+   "at": [
+    0,
+    4.77,
+    7.6
+   ],
+   "t1": 9.76
+  },
+  {
+   "src": "audio/zugvogel-v2.mp3",
+   "at": [
+    0,
+    3.48,
+    5.42
+   ],
+   "t1": 7.85
+  },
+  {
+   "src": "audio/zugvogel-v3.mp3",
+   "at": [
+    0,
+    2.02,
+    8.61
+   ],
+   "t1": 10.4
+  },
+  {
+   "src": "audio/zugvogel-v4.mp3",
+   "at": [
+    0,
+    4.28
+   ],
+   "t1": 6.19
+  }
+ ],
+ "voiceName": "Aoede"
 }

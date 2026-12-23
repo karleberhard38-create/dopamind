@@ -73,5 +73,52 @@
    "t": "CORDIS (EU-Kommission): Wie das Chamäleon seine Farbe wechselt",
    "u": "https://cordis.europa.eu/article/id/116503-trending-science-researchers-reveal-how-the-chameleon-changes-colour/de"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/chamaeleon-v0.mp3",
+   "at": [
+    0,
+    4.15,
+    6.77
+   ],
+   "t1": 7.86
+  },
+  {
+   "src": "audio/chamaeleon-v1.mp3",
+   "at": [
+    0,
+    3.55,
+    7.12
+   ],
+   "t1": 9.2
+  },
+  {
+   "src": "audio/chamaeleon-v2.mp3",
+   "at": [
+    0,
+    4.6,
+    7.17
+   ],
+   "t1": 9.46
+  },
+  {
+   "src": "audio/chamaeleon-v3.mp3",
+   "at": [
+    0,
+    3.86
+   ],
+   "t1": 8.25
+  },
+  {
+   "src": "audio/chamaeleon-v4.mp3",
+   "at": [
+    0,
+    1.39,
+    2.81
+   ],
+   "t1": 4.75
+  }
+ ],
+ "voiceName": "Leda"
 }

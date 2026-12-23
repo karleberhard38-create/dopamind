@@ -73,5 +73,52 @@
    "t": "Apotheken Umschau: Warum wachsen Axolotln Gliedmaßen nach?",
    "u": "https://www.apotheken-umschau.de/medikamente/axolotl-wachsen-gliedmassen-nach-regeneration-wie-machen-tiere-das-1069731.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/axolotl-v0.mp3",
+   "at": [
+    0,
+    4.52,
+    7.52
+   ],
+   "t1": 9.87
+  },
+  {
+   "src": "audio/axolotl-v1.mp3",
+   "at": [
+    0,
+    1.49,
+    4.76
+   ],
+   "t1": 7.49
+  },
+  {
+   "src": "audio/axolotl-v2.mp3",
+   "at": [
+    0,
+    3.98,
+    6.52
+   ],
+   "t1": 11.1
+  },
+  {
+   "src": "audio/axolotl-v3.mp3",
+   "at": [
+    0,
+    4.15,
+    6.25
+   ],
+   "t1": 8.31
+  },
+  {
+   "src": "audio/axolotl-v4.mp3",
+   "at": [
+    0,
+    2.62
+   ],
+   "t1": 6.01
+  }
+ ],
+ "voiceName": "Puck"
 }
