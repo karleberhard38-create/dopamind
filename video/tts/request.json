@@ -2,48 +2,53 @@
  "voice": "Bodi",
  "videos": [
   {
-   "id": "gezeiten",
-   "script": "video/kit/videos/gezeiten.json",
-   "voice": "Kore",
-   "models": [
-    "models/gemini-2.5-flash-preview-tts",
-    "models/gemini-2.5-pro-preview-tts"
-   ]
-  },
-  {
-   "id": "apollo11",
-   "script": "video/kit/videos/apollo11.json",
-   "voice": "Charon",
-   "models": [
-    "models/gemini-2.5-flash-preview-tts",
-    "models/gemini-2.5-pro-preview-tts"
-   ]
-  },
-  {
-   "id": "kolibri",
-   "script": "video/kit/videos/kolibri.json",
+   "id": "chamaeleon",
+   "script": "video/kit/videos/chamaeleon.json",
    "voice": "Leda",
    "models": [
     "models/gemini-2.5-flash-preview-tts",
-    "models/gemini-2.5-pro-preview-tts"
+    "models/gemini-2.5-pro-preview-tts",
+    "models/gemini-3.8-flash-lite-tts"
    ]
   },
   {
-   "id": "schwarzloch",
-   "script": "video/kit/videos/schwarzloch.json",
+   "id": "axolotl",
+   "script": "video/kit/videos/axolotl.json",
    "voice": "Puck",
    "models": [
     "models/gemini-2.5-flash-preview-tts",
-    "models/gemini-2.5-pro-preview-tts"
+    "models/gemini-2.5-pro-preview-tts",
+    "models/gemini-3.8-flash-lite-tts"
    ]
   },
   {
-   "id": "bienentanz",
-   "script": "video/kit/videos/bienentanz.json",
+   "id": "fotosynthese",
+   "script": "video/kit/videos/fotosynthese.json",
+   "voice": "Kore",
+   "models": [
+    "models/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-pro-preview-tts",
+    "models/gemini-3.8-flash-lite-tts"
+   ]
+  },
+  {
+   "id": "satnav",
+   "script": "video/kit/videos/satnav.json",
+   "voice": "Charon",
+   "models": [
+    "models/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-pro-preview-tts",
+    "models/gemini-3.8-flash-lite-tts"
+   ]
+  },
+  {
+   "id": "zugvogel",
+   "script": "video/kit/videos/zugvogel.json",
    "voice": "Aoede",
    "models": [
     "models/gemini-2.5-flash-preview-tts",
-    "models/gemini-2.5-pro-preview-tts"
+    "models/gemini-2.5-pro-preview-tts",
+    "models/gemini-3.8-flash-lite-tts"
    ]
   }
  ]

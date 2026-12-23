@@ -1,0 +1,80 @@
+{
+ "title": "Wie funktioniert Satellitennavigation?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#050a18",
+  "#0d1a3a",
+  "#1d3366"
+ ],
+ "scenes": [
+  {
+   "block": "gps",
+   "p": {
+    "mode": "listen"
+   },
+   "lines": [
+    "Dein Navi sendet nichts zum Satelliten.",
+    "Es *empfängt* nur.",
+    "Der Satellit kann dich also gar nicht orten."
+   ]
+  },
+  {
+   "block": "gps",
+   "p": {
+    "mode": "four"
+   },
+   "lines": [
+    "Die Satelliten kreisen in über *20.000 Kilometern* Höhe.",
+    "Für eine eindeutige Position braucht dein Navi mindestens *vier* davon."
+   ]
+  },
+  {
+   "block": "gps",
+   "p": {
+    "mode": "time"
+   },
+   "lines": [
+    "Die Entfernung berechnet es aus der *Laufzeit* des Signals.",
+    "Das ist mit Lichtgeschwindigkeit unterwegs, knapp *300.000 Kilometer pro Sekunde*.",
+    "Deshalb muss die Zeit extrem genau gemessen werden."
+   ]
+  },
+  {
+   "block": "gps",
+   "p": {
+    "mode": "clock"
+   },
+   "lines": [
+    "Dafür haben die Satelliten *Atomuhren* an Bord.",
+    "Bei Galileo dürfen sie in einer Million Jahren nur um *eine Sekunde* abweichen."
+   ]
+  },
+  {
+   "block": "gps",
+   "p": {
+    "mode": "einstein"
+   },
+   "lines": [
+    "Und Einstein spielt auch mit.",
+    "Oben gehen die Uhren anders als auf der Erde, denn Tempo und Abstand zur Erde beeinflussen die Zeit.",
+    "Wird das eingerechnet, stimmt die Position auf *wenige Meter*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie viele Satelliten braucht ein Navi mindestens für eine eindeutige Position?",
+  "Mindestens vier",
+  "Genau einen",
+  "Mindestens zwei"
+ ],
+ "sources": [
+  {
+   "t": "DLR: Wenn sich das Navi mit den Satelliten unterhält",
+   "u": "https://www.dlr.de/de/next/verkehr/satellitennavigation/wenn-sich-das-navi-mit-den-satelliten-unterhalt"
+  },
+  {
+   "t": "DLR School Lab: Mit Satelliten navigieren",
+   "u": "https://www.dlr.de/de/schoollab/standorte/neustrelitz/experimente/mit-satelliten-navigieren"
+  }
+ ]
+}

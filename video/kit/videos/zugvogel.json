@@ -1,0 +1,80 @@
+{
+ "title": "Wie finden Zugvögel ihren Weg?",
+ "k": "Biologie",
+ "pal": [
+  "#0a1428",
+  "#1a2f55",
+  "#3a5a8a"
+ ],
+ "scenes": [
+  {
+   "block": "flock",
+   "p": {
+    "mode": "test"
+   },
+   "lines": [
+    "Zugvögel finden ihren Weg sogar, wenn man sie an einen fremden Ort bringt.",
+    "Getestet wurde das an *Katzendrosseln*."
+   ]
+  },
+  {
+   "block": "flock",
+   "p": {
+    "mode": "move"
+   },
+   "lines": [
+    "Forschende brachten sie über Nacht *1.100 Kilometer* nach Osten.",
+    "Danach flogen die Vögel nach Südwesten oder Westen,",
+    "also zurück in Richtung ihrer Route."
+   ]
+  },
+  {
+   "block": "flock",
+   "p": {
+    "mode": "smell"
+   },
+   "lines": [
+    "Bei einer zweiten Gruppe war der *Geruchssinn* gestört.",
+    "Sie flog in eine *andere Richtung*.",
+    "Der Geruch hilft ihnen also bei der Navigation."
+   ]
+  },
+  {
+   "block": "flock",
+   "p": {
+    "mode": "magnet"
+   },
+   "lines": [
+    "Und das Magnetfeld?",
+    "Beim Rotkehlchen gilt ein Eiweiß in der Netzhaut als Kandidat für den Magnetsensor: *Cryptochrom 4*.",
+    "Gezeigt wurde das bisher nur im Labor."
+   ]
+  },
+  {
+   "block": "flock",
+   "p": {
+    "mode": "open"
+   },
+   "lines": [
+    "Ob das auch in den Augen der Vögel so abläuft, ist noch *nicht nachgewiesen*.",
+    "Die Forschung ist also noch nicht fertig."
+   ]
+  }
+ ],
+ "quiz": [
+  "Welcher gestörte Sinn ließ die Katzendrosseln in eine andere Richtung fliegen?",
+  "Der Geruchssinn",
+  "Das Gehör",
+  "Das Sehvermögen"
+ ],
+ "sources": [
+  {
+   "t": "Max-Planck-Gesellschaft: Geruchssinn als Navigationskarte",
+   "u": "https://www.mpg.de/572464/pressemitteilung200912171"
+  },
+  {
+   "t": "Universität Oldenburg: Cryptochrom 4",
+   "u": "https://idw-online.de/de/news771276"
+  }
+ ]
+}
