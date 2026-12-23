@@ -90,31 +90,31 @@ function softStop(a,cb){const v0=a.volume;let k=0;const t=setInterval(()=>{k++;a
 // Jede Szene: Bild (draw) + Sätze. Sätze werden gesprochen und als Untertitel gezeigt.
 // *Wort* wird im Untertitel gelb hervorgehoben.
 const SCENES=[
- {tag:'Wissenschaft',draw:'sky',t0:0,t1:7.4,at:[0, 1.37, 4.65, 6.49],lines:[
+ {tag:'Wissenschaft',draw:'sky',t0:0,t1:7.55,at:[0, 1.52, 4.8, 6.64],lines:[
   'Schau mal nach oben.',
   'Da oben ist nur Luft. Kein Dach, keine Farbe.',
   'Und trotzdem ist der Himmel *blau*.',
   'Wie kann das sein?']},
- {tag:'Streuung',draw:'scatter',t0:0,t1:10.72,at:[0, 2.25, 6.09, 8.28],lines:[
+ {tag:'Streuung',draw:'scatter',t0:0,t1:10.87,at:[0, 2.4, 6.24, 8.43],lines:[
   'Sonnenlicht rast durch die Luft.',
   'Dabei prallt es an winzigen Luftteilchen ab.',
   'Und fliegt in *alle Richtungen* weiter.',
   'Das nennt man *Rayleigh-Streuung*.']},
  {quiz:1},
- {tag:'Wellen',draw:'waves',t0:0,t1:15.13,at:[0, 2.94, 4.77, 6.98, 9.16, 12.42],lines:[
+ {tag:'Wellen',draw:'waves',t0:0,t1:15.28,at:[0, 3.09, 4.92, 7.13, 9.31, 12.57],lines:[
   'Sonnenlicht ist ein Mix aus allen Farben.',
   'Und jede Farbe ist eine Welle.',
   'Rot hat *lange*, gemütliche Wellen.',
   'Blau hat *kurze*, schnelle Wellen.',
   'Und genau die kurzen werden viel stärker gestreut.',
   'Deshalb kommt Blau von überall am Himmel zu dir.']},
- {tag:'Dein Auge',draw:'eye',t0:0,t1:13.62,at:[0, 0.84, 5.13, 8.98, 12.29],lines:[
+ {tag:'Dein Auge',draw:'eye',t0:0,t1:13.77,at:[0, 0.99, 5.28, 9.13, 12.44],lines:[
   'Moment mal.',
   'Violett hat noch kürzere Wellen. Warum ist der Himmel dann nicht lila?',
   'Erstens: Im Sonnenlicht steckt *weniger Violett* als Blau.',
   'Zweitens: Deine Augen sehen *Blau viel besser*.',
   'Also gewinnt Blau.']},
- {tag:'Sonnenuntergang',draw:'sunset',t0:0,t1:14.23,at:[0, 1.23, 6.37, 9.33, 12.01],lines:[
+ {tag:'Sonnenuntergang',draw:'sunset',t0:0,t1:14.38,at:[0, 1.38, 6.52, 9.48, 12.16],lines:[
   'Und abends?',
   'Dann steht die Sonne tief. Ihr Licht muss einen *viel längeren Weg* durch die Luft.',
   'Unterwegs wird fast das ganze Blau weggestreut.',
@@ -133,7 +133,7 @@ const nScenes=SCENES.filter(s=>!s.quiz).length;
 
 // ---------- Stimme: Karls Aufnahme ----------
 // Ein einziger Player (auf dem iPhone reicht dann ein Tipp zum Freischalten), Quelle wechselt pro Szene
-let n=0;SCENES.forEach(x=>{if(!x.quiz)x.src='voice'+(++n)+'.mp3'});
+let n=0;SCENES.forEach(x=>{if(!x.quiz)x.src='voice'+(++n)+'.mp3?v=4'});
 const audio=new Audio(SCENES[0].src);audio.preload='auto';let muted=false,tok=0;
 function stopSpeech(){tok++;audio.pause()}
 // Spielt eine Szene aus der Aufnahme ab und blendet die Untertitel passend ein.
