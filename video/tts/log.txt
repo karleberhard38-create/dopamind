@@ -1,0 +1,7 @@
+TTS-Modelle: ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-2.5-pro-preview-tts']
+nehme models/gemini-2.5-flash-preview-tts Bodi
+HTTP 400 {
+  "error": {
+    "code": 400,
+    "message": "Voice name Bodi is not supported. Allowed voice names are: achernar, achird, algenib, algieba, alnilam, aoede, autonoe, callirrhoe, charon, despina, enceladus, erinome, fenrir, gacrux, iapetus, kore, laomedeia, leda, orus, puck, pulcherrima, rasalgethi, sadachbia, sadaltager, schedar, sulafat, umbriel, vindemiatrix, zephyr, zubenelgenubi",
+    "statu
