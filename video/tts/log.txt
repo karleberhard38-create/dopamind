@@ -1,32 +1,79 @@
 TTS-Modelle: ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-2.5-pro-preview-tts']
 Reihenfolge ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview'] Bodi
-gezeiten Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.86, 6.14], 't1': 9.2} 
-gezeiten Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 1.94, 5.73], 't1': 8.94} 
-gezeiten Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.21, 9.39], 't1': 13.6} 
-gezeiten Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.19, 10.61], 't1': 14.79} 
-gezeiten Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.74, 4.57], 't1': 7.37} 
-gezeiten fertig models/gemini-2.5-flash-preview-tts Kore
-apollo11 Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 0.61, 3.56], 't1': 6.36} 
-apollo11 Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.41, 7.49], 't1': 14.6} 
-apollo11 Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.03, 6.48], 't1': 8.05} 
-apollo11 Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.32, 5.7], 't1': 7.81} 
-apollo11 Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.59, 9.3], 't1': 10.9} 
-apollo11 fertig models/gemini-2.5-flash-preview-tts Charon
-kolibri Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.33, 7.71], 't1': 9.57} 
-kolibri Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.75, 8.15], 't1': 12.19} 
-kolibri Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.26, 5.36], 't1': 7.88} 
-kolibri Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.34, 5.19], 't1': 8.32} 
-kolibri Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.42, 6.67], 't1': 10.35} 
-kolibri fertig models/gemini-2.5-flash-preview-tts Leda
-schwarzloch Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 6.08, 12.15], 't1': 15.83} 
-schwarzloch Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.95, 6.33], 't1': 10.18} 
-schwarzloch Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.43], 't1': 4.98} 
-schwarzloch Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.58, 8.74], 't1': 11.54} 
-schwarzloch Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.03, 4.45], 't1': 9.81} 
-schwarzloch fertig models/gemini-2.5-flash-preview-tts Puck
-bienentanz Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.92, 6.08], 't1': 7.76} 
-bienentanz Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.74], 't1': 6.96} 
-bienentanz Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.65, 6.94], 't1': 9.92} 
-bienentanz Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.22, 4.68], 't1': 9.21} 
-bienentanz Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.49], 't1': 8.11} 
-bienentanz fertig models/gemini-2.5-flash-preview-tts Aoede
+chamaeleon Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.15, 6.77], 't1': 7.86} 
+chamaeleon Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.55, 7.12], 't1': 9.2} 
+chamaeleon Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.6, 7.17], 't1': 9.46} 
+chamaeleon Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.86], 't1': 8.25} 
+chamaeleon Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.39, 2.81], 't1': 4.75} 
+chamaeleon fertig models/gemini-2.5-flash-preview-tts Leda
+axolotl Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.52, 7.52], 't1': 9.87} 
+axolotl Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 1.49, 4.76], 't1': 7.49} 
+axolotl Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.98, 6.52], 't1': 11.1} 
+axolotl Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.15, 6.25], 't1': 8.31} 
+axolotl Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.62], 't1': 6.01} Knacken
+axolotl fertig models/gemini-2.5-flash-preview-tts Puck
+fotosynthese Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 1.97, 4.72], 't1': 8.52} 
+fotosynthese Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.99], 't1': 6.67} 
+fotosynthese Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.94, 5.6], 't1': 8.24} 
+fotosynthese Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.77], 't1': 7.19} 
+fotosynthese Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 7.52, 9.94], 't1': 11.19} 
+fotosynthese fertig models/gemini-2.5-flash-preview-tts Kore
+satnav Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.6, 3.81], 't1': 5.64} 
+satnav Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.34], 't1': 7.68} 
+satnav Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.52, 8.14], 't1': 10.35} 
+satnav Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.17], 't1': 7.43} 
+satnav Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.76, 7.43], 't1': 10.44} 
+satnav fertig models/gemini-2.5-flash-preview-tts Charon
+HTTP 429 models/gemini-2.5-flash-preview-tts {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-2.5-flash-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h1m8.873530801s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.5-flash-tts",
+              "location": "global"
+            },
+            "quotaValue": "10"
+
+wechsle Modell -> models/gemini-2.5-pro-preview-tts
+HTTP 429 models/gemini-2.5-pro-preview-tts {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h1m8.80734544s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com
+wechsle Modell -> models/gemini-3.8-flash-lite-tts
+zugvogel Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.03], 't1': 6.36} 
+zugvogel Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.77, 7.6], 't1': 9.76} 
+zugvogel Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.48, 5.42], 't1': 7.85} 
+zugvogel Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.02, 8.61], 't1': 10.4} 
+zugvogel Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.28], 't1': 6.19} 
+zugvogel fertig models/gemini-3.8-flash-lite-tts Aoede
