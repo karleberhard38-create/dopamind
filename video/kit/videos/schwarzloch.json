@@ -73,5 +73,52 @@
    "t": "Max-Planck-Gesellschaft: Bild eines Schwarzen Lochs",
    "u": "https://www.mpg.de/13326591/bild-eines-schwarzen-lochs"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/schwarzloch-v0.mp3",
+   "at": [
+    0,
+    6.08,
+    12.15
+   ],
+   "t1": 15.83
+  },
+  {
+   "src": "audio/schwarzloch-v1.mp3",
+   "at": [
+    0,
+    2.95,
+    6.33
+   ],
+   "t1": 10.18
+  },
+  {
+   "src": "audio/schwarzloch-v2.mp3",
+   "at": [
+    0,
+    3.46
+   ],
+   "t1": 6.64
+  },
+  {
+   "src": "audio/schwarzloch-v3.mp3",
+   "at": [
+    0,
+    3.63,
+    6.79
+   ],
+   "t1": 9.58
+  },
+  {
+   "src": "audio/schwarzloch-v4.mp3",
+   "at": [
+    0,
+    2.03,
+    4.45
+   ],
+   "t1": 9.81
+  }
+ ],
+ "voiceName": "Puck"
 }

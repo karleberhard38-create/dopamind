@@ -76,5 +76,51 @@
    "t": "FU Berlin: 100 Jahre Schwänzeltanz",
    "u": "https://www.bcp.fu-berlin.de/en/biologie/arbeitsgruppen/neurobiologie/ag_menzel/publications/100-Jahre-Schwaenzeltanz_Feb24.pdf"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/bienentanz-v0.mp3",
+   "at": [
+    0,
+    2.92,
+    6.08
+   ],
+   "t1": 7.76
+  },
+  {
+   "src": "audio/bienentanz-v1.mp3",
+   "at": [
+    0,
+    4.74
+   ],
+   "t1": 6.96
+  },
+  {
+   "src": "audio/bienentanz-v2.mp3",
+   "at": [
+    0,
+    3.65,
+    6.94
+   ],
+   "t1": 9.92
+  },
+  {
+   "src": "audio/bienentanz-v3.mp3",
+   "at": [
+    0,
+    2.22,
+    4.68
+   ],
+   "t1": 9.21
+  },
+  {
+   "src": "audio/bienentanz-v4.mp3",
+   "at": [
+    0,
+    3.49
+   ],
+   "t1": 8.11
+  }
+ ],
+ "voiceName": "Aoede"
 }

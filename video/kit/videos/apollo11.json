@@ -74,5 +74,53 @@
    "t": "NASA Goddard (StarChild): Apollo 11",
    "u": "https://starchild.gsfc.nasa.gov/docs/StarChild/space_level2/apollo11.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/apollo11-v0.mp3",
+   "at": [
+    0,
+    3.55,
+    6.75
+   ],
+   "t1": 9.68
+  },
+  {
+   "src": "audio/apollo11-v1.mp3",
+   "at": [
+    0,
+    3.74,
+    7.56
+   ],
+   "t1": 10.85
+  },
+  {
+   "src": "audio/apollo11-v2.mp3",
+   "at": [
+    0,
+    3.03,
+    6.48
+   ],
+   "t1": 8.05
+  },
+  {
+   "src": "audio/apollo11-v3.mp3",
+   "at": [
+    0,
+    3.32,
+    5.7
+   ],
+   "t1": 7.81
+  },
+  {
+   "src": "audio/apollo11-v4.mp3",
+   "at": [
+    0,
+    5.59,
+    9.3
+   ],
+   "t1": 10.9
+  }
+ ],
+ "voiceName": "Charon"
 }

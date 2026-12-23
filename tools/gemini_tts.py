@@ -58,12 +58,23 @@ def szenen_aus_einem(wav, sk, out, log_id):
     D = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', norm], capture_output=True, text=True).stdout)
     firsts = []; k = 0
     for L in sc_lines: firsts.append(k); k += len(L)
-    cuts = [0.0]
-    for fi in firsts[1:]:
-        # Szenenwechsel = längste Sprechpause in der Nähe (Gemini macht dort eine Absatzpause)
-        t = st[fi]; kand = [j for j in range(1, len(S)) if abs(S[j][0] - t) < 1.8 and S[j][0] > cuts[-1] + .5] or [min(range(1, len(S)), key=lambda j: abs(S[j][0] - t))]
-        j = max(kand, key=lambda j: (S[j][0] - S[j-1][1]) - .08 * abs(S[j][0] - t))
-        cuts.append((S[j-1][1] + S[j][0]) / 2); st = st[:fi] + [S[j][0]] + st[fi+1:]
+    # Szenenwechsel per DP: Pausen so wählen, dass jede Szene zu ihrer Silbenzahl passt (lange Pausen bevorzugt)
+    from align import syl
+    ss = [sum(syl(l) for l in L) for L in sc_lines]; rate = sum(ss) / sum(b - a for a, b in S)
+    P = [(0.0, 0.0)] + [((S[j-1][1] + S[j][0]) / 2, S[j][0] - S[j-1][1]) for j in range(1, len(S))] + [(D, 0.0)]
+    n = len(sc_lines); m = len(P); INF = 1e18
+    def kosten(i0, i1, k): e = ss[k] / rate; return (P[i1][0] - P[i0][0] - e) ** 2 / max(e, 1) - .6 * P[i1][1]
+    dp = [[INF] * m for _ in range(n + 1)]; bk = [[-1] * m for _ in range(n + 1)]; dp[0][0] = 0
+    for k in range(n):
+        for i0 in range(m):
+            if dp[k][i0] >= INF: continue
+            for i1 in range(i0 + 1, m):
+                if (k == n - 1) != (i1 == m - 1): continue
+                c = dp[k][i0] + kosten(i0, i1, k)
+                if c < dp[k+1][i1]: dp[k+1][i1] = c; bk[k+1][i1] = i0
+    idx = [m - 1]
+    for k in range(n, 0, -1): idx.append(bk[k][idx[-1]])
+    cuts = [P[i][0] for i in reversed(idx)][:-1]
     cuts.append(D); timing = []
     for si in range(len(sc_lines)):
         a, b = cuts[si], cuts[si+1]; mp3 = f'{out}/s{si}.mp3'

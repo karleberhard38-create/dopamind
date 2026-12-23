@@ -74,5 +74,53 @@
    "t": "CORDIS (EU-Kommission): Schlafen Kolibris?",
    "u": "https://cordis.europa.eu/article/id/464151-do-hummingbirds-ever-sleep/de"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/kolibri-v0.mp3",
+   "at": [
+    0,
+    3.33,
+    7.71
+   ],
+   "t1": 9.57
+  },
+  {
+   "src": "audio/kolibri-v1.mp3",
+   "at": [
+    0,
+    3.75,
+    8.15
+   ],
+   "t1": 12.19
+  },
+  {
+   "src": "audio/kolibri-v2.mp3",
+   "at": [
+    0,
+    2.26,
+    5.36
+   ],
+   "t1": 7.88
+  },
+  {
+   "src": "audio/kolibri-v3.mp3",
+   "at": [
+    0,
+    2.34,
+    5.19
+   ],
+   "t1": 8.32
+  },
+  {
+   "src": "audio/kolibri-v4.mp3",
+   "at": [
+    0,
+    3.42,
+    6.67
+   ],
+   "t1": 10.35
+  }
+ ],
+ "voiceName": "Leda"
 }

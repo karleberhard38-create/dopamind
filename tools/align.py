@@ -12,6 +12,7 @@ def segs_of(f):
 def syl(t):
     for a,b in [('1968','neunzehnhundertachtundsechzig'),('1964','neunzehnhundertvierundsechzig'),('1948','neunzehnhundertachtundvierzig'),('1949','neunzehnhundertneunundvierzig'),('21-Jährige','einundzwanzig jährige'),('2,24','zwei komma zwei vier'),('16','sechzehn'),('60er','sechziger'),('200.000','zweihunderttausend'),('1,5','eins komma fünf'),('24.','vierundzwanzigster'),('12.','zwölfter'),('US','u es'),('D.','de')]:
         t=t.replace(a,b)
+    t=re.sub(r'\d',' neun zehn ',t)  # übrige Zahlen grob: ~2 Silben pro Ziffer
     return max(1,len(re.findall(r'[aeiouäöüy]+',t.lower())))
 def align(f,lines):
     S=segs_of(f);L=[syl(l) for l in lines];rate=sum(L)/sum(b-a for a,b in S)
