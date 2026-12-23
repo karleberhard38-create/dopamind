@@ -95,8 +95,8 @@ function softStop(a,cb){const v0=a.volume;let k=0;const t=setInterval(()=>{k++;a
 const VIDS=['rente','steuer','einlagensich','geldschoepf','marathonl','elfmeter','olymp1896','wunderbern','hansebund','mauerfall','knochen','rotezellen','gaensehaut','doppelhelix','zeitumst','schaltjahr','einwegpfand','leitungswasser','treibhaus','gravwellen','vpi','dispo','y3_schufa','fledermaus','ameisen','winterschlaf','groenlandhai','mykorrhiza','regenwurm','baertier','delfinschl','tsunami','jahreszeit','atomuhr','ozon','gutenberg','koelnerdom','limes','mendelejew','curie','kuckuckei','chamaeleon','axolotl','fotosynthese','satnav','zugvogel','gezeiten','apollo11','kolibri','schwarzloch','bienentanz','ezb2','vulkan','oktopus','etf','polarlicht','bolt958','zinseszin','fosbury','luftbruecke'];
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cv=$('#cv');let X=cv.getContext('2d');let W=0,H=0;const pc=$('#pc'),PX=pc.getContext('2d');
-function fit(){const d=Math.min(2,devicePixelRatio||1),r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0);pc.width=W*d;pc.height=H*d;PX.setTransform(d,0,0,d,0,0)}
-addEventListener('resize',fit);fit();
+function fit(){const d=Math.min(3,Math.max(2,devicePixelRatio||1)),r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0);pc.width=W*d;pc.height=H*d;PX.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',fit);try{matchMedia('(resolution: '+devicePixelRatio+'dppx)').addEventListener('change',fit)}catch(e){}fit();
 const FONT=getComputedStyle(document.body).fontFamily;
 const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), lerp=(a,b,t)=>a+(b-a)*t;
 function txt(t,x,y,size,col,w,al){X.font=`${w||800} ${size}px ${FONT}`;X.fillStyle=col||'#fff';X.textAlign=al||'center';X.textBaseline='middle';X.shadowColor='#0009';X.shadowBlur=10;X.fillText(t,x,y);X.shadowBlur=0}
