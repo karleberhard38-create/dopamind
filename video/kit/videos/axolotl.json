@@ -1,0 +1,124 @@
+{
+ "title": "Axolotl: Wie wachsen ihm Beine nach?",
+ "k": "Biologie",
+ "pal": [
+  "#0a1424",
+  "#14304a",
+  "#2a5a7a"
+ ],
+ "scenes": [
+  {
+   "block": "axo",
+   "p": {
+    "mode": "lake"
+   },
+   "lines": [
+    "Der Axolotl stammt aus dem *Xochimilco-See* in Mexiko.",
+    "Er kann etwas, das wir Menschen nicht können.",
+    "Verliert er ein Bein, *wächst es nach*."
+   ]
+  },
+  {
+   "block": "axo",
+   "p": {
+    "mode": "organs"
+   },
+   "lines": [
+    "Und nicht nur Beine.",
+    "Er kann ein beschädigtes *Rückenmark* reparieren.",
+    "Sogar Teile von *Herz und Gehirn* wachsen nach."
+   ]
+  },
+  {
+   "block": "axo",
+   "p": {
+    "mode": "bud"
+   },
+   "lines": [
+    "Das Nachwachsen beginnt mit einer *Gewebeknospe*.",
+    "Aus ihr wächst das neue Bein heraus.",
+    "Dahinter steckt das Zusammenspiel vieler Faktoren, nicht ein einzelnes Gen."
+   ]
+  },
+  {
+   "block": "axo",
+   "p": {
+    "mode": "time"
+   },
+   "lines": [
+    "Bis das Bein wieder fertig ist, dauert es *Wochen bis Monate*.",
+    "Je nachdem, wie alt das Tier ist.",
+    "Und danach bleibt fast *keine Narbe*."
+   ]
+  },
+  {
+   "block": "axo",
+   "p": {
+    "mode": "rare"
+   },
+   "lines": [
+    "Im Labor ist er ein Star der Forschung.",
+    "In der Natur dagegen hat der Mensch ihn *fast ausgerottet*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Womit beginnt beim Axolotl das Nachwachsen eines Beins?",
+  "Mit einer Gewebeknospe",
+  "Mit einem Knochen",
+  "Mit einer Narbe"
+ ],
+ "sources": [
+  {
+   "t": "Apotheken Umschau: Warum wachsen Axolotln Gliedmaßen nach?",
+   "u": "https://www.apotheken-umschau.de/medikamente/axolotl-wachsen-gliedmassen-nach-regeneration-wie-machen-tiere-das-1069731.html"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/axolotl-v0.mp3",
+   "at": [
+    0,
+    4.52,
+    7.52
+   ],
+   "t1": 9.87
+  },
+  {
+   "src": "audio/axolotl-v1.mp3",
+   "at": [
+    0,
+    1.49,
+    4.76
+   ],
+   "t1": 7.49
+  },
+  {
+   "src": "audio/axolotl-v2.mp3",
+   "at": [
+    0,
+    3.98,
+    6.52
+   ],
+   "t1": 11.1
+  },
+  {
+   "src": "audio/axolotl-v3.mp3",
+   "at": [
+    0,
+    4.15,
+    6.25
+   ],
+   "t1": 8.31
+  },
+  {
+   "src": "audio/axolotl-v4.mp3",
+   "at": [
+    0,
+    2.62
+   ],
+   "t1": 6.01
+  }
+ ],
+ "voiceName": "Puck"
+}

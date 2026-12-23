@@ -1,0 +1,124 @@
+{
+ "title": "Wie wechselt das Chamäleon seine Farbe?",
+ "k": "Biologie",
+ "pal": [
+  "#06180c",
+  "#0f3a1c",
+  "#1f6a34"
+ ],
+ "scenes": [
+  {
+   "block": "chamo",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Das Pantherchamäleon aus Madagaskar kann seine Farbe ändern.",
+    "Lange hieß es, es passt sich jedem Untergrund an.",
+    "Das stimmt aber *nicht*."
+   ]
+  },
+  {
+   "block": "chamo",
+   "p": {
+    "mode": "crystal"
+   },
+   "lines": [
+    "In seiner Haut stecken winzige Kristalle aus *Guanin*.",
+    "Sie bilden ein *Gitter*, das nur bestimmtes Licht zurückwirft.",
+    "In Ruhe liegen sie dicht beieinander."
+   ]
+  },
+  {
+   "block": "chamo",
+   "p": {
+    "mode": "stretch"
+   },
+   "lines": [
+    "Ist das Tier erregt, wird der Abstand um etwa *30 Prozent* größer.",
+    "Dann wirft das Gitter *Gelb oder Rot* zurück.",
+    "Wie genau es das Gitter verändert, ist noch offen."
+   ]
+  },
+  {
+   "block": "chamo",
+   "p": {
+    "mode": "deep"
+   },
+   "lines": [
+    "Darunter liegt noch eine zweite Schicht mit größeren Kristallen.",
+    "Sie wirft einen großen Teil des Sonnenlichts zurück, vor allem *nahes Infrarot*."
+   ]
+  },
+  {
+   "block": "chamo",
+   "p": {
+    "mode": "rest"
+   },
+   "lines": [
+    "Und in Ruhe?",
+    "Da ist es meist *grün*.",
+    "So ist es zwischen Blättern gut getarnt."
+   ]
+  }
+ ],
+ "quiz": [
+  "Woraus bestehen die Kristalle in der Haut des Chamäleons?",
+  "Aus Guanin",
+  "Aus Kalk",
+  "Aus Eisen"
+ ],
+ "sources": [
+  {
+   "t": "CORDIS (EU-Kommission): Wie das Chamäleon seine Farbe wechselt",
+   "u": "https://cordis.europa.eu/article/id/116503-trending-science-researchers-reveal-how-the-chameleon-changes-colour/de"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/chamaeleon-v0.mp3",
+   "at": [
+    0,
+    4.15,
+    6.77
+   ],
+   "t1": 7.86
+  },
+  {
+   "src": "audio/chamaeleon-v1.mp3",
+   "at": [
+    0,
+    3.55,
+    7.12
+   ],
+   "t1": 9.2
+  },
+  {
+   "src": "audio/chamaeleon-v2.mp3",
+   "at": [
+    0,
+    4.6,
+    7.17
+   ],
+   "t1": 9.46
+  },
+  {
+   "src": "audio/chamaeleon-v3.mp3",
+   "at": [
+    0,
+    3.86
+   ],
+   "t1": 8.25
+  },
+  {
+   "src": "audio/chamaeleon-v4.mp3",
+   "at": [
+    0,
+    1.39,
+    2.81
+   ],
+   "t1": 4.75
+  }
+ ],
+ "voiceName": "Leda"
+}

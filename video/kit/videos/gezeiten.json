@@ -1,0 +1,126 @@
+{
+ "title": "Ebbe und Flut: Was zieht das Meer hin und her?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#04182b",
+  "#0a3557",
+  "#1a6a8f"
+ ],
+ "scenes": [
+  {
+   "block": "tide",
+   "p": {
+    "mode": "coast"
+   },
+   "lines": [
+    "An der Nordsee zieht sich das Meer regelmäßig zurück.",
+    "Ein paar Stunden später ist es wieder da.",
+    "Das sind *Ebbe und Flut*. Aber wer zieht da?"
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "moon"
+   },
+   "lines": [
+    "Vor allem der *Mond*.",
+    "Seine Anziehungskraft zieht das Wasser der Erde zu sich hin.",
+    "Auf der Mondseite wölbt sich das Meer zu einem *Flutberg*."
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "spring"
+   },
+   "lines": [
+    "Auch die Sonne zieht mit.",
+    "Stehen Sonne und Mond in einer Linie, bei Vollmond und Neumond, gibt es *Springtiden* mit besonders hohen Fluten.",
+    "Stehen sie im rechten Winkel, fällt alles schwach aus. Das heißt *Nipptide*."
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "gauge"
+   },
+   "lines": [
+    "An Orten wie Cuxhaven steigt und fällt das Wasser um bis zu *vier Meter*.",
+    "Von der höchsten Flut bis zur tiefsten Ebbe vergehen etwa *6 Stunden und 12 Minuten*.",
+    "An den meisten Küsten gibt es deshalb zweimal am Tag Ebbe und zweimal Flut."
+   ]
+  },
+  {
+   "block": "tide",
+   "p": {
+    "mode": "clock"
+   },
+   "lines": [
+    "Und jeden Tag verschiebt sich das Ganze.",
+    "Um etwa *50 Minuten*.",
+    "Die Ebbe kommt morgen also nicht zur selben Uhrzeit wie heute."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wann entstehen Springtiden?",
+  "Bei Vollmond und Neumond",
+  "Bei Halbmond und Sturm",
+  "Bei starkem Westwind"
+ ],
+ "sources": [
+  {
+   "t": "Planet Wissen: Ebbe und Flut",
+   "u": "https://www.planet-wissen.de/natur/meer/meer-gezeiten-ebbe-flut-100.html"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/gezeiten-v0.mp3",
+   "at": [
+    0,
+    3.86,
+    6.14
+   ],
+   "t1": 9.2
+  },
+  {
+   "src": "audio/gezeiten-v1.mp3",
+   "at": [
+    0,
+    1.94,
+    5.73
+   ],
+   "t1": 8.94
+  },
+  {
+   "src": "audio/gezeiten-v2.mp3",
+   "at": [
+    0,
+    2.21,
+    9.39
+   ],
+   "t1": 13.6
+  },
+  {
+   "src": "audio/gezeiten-v3.mp3",
+   "at": [
+    0,
+    5.19,
+    10.61
+   ],
+   "t1": 14.79
+  },
+  {
+   "src": "audio/gezeiten-v4.mp3",
+   "at": [
+    0,
+    2.74,
+    4.57
+   ],
+   "t1": 7.37
+  }
+ ],
+ "voiceName": "Kore"
+}

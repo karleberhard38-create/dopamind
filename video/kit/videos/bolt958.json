@@ -1,0 +1,130 @@
+{
+ "title": "Usain Bolt: Wie schnell sind 9,58 Sekunden?",
+ "k": "Sport",
+ "pal": [
+  "#062b16",
+  "#0d5c2e",
+  "#1f8a4c"
+ ],
+ "scenes": [
+  {
+   "block": "race",
+   "p": {
+    "at": 1
+   },
+   "lines": [
+    "16. August 2009, Leichtathletik-Weltmeisterschaft.",
+    "Usain Bolt läuft die 100 Meter.",
+    "Seine Zeit: *9,58 Sekunden*."
+   ]
+  },
+  {
+   "block": "speed",
+   "p": {},
+   "lines": [
+    "Wie schnell ist das?",
+    "Im Schnitt über *10 Meter pro Sekunde*.",
+    "Das sind mehr als 37 Kilometer pro Stunde."
+   ]
+  },
+  {
+   "block": "stadium",
+   "p": {},
+   "lines": [
+    "Und wo war das?",
+    "In *Berlin*, im Olympiastadion.",
+    "Bei der zwölften Leichtathletik-WM."
+   ]
+  },
+  {
+   "block": "bars",
+   "p": {
+    "items": [
+     {
+      "l": "New York 2008",
+      "v": 9.72
+     },
+     {
+      "l": "Berlin 2009",
+      "v": 9.58
+     }
+    ]
+   },
+   "lines": [
+    "Es war schon sein *dritter* Weltrekord über 100 Meter.",
+    "Im Mai 2008 war er in New York 9,72 gelaufen.",
+    "Berlin war also *14 Hundertstel* schneller."
+   ]
+  },
+  {
+   "block": "race",
+   "p": {
+    "duel": true,
+    "at": 1
+   },
+   "lines": [
+    "14 Hundertstel klingt nach nichts.",
+    "Bei seinem Tempo ist das aber fast *eineinhalb Meter* Vorsprung."
+   ]
+  }
+ ],
+ "quiz": [
+  "Der wievielte 100-Meter-Weltrekord von Bolt waren die 9,58 Sekunden?",
+  "Der dritte",
+  "Der erste",
+  "Der fünfte"
+ ],
+ "sources": [
+  {
+   "t": "World Athletics",
+   "u": "https://worldathletics.org/news/news/usain-bolt-958-sekunden-weltrekord-in-berli"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/bolt958-v0.mp3",
+   "at": [
+    0,
+    4.7,
+    8.34
+   ],
+   "t1": 10.22
+  },
+  {
+   "src": "audio/bolt958-v1.mp3",
+   "at": [
+    0,
+    1.13,
+    4.0
+   ],
+   "t1": 6.94
+  },
+  {
+   "src": "audio/bolt958-v2.mp3",
+   "at": [
+    0,
+    1.27,
+    3.45
+   ],
+   "t1": 5.36
+  },
+  {
+   "src": "audio/bolt958-v3.mp3",
+   "at": [
+    0,
+    3.11,
+    7.34
+   ],
+   "t1": 10.09
+  },
+  {
+   "src": "audio/bolt958-v4.mp3",
+   "at": [
+    0,
+    2.73
+   ],
+   "t1": 6.04
+  }
+ ],
+ "voiceName": "Bodi"
+}

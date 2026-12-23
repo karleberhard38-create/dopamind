@@ -1,0 +1,188 @@
+{
+ "title": "Die Berliner Luftbrücke",
+ "k": "Geschichte",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "pal": [
+  "#0d1626",
+  "#1f3554",
+  "#4a6d96"
+ ],
+ "scenes": [
+  {
+   "block": "map",
+   "p": {
+    "blockade": true,
+    "steps": [
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    "24. Juni 1948. West-Berlin liegt mitten in der sowjetischen Zone.",
+    "Und plötzlich sind alle Straßen, Schienen und Wasserwege dorthin *gesperrt*.",
+    "Vier Tage vorher gab es im Westen die Währungsreform.",
+    "Wie versorgst du jetzt eine ganze Stadt?"
+   ]
+  },
+  {
+   "block": "map",
+   "p": {
+    "blockade": true,
+    "planes": true,
+    "steps": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    "Der US-Militärgouverneur Lucius D. Clay hat eine Antwort: Dann eben aus der Luft.",
+    "Die *Luftbrücke*.",
+    "Flugzeuge bringen Lebensmittel, Baumaterial und Brennstoffe wie Kohle."
+   ]
+  },
+  {
+   "block": "counter",
+   "p": {
+    "items": [
+     {
+      "v": 200000,
+      "pre": "fast ",
+      "l": "Flüge",
+      "i": "✈️"
+     },
+     {
+      "v": 1.5,
+      "dec": 1,
+      "suf": " Mio.",
+      "l": "Tonnen Güter",
+      "i": "📦"
+     },
+     {
+      "v": 3,
+      "pre": "alle 2–",
+      "suf": " Min.",
+      "l": "eine Landung",
+      "i": "🛬"
+     }
+    ]
+   },
+   "lines": [
+    "Am Ende sind es fast 200.000 Flüge.",
+    "Rund 1,5 Millionen Tonnen Güter.",
+    "Im Schnitt landet alle zwei bis drei Minuten ein Flugzeug in West-Berlin."
+   ]
+  },
+  {
+   "block": "drop",
+   "p": {
+    "plane": "✈️",
+    "items": [
+     "🍬",
+     "🍫",
+     "🍭"
+    ],
+    "label": "Rosinenbomber"
+   },
+   "lines": [
+    "Die Berliner nennen die Maschinen bald *Rosinenbomber*.",
+    "Weil Piloten vor der Landung Süßigkeiten an kleinen Fallschirmen für die Kinder abwerfen."
+   ]
+  },
+  {
+   "block": "timeline",
+   "p": {
+    "ev": [
+     {
+      "d": "24.6.1948",
+      "l": "Blockade beginnt"
+     },
+     {
+      "d": "12.5.1949",
+      "l": "Blockade endet"
+     },
+     {
+      "d": "Herbst 1949",
+      "l": "letzte Flüge"
+     }
+    ],
+    "steps": [
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    "Am 12. Mai 1949 hebt die Sowjetunion die Blockade auf.",
+    "Geflogen wird trotzdem bis zum Herbst, um Vorräte anzulegen.",
+    "Die Blockade gilt als erster Höhepunkt des Kalten Krieges."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie oft landete im Schnitt ein Flugzeug in West-Berlin?",
+  "Alle zwei bis drei Minuten",
+  "Alle zwei bis drei Stunden",
+  "Einmal am Tag"
+ ],
+ "sources": [
+  {
+   "t": "bpb: Berliner Blockade",
+   "u": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319929/berliner-blockade-luftbruecke/"
+  },
+  {
+   "t": "DHM: Berliner Blockade",
+   "u": "https://www.dhm.de/archiv/ausstellungen/berliner-blockade/raum3.html"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/luftbruecke-v0.mp3",
+   "at": [
+    0,
+    6.86,
+    11.5,
+    15.82
+   ],
+   "t1": 18.15
+  },
+  {
+   "src": "audio/luftbruecke-v1.mp3",
+   "at": [
+    0,
+    7.63,
+    8.91
+   ],
+   "t1": 13.76
+  },
+  {
+   "src": "audio/luftbruecke-v2.mp3",
+   "at": [
+    0,
+    3.2,
+    6.75
+   ],
+   "t1": 11.51
+  },
+  {
+   "src": "audio/luftbruecke-v3.mp3",
+   "at": [
+    0,
+    3.87
+   ],
+   "t1": 8.73
+  },
+  {
+   "src": "audio/luftbruecke-v4.mp3",
+   "at": [
+    0,
+    5.69,
+    9.82
+   ],
+   "t1": 13.77
+  }
+ ],
+ "voiceName": "Gemini TTS · Bodi"
+}

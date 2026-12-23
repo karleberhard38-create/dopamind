@@ -1,0 +1,122 @@
+{
+ "title": "Fotosynthese: Wie machen Pflanzen aus Licht Zucker?",
+ "k": "Biologie",
+ "pal": [
+  "#0c1f0a",
+  "#1d4a17",
+  "#3d7a2a"
+ ],
+ "scenes": [
+  {
+   "block": "photo",
+   "p": {
+    "mode": "inputs"
+   },
+   "lines": [
+    "Pflanzen machen ihren Zucker selbst.",
+    "Dafür brauchen sie *Sonnenlicht*, *Wasser* aus den Wurzeln",
+    "und *Kohlenstoffdioxid* aus der Luft."
+   ]
+  },
+  {
+   "block": "photo",
+   "p": {
+    "mode": "chloro"
+   },
+   "lines": [
+    "Das Licht fängt ein grüner Farbstoff ein: *Chlorophyll*.",
+    "Er sitzt in den *Chloroplasten* der Pflanzenzellen."
+   ]
+  },
+  {
+   "block": "photo",
+   "p": {
+    "mode": "light"
+   },
+   "lines": [
+    "Zuerst kommt die *Lichtreaktion*.",
+    "Mit der Lichtenergie wird Wasser zerlegt.",
+    "Dabei entsteht *Sauerstoff*, und der geht an die Luft."
+   ]
+  },
+  {
+   "block": "photo",
+   "p": {
+    "mode": "calvin"
+   },
+   "lines": [
+    "Danach folgt der *Calvin-Zyklus*.",
+    "Mit der gewonnenen Energie wird Kohlenstoffdioxid zu *Glukose* umgebaut."
+   ]
+  },
+  {
+   "block": "photo",
+   "p": {
+    "mode": "sum"
+   },
+   "lines": [
+    "Die Glukose ist Energie zum Wachsen und Baustoff für Blätter und Stängel.",
+    "Kurz gesagt: Aus Licht, Wasser und Kohlenstoffdioxid",
+    "werden *Zucker und Sauerstoff*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Welches Gas entsteht bei der Lichtreaktion?",
+  "Sauerstoff",
+  "Kohlenstoffdioxid",
+  "Stickstoff"
+ ],
+ "sources": [
+  {
+   "t": "Planet Wissen: Fotosynthese",
+   "u": "https://www.planet-wissen.de/natur/pflanzen/pflanzen-fotosynthese-100.html"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/fotosynthese-v0.mp3",
+   "at": [
+    0,
+    1.97,
+    4.72
+   ],
+   "t1": 8.52
+  },
+  {
+   "src": "audio/fotosynthese-v1.mp3",
+   "at": [
+    0,
+    3.99
+   ],
+   "t1": 6.67
+  },
+  {
+   "src": "audio/fotosynthese-v2.mp3",
+   "at": [
+    0,
+    2.94,
+    5.6
+   ],
+   "t1": 8.24
+  },
+  {
+   "src": "audio/fotosynthese-v3.mp3",
+   "at": [
+    0,
+    2.77
+   ],
+   "t1": 7.19
+  },
+  {
+   "src": "audio/fotosynthese-v4.mp3",
+   "at": [
+    0,
+    7.52,
+    9.94
+   ],
+   "t1": 11.19
+  }
+ ],
+ "voiceName": "Kore"
+}

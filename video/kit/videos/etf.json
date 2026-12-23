@@ -1,0 +1,137 @@
+{
+ "title": "Wie funktioniert ein ETF, und was kostet er?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#0b1f3a",
+  "#123d6b",
+  "#1f6aa5"
+ ],
+ "scenes": [
+  {
+   "block": "fee",
+   "p": {
+    "start": 10000,
+    "pct": 0.4
+   },
+   "lines": [
+    "Du legst 10.000 Euro in einen ETF.",
+    "Jedes Jahr gehen davon 0,4 Prozent laufende Kosten ab.",
+    "Das sind schon im ersten Jahr *40 Euro*.",
+    "Aber was ist ein ETF eigentlich?"
+   ]
+  },
+  {
+   "block": "basket",
+   "p": {
+    "label": "MSCI World"
+   },
+   "lines": [
+    "ETF heißt *börsengehandelter Fonds*.",
+    "Du kaufst und verkaufst ihn direkt an der Börse.",
+    "Meist steckt ein ganzer *Index* drin, zum Beispiel der DAX oder der MSCI World."
+   ]
+  },
+  {
+   "block": "basket",
+   "p": {
+    "spread": true,
+    "label": "Index"
+   },
+   "lines": [
+    "Und wer sucht die Aktien aus?",
+    "Bei einem passiven ETF trifft der Verwalter keine eigenen Entscheidungen. Er bildet nur den Index nach.",
+    "Dafür ist dein Geld *breit gestreut*."
+   ]
+  },
+  {
+   "block": "market",
+   "p": {},
+   "lines": [
+    "Der Haken: Der ETF geht mit dem Markt rauf und runter.",
+    "Aktienmärkte können stark schwanken.",
+    "Und das Risiko trägst *du allein*."
+   ]
+  },
+  {
+   "block": "checklist",
+   "p": {
+    "items": [
+     "Kosten (TER) vergleichen",
+     "Welcher Index steckt drin?"
+    ]
+   },
+   "lines": [
+    "Worauf achtest du vor dem Kauf?",
+    "Erstens: die laufenden Kosten, die *TER*. Sie steht im Basisinformationsblatt.",
+    "Ähnliche ETFs kosten unterschiedlich viel, also vergleich vorher.",
+    "Zweitens: Welchen *Index* bildet der ETF ab?"
+   ]
+  }
+ ],
+ "quiz": [
+  "Was solltest du tun, bevor du Anteile an einem ETF kaufst?",
+  "Die Kosten ähnlicher ETFs vergleichen und prüfen, welchen Index er abbildet",
+  "Allein auf den Namen des Anbieters achten",
+  "Den ETF kaufen, der im Vorjahr am meisten gestiegen ist"
+ ],
+ "sources": [
+  {
+   "t": "BaFin: ETF",
+   "u": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/wertpapiere/etf/etf.html"
+  },
+  {
+   "t": "Verbraucherzentrale",
+   "u": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/etf-fuer-anfaenger-die-haeufigsten-fragen-einfach-erklaert-109444"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/etf-v0.mp3",
+   "at": [
+    0,
+    3.15,
+    7.08,
+    10.29
+   ],
+   "t1": 12.59
+  },
+  {
+   "src": "audio/etf-v1.mp3",
+   "at": [
+    0,
+    2.74,
+    5.84
+   ],
+   "t1": 10.4
+  },
+  {
+   "src": "audio/etf-v2.mp3",
+   "at": [
+    0,
+    2.04,
+    8.22
+   ],
+   "t1": 9.96
+  },
+  {
+   "src": "audio/etf-v3.mp3",
+   "at": [
+    0,
+    4.0,
+    6.17
+   ],
+   "t1": 8.23
+  },
+  {
+   "src": "audio/etf-v4.mp3",
+   "at": [
+    0,
+    2.72,
+    8.75,
+    13.76
+   ],
+   "t1": 16.09
+  }
+ ],
+ "voiceName": "Bodi"
+}

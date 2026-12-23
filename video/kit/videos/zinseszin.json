@@ -1,0 +1,165 @@
+{
+ "title": "Zinseszins: Warum wächst Geld immer schneller?",
+ "k": "Wirtschaft",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "pal": [
+  "#0b2b1f",
+  "#0f5a3c",
+  "#1c8a5a"
+ ],
+ "scenes": [
+  {
+   "block": "piggy",
+   "p": {},
+   "lines": [
+    "Stell dir vor, du legst 100 Euro an und rührst sie nie wieder an.",
+    "Jedes Jahr kommen Zinsen dazu.",
+    "Und plötzlich wächst das Geld immer *schneller*. Warum?"
+   ]
+  },
+  {
+   "block": "coins",
+   "p": {},
+   "lines": [
+    "Der Trick: Die Zinsen bleiben einfach auf dem Konto.",
+    "Im nächsten Jahr bekommst du Zinsen auf dein Geld *und* auf die alten Zinsen.",
+    "Das ist der *Zinseszins*."
+   ]
+  },
+  {
+   "block": "growth",
+   "p": {
+    "start": 100,
+    "rate": 0.01,
+    "years": 2,
+    "unit": "€",
+    "dec": 2,
+    "marks": [
+     1,
+     2
+    ],
+    "steps": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    "Bei einem Prozent wirkt das noch winzig.",
+    "Aus 100 Euro werden nach einem Jahr 101 Euro.",
+    "Nach zwei Jahren 102 Euro und ein Cent. Dieser eine Cent ist schon Zinseszins."
+   ]
+  },
+  {
+   "block": "growth",
+   "p": {
+    "start": 100,
+    "rate": 0.05,
+    "years": 10,
+    "unit": "€",
+    "dec": 0,
+    "marks": [
+     5,
+     10
+    ],
+    "steps": [
+     0,
+     5,
+     10
+    ]
+   },
+   "lines": [
+    "Jetzt nimm fünf Prozent.",
+    "Nach fünf Jahren hast du rund 128 Euro.",
+    "Nach zehn Jahren schon über 162 Euro. Steuern sind da noch nicht abgezogen."
+   ]
+  },
+  {
+   "block": "growth",
+   "p": {
+    "start": 100,
+    "rate": 0.05,
+    "years": 30,
+    "unit": "€",
+    "dec": 0,
+    "marks": [
+     30
+    ],
+    "linear": true,
+    "steps": [
+     0,
+     30,
+     30,
+     30
+    ]
+   },
+   "lines": [
+    "Und nach 30 Jahren?",
+    "432 Euro. Ohne dass du einen Cent nachlegst.",
+    "Ohne Zinseszins wären es nur 250. Der Rest ist *Zinseszins*.",
+    "Merk dir: Je höher der Zins und je länger die Zeit, desto steiler die Kurve."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was wird aus 100 Euro bei 1 % nach zwei Jahren?",
+  "102,01 Euro",
+  "102,00 Euro",
+  "110,00 Euro"
+ ],
+ "sources": [
+  {
+   "t": "Sparkasse: Zinseszins",
+   "u": "https://www.sparkasse.at/oberoesterreich/finanziell-gesund/anlegen/zinseszins"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/zinseszin-v0.mp3",
+   "at": [
+    0,
+    4.37,
+    6.61
+   ],
+   "t1": 9.95
+  },
+  {
+   "src": "audio/zinseszin-v1.mp3",
+   "at": [
+    0,
+    3.62,
+    8.35
+   ],
+   "t1": 9.84
+  },
+  {
+   "src": "audio/zinseszin-v2.mp3",
+   "at": [
+    0,
+    3.04,
+    6.01
+   ],
+   "t1": 11.92
+  },
+  {
+   "src": "audio/zinseszin-v3.mp3",
+   "at": [
+    0,
+    1.82,
+    5.13
+   ],
+   "t1": 11.81
+  },
+  {
+   "src": "audio/zinseszin-v4.mp3",
+   "at": [
+    0,
+    2.26,
+    4.64,
+    9.79
+   ],
+   "t1": 14.63
+  }
+ ],
+ "voiceName": "Gemini TTS · Bodi"
+}

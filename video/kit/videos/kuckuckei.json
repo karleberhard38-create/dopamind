@@ -1,0 +1,126 @@
+{
+ "title": "Kuckuck: Wie lässt er andere Vögel seine Jungen aufziehen?",
+ "k": "Biologie",
+ "pal": [
+  "#10180a",
+  "#283a16",
+  "#4a6a2a"
+ ],
+ "scenes": [
+  {
+   "block": "cuckoo",
+   "p": {
+    "mode": "intro"
+   },
+   "lines": [
+    "Der Kuckuck zieht seine Jungen *nicht selbst* auf.",
+    "Er ist Europas einziger Vogel, der *zwingend* auf fremde Nester setzt.",
+    "Ein sogenannter *Brutparasit*."
+   ]
+  },
+  {
+   "block": "cuckoo",
+   "p": {
+    "mode": "lay"
+   },
+   "lines": [
+    "Das Weibchen legt pro Nest nur *ein Ei*.",
+    "Das dauert nur *wenige Sekunden*.",
+    "Oft nimmt es dabei ein Ei der Wirtsvögel mit."
+   ]
+  },
+  {
+   "block": "cuckoo",
+   "p": {
+    "mode": "hosts"
+   },
+   "lines": [
+    "Die Wirte sind vor allem kleine Singvögel, die Insekten fressen.",
+    "In Deutschland sind es etwa *90 Arten*.",
+    "Und jedes Weibchen legt sein Leben lang den Eityp der Art, die es selbst aufgezogen hat."
+   ]
+  },
+  {
+   "block": "cuckoo",
+   "p": {
+    "mode": "hatch"
+   },
+   "lines": [
+    "Der Kuckuck brütet nur etwa *zwölf Tage*, kürzer als die Wirte.",
+    "Deshalb schlüpft er *zuerst*.",
+    "Und binnen Stunden schiebt er die anderen Eier und Jungen *aus dem Nest*."
+   ]
+  },
+  {
+   "block": "cuckoo",
+   "p": {
+    "mode": "migrate"
+   },
+   "lines": [
+    "Den Winter verbringt er im *südlichen Afrika*.",
+    "Mitte April kommen die Männchen zurück und rufen.",
+    "Im Hochsommer sind sie schon wieder weg."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum schlüpft der junge Kuckuck vor den Jungen der Wirtsvögel?",
+  "Seine Brutzeit ist kürzer",
+  "Er wird im Nest zuerst gelegt",
+  "Die Wirte bebrüten ihn wärmer"
+ ],
+ "sources": [
+  {
+   "t": "waldwissen.net: Kuckuck, rufts aus dem Wald",
+   "u": "https://www.waldwissen.net/de/lebensraum-wald/tiere-im-wald/voegel/kuckuck-rufts-aus-dem-wald"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/kuckuckei-v0.mp3",
+   "at": [
+    0,
+    2.93,
+    7.06
+   ],
+   "t1": 9.01
+  },
+  {
+   "src": "audio/kuckuckei-v1.mp3",
+   "at": [
+    0,
+    2.98,
+    4.86
+   ],
+   "t1": 7.32
+  },
+  {
+   "src": "audio/kuckuckei-v2.mp3",
+   "at": [
+    0,
+    4.42,
+    7.08
+   ],
+   "t1": 11.9
+  },
+  {
+   "src": "audio/kuckuckei-v3.mp3",
+   "at": [
+    0,
+    4.55,
+    6.26
+   ],
+   "t1": 9.54
+  },
+  {
+   "src": "audio/kuckuckei-v4.mp3",
+   "at": [
+    0,
+    3.05,
+    5.79
+   ],
+   "t1": 7.41
+  }
+ ],
+ "voiceName": "Bodi"
+}

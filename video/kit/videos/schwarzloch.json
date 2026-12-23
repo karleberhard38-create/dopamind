@@ -1,0 +1,124 @@
+{
+ "title": "Wie entstand das erste Bild eines Schwarzen Lochs?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#030308",
+  "#120b24",
+  "#2a1240"
+ ],
+ "scenes": [
+  {
+   "block": "bh",
+   "p": {
+    "mode": "image"
+   },
+   "lines": [
+    "Am *10. April 2019* wurde das erste Bild eines Schwarzen Lochs veröffentlicht.",
+    "Es liegt in der Galaxie *Messier 87*, rund *55 Millionen* Lichtjahre entfernt.",
+    "Und es ist etwa *6,5 Milliarden* Mal so schwer wie unsere Sonne."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "scopes"
+   },
+   "lines": [
+    "Aufgenommen wurde es schon *2017*.",
+    "Mit acht Radioteleskopen an sechs Orten der Welt.",
+    "Zusammengeschaltet wirkten sie wie *ein Teleskop fast so groß wie die Erde*."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "clock"
+   },
+   "lines": [
+    "Damit das klappt, mussten alle exakt im Takt sein.",
+    "Dafür sorgten *Atomuhren*, auf die Nanosekunde genau."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "data"
+   },
+   "lines": [
+    "Dabei kamen etwa *vier Petabyte* Daten zusammen.",
+    "Per Post verschickt waren sie schneller als übers Internet.",
+    "Ausgewertet wurde in *Bonn*, mit einem Supercomputer."
+   ]
+  },
+  {
+   "block": "bh",
+   "p": {
+    "mode": "shadow"
+   },
+   "lines": [
+    "Und was zeigt das Bild?",
+    "Einen hellen Ring aus heißem Gas.",
+    "Die dunkle Mitte ist der *Schatten* des Schwarzen Lochs, denn dort wird das Licht extrem stark abgelenkt."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie wurden die Teleskope für das Bild im Takt gehalten?",
+  "Mit Atomuhren",
+  "Mit Funkuhren",
+  "Mit Sonnenuhren"
+ ],
+ "sources": [
+  {
+   "t": "Max-Planck-Gesellschaft: Bild eines Schwarzen Lochs",
+   "u": "https://www.mpg.de/13326591/bild-eines-schwarzen-lochs"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/schwarzloch-v0.mp3",
+   "at": [
+    0,
+    6.08,
+    12.15
+   ],
+   "t1": 15.83
+  },
+  {
+   "src": "audio/schwarzloch-v1.mp3",
+   "at": [
+    0,
+    2.95,
+    6.33
+   ],
+   "t1": 10.18
+  },
+  {
+   "src": "audio/schwarzloch-v2.mp3",
+   "at": [
+    0,
+    3.46
+   ],
+   "t1": 6.64
+  },
+  {
+   "src": "audio/schwarzloch-v3.mp3",
+   "at": [
+    0,
+    3.63,
+    6.79
+   ],
+   "t1": 9.58
+  },
+  {
+   "src": "audio/schwarzloch-v4.mp3",
+   "at": [
+    0,
+    2.03,
+    4.45
+   ],
+   "t1": 9.81
+  }
+ ],
+ "voiceName": "Puck"
+}

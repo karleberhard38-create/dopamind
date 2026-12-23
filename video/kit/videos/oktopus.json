@@ -1,0 +1,126 @@
+{
+ "title": "Oktopus: Warum hat er drei Herzen und blaues Blut?",
+ "k": "Biologie",
+ "pal": [
+  "#03121f",
+  "#06304a",
+  "#0d5a73"
+ ],
+ "scenes": [
+  {
+   "block": "octo",
+   "p": {
+    "mode": "intro"
+   },
+   "lines": [
+    "Ein Oktopus hat *drei Herzen*.",
+    "Und sein Blut ist *blau*.",
+    "Wie passt das zusammen?"
+   ]
+  },
+  {
+   "block": "octo",
+   "p": {
+    "mode": "blood"
+   },
+   "lines": [
+    "Unser Blut ist rot, weil es *eisenhaltiges Hämoglobin* enthält.",
+    "Beim Oktopus steckt stattdessen *kupferhaltiges Hämocyanin* direkt im Blut.",
+    "Das färbt es bläulich."
+   ]
+  },
+  {
+   "block": "octo",
+   "p": {
+    "mode": "gills"
+   },
+   "lines": [
+    "Zwei der Herzen sitzen an den *Kiemen*.",
+    "Sie pumpen das Blut durch die Kiemen, wo es Sauerstoff aufnimmt.",
+    "Das dritte Herz schickt es weiter zu Organen und Muskeln."
+   ]
+  },
+  {
+   "block": "octo",
+   "p": {
+    "mode": "pressure"
+   },
+   "lines": [
+    "Der Haken: Hämocyanin transportiert Sauerstoff *weniger effizient*.",
+    "Also pumpen die drei Herzen mit *höherem Druck*.",
+    "So kann der Oktopus trotzdem aktiv leben."
+   ]
+  },
+  {
+   "block": "octo",
+   "p": {
+    "mode": "sum"
+   },
+   "lines": [
+    "Kurz zusammengefasst:",
+    "*Zwei* Herzen für die Kiemen, *eins* für den Rest des Körpers.",
+    "Dazu blaues Blut mit Kupfer."
+   ]
+  }
+ ],
+ "quiz": [
+  "Welcher Stoff färbt das Blut eines Oktopus blau?",
+  "Kupferhaltiges Hämocyanin",
+  "Eisenhaltiges Hämoglobin",
+  "Blaues Chlorophyll"
+ ],
+ "sources": [
+  {
+   "t": "BBC Science Focus: How many hearts does an octopus have?",
+   "u": "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/oktopus-v0.mp3",
+   "at": [
+    0,
+    2.7,
+    4.41
+   ],
+   "t1": 5.52
+  },
+  {
+   "src": "audio/oktopus-v1.mp3",
+   "at": [
+    0,
+    4.77,
+    9.51
+   ],
+   "t1": 10.72
+  },
+  {
+   "src": "audio/oktopus-v2.mp3",
+   "at": [
+    0,
+    2.52,
+    5.89
+   ],
+   "t1": 9.34
+  },
+  {
+   "src": "audio/oktopus-v3.mp3",
+   "at": [
+    0,
+    6.01,
+    10.63
+   ],
+   "t1": 12.38
+  },
+  {
+   "src": "audio/oktopus-v4.mp3",
+   "at": [
+    0,
+    1.86,
+    4.13
+   ],
+   "t1": 5.23
+  }
+ ],
+ "voiceName": "Aoede"
+}

@@ -1,0 +1,122 @@
+{
+ "title": "Wie funktioniert ein Vulkan?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#1a0805",
+  "#4a130a",
+  "#b4331a"
+ ],
+ "scenes": [
+  {
+   "block": "globe",
+   "p": {},
+   "lines": [
+    "Rund *1.500* Vulkane auf der Erde gelten als potenziell aktiv.",
+    "Jedes Jahr brechen etwa *50 bis 70* aus.",
+    "Aber wo entstehen sie?"
+   ]
+  },
+  {
+   "block": "plates",
+   "p": {},
+   "lines": [
+    "Vor allem an den Rändern der *Erdplatten*.",
+    "Dort, wo sich Platten voneinander entfernen oder aufeinander zubewegen.",
+    "Gestein schmilzt und steigt als *Magma* auf."
+   ]
+  },
+  {
+   "block": "hotspot",
+   "p": {},
+   "lines": [
+    "Es gibt aber auch Vulkane mitten auf einer Platte.",
+    "Sie heißen *Heiße Flecken*.",
+    "Dort steigt heißes Material aus dem Erdinneren auf."
+   ]
+  },
+  {
+   "block": "chamber",
+   "p": {},
+   "lines": [
+    "Auf dem Weg nach oben sammelt sich das Magma in *Magmakammern*.",
+    "Dort bleibt es oft lange.",
+    "Forscher bohren hinein, um zu verstehen, wie es zwischen den Ausbrüchen aussieht."
+   ]
+  },
+  {
+   "block": "chamber",
+   "p": {
+    "erupt": true
+   },
+   "lines": [
+    "Und wann bricht er aus?",
+    "Meist, wenn im Untergrund der *Druck* steigt und das Magma aufsteigt.",
+    "Vulkane sind also kein Zufall, sondern Teil der Plattenbewegung."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wo sammelt sich Magma vor dem Ausbruch?",
+  "In Magmakammern in der Erdkruste",
+  "In Höhlen an der Oberfläche",
+  "In Wolken über dem Krater"
+ ],
+ "sources": [
+  {
+   "t": "Helmholtz ESKP: Vulkanismus",
+   "u": "https://eskp.de/fileadmin/eskp/publikationen/fragen_und_antworten/FAQ-Vulkanismus.pdf"
+  },
+  {
+   "t": "LMU München",
+   "u": "https://www.lmu.de/de/newsroom/newsuebersicht/news/zwischen-den-eruptionen-bohrungen-liefern-einblicke-ins-magma-2e5d6d90.html"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/vulkan-v0.mp3",
+   "at": [
+    0,
+    5.28,
+    8.69
+   ],
+   "t1": 10.0
+  },
+  {
+   "src": "audio/vulkan-v1.mp3",
+   "at": [
+    0,
+    2.93,
+    7.27
+   ],
+   "t1": 9.74
+  },
+  {
+   "src": "audio/vulkan-v2.mp3",
+   "at": [
+    0,
+    3.22,
+    5.15
+   ],
+   "t1": 8.02
+  },
+  {
+   "src": "audio/vulkan-v3.mp3",
+   "at": [
+    0,
+    3.8,
+    5.5
+   ],
+   "t1": 9.53
+  },
+  {
+   "src": "audio/vulkan-v4.mp3",
+   "at": [
+    0,
+    2.3,
+    6.29
+   ],
+   "t1": 9.85
+  }
+ ],
+ "voiceName": "Charon"
+}

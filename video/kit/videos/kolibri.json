@@ -1,0 +1,126 @@
+{
+ "title": "Wie überleben Kolibris die Nacht?",
+ "k": "Biologie",
+ "pal": [
+  "#0a1a12",
+  "#123a2a",
+  "#2a6a4a"
+ ],
+ "scenes": [
+  {
+   "block": "bird",
+   "p": {
+    "mode": "hover"
+   },
+   "lines": [
+    "Kolibris brauchen extrem viel Energie.",
+    "Beim Schwebeflug schlägt ihr Herz bis zu *1.000 Mal* pro Minute.",
+    "Wie halten sie da eine ganze Nacht durch?"
+   ]
+  },
+  {
+   "block": "bird",
+   "p": {
+    "mode": "torpor"
+   },
+   "lines": [
+    "Mit einem Energiesparmodus namens *Torpor*.",
+    "Der Körper fährt viele Prozesse herunter, und die Körpertemperatur sinkt.",
+    "Im tiefen Torpor fällt der Herzschlag auf etwa *50* Schläge pro Minute."
+   ]
+  },
+  {
+   "block": "bird",
+   "p": {
+    "mode": "light"
+   },
+   "lines": [
+    "Es gibt auch einen *leichten* Torpor.",
+    "Dabei sinkt die Körpertemperatur nur um etwa *3 Grad*.",
+    "Dafür wachen die Vögel schneller wieder auf."
+   ]
+  },
+  {
+   "block": "bird",
+   "p": {
+    "mode": "risk"
+   },
+   "lines": [
+    "Tiefer Torpor hat einen Haken.",
+    "Die Vögel sind dann *Fressfeinden* stärker ausgesetzt.",
+    "Und zu wenig echter Schlaf kann das Immunsystem schwächen."
+   ]
+  },
+  {
+   "block": "bird",
+   "p": {
+    "mode": "nest"
+   },
+   "lines": [
+    "*Brütende Weibchen* gehen deshalb nur selten in Torpor.",
+    "Sie müssen die Eier warm halten und auf Feinde achten.",
+    "Alle anderen wechseln je nach Energiebedarf zwischen leicht und tief."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie heißt der Energiesparzustand von Kolibris in der Nacht?",
+  "Torpor",
+  "Mauser",
+  "Balz"
+ ],
+ "sources": [
+  {
+   "t": "CORDIS (EU-Kommission): Schlafen Kolibris?",
+   "u": "https://cordis.europa.eu/article/id/464151-do-hummingbirds-ever-sleep/de"
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/kolibri-v0.mp3",
+   "at": [
+    0,
+    3.33,
+    7.71
+   ],
+   "t1": 9.57
+  },
+  {
+   "src": "audio/kolibri-v1.mp3",
+   "at": [
+    0,
+    3.75,
+    8.15
+   ],
+   "t1": 12.19
+  },
+  {
+   "src": "audio/kolibri-v2.mp3",
+   "at": [
+    0,
+    2.26,
+    5.36
+   ],
+   "t1": 7.88
+  },
+  {
+   "src": "audio/kolibri-v3.mp3",
+   "at": [
+    0,
+    2.34,
+    5.19
+   ],
+   "t1": 8.32
+  },
+  {
+   "src": "audio/kolibri-v4.mp3",
+   "at": [
+    0,
+    3.42,
+    6.67
+   ],
+   "t1": 10.35
+  }
+ ],
+ "voiceName": "Leda"
+}

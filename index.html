@@ -361,6 +361,10 @@ textarea.fld{height:110px;resize:none}
 .op button.on{background:#ece4ff;border-color:#7c5ac7;font-weight:600}
 .fq .fld{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#vf{position:absolute;top:0;left:0;width:100%;height:calc(100% - 58px);border:0;z-index:1;background:#000;display:none}
+body.vmode #vf{display:block}body.vmode #feed,body.vmode #dk,body.vmode #swh{display:none!important}
+body.vmode #top{pointer-events:none;background:linear-gradient(#000c,#0000)}body.vmode #top .r{pointer-events:auto}
+body.vmode #rail{bottom:84px}
 </style>
 
 <div id="app">
@@ -369,6 +373,7 @@ textarea.fld{height:110px;resize:none}
     <div id="dk"><span id="dkl"></span></div>
   </div>
   <div id="feed"></div>
+  <iframe id="vf" title="Lernvideos" allow="autoplay"></iframe>
   <div id="rail">
     <button id="bl" type="button" aria-label="In Ordner speichern"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.7 8 3.6 4.8 6.9 4.8c1.9 0 3.6 1 5.1 3 1.5-2 3.2-3 5.1-3 3.3 0 5.2 3.2 4.1 6.4-1.7 4.7-9.2 9.3-9.2 9.3z"/></svg><small>Merken</small></button>
     <button id="bs" type="button" aria-label="Teilen"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg><small>Teilen</small></button>
@@ -636,6 +641,21 @@ $('#cele').onclick=e=>{if(e.target.closest('#cgo')){hideCele();if(celeAct)celeAc
 /* ===== Feed ===== */
 function shapes(i){let h='';for(let j=0;j<7;j++){const l=(j*37+i*19+7)%92,t=(j*53+i*11+3)%88,z=12+(j*13+i*7)%36,y=((j*.6+i*.3)%4).toFixed(1);h+='<span class="sh" style="left:'+l+'%;top:'+t+'%;width:'+z+'px;height:'+z+'px;animation-delay:-'+y+'s"></span>';}return h;}
 var ioRef=null;
+/* ===== Video-Feed: Videos statt Lesekarten (alte Version: klassisch.html) ===== */
+const VMODE=!/klassisch/.test(location.pathname);
+const VIDEO_IDS=["kuckuckei", "chamaeleon", "axolotl", "fotosynthese", "satnav", "zugvogel", "gezeiten", "apollo11", "kolibri", "schwarzloch", "bienentanz", "ezb2", "vulkan", "oktopus", "etf", "polarlicht", "bolt958", "zinseszin", "fosbury", "luftbruecke"];
+const isVid=id=>VIDEO_IDS.includes(id);
+if(VMODE)document.body.classList.add('vmode');
+function vfPost(o){try{const w=$('#vf').contentWindow;if(w)w.postMessage(Object.assign({dmv:1},o),location.origin);}catch(e){}}
+let vPending=null;
+function vComplete(id){const d=DATA.find(x=>x.id===id);if(!d)return;F.forEach((f,n)=>{if(f.d===d)markRead(n);});}
+function vSelect(id){const di=DATA.findIndex(d=>d.id===id);if(di<0)return;curD=di;const n=F.findIndex(f=>f.d.id===id);if(n<0)return;cur=n;try{S.pos={id,i:0};persistLocal();}catch(x){}try{syncFeed();}catch(x){}}
+window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const m=e.data||{};if(!m.dmv)return;
+ if(m.t==='pos'){if(vPending&&vPending!==m.id){vComplete(vPending);vPending=null;}vSelect(m.id);}
+ else if(m.t==='done'){vPending=m.id;}
+ else if(m.t==='quiz'){if(vPending===m.id){vPending=null;vComplete(m.id);}}
+});
+function vInit(){if(!VMODE)return;const st=S.pos&&isVid(S.pos.id)?S.pos.id:VIDEO_IDS[0];$('#vf').src='video/kit/?embed=1&v='+encodeURIComponent(st);}
 function build(){
  if(!DATA.length)return;
  if(curD>=DATA.length||curD<0)curD=0;
@@ -657,6 +677,7 @@ function secOf(n){return $('#feed').querySelector('.c[data-n="'+n+'"]');}
 var sdStage='';
 function showDeck(di,idx){
  if(!DATA.length)return;
+ if(VMODE){const d=DATA[((di%DATA.length)+DATA.length)%DATA.length];if(d&&isVid(d.id)){vSelect(d.id);vfPost({t:'goto',id:d.id});}return;}
  curD=((di%DATA.length)+DATA.length)%DATA.length;
  const id=DATA[curD].id;
  sdStage='build';build();
@@ -673,6 +694,7 @@ function go(n,smooth){
 let swBusy=false;
 let swT0=0;
 function swipeDeck(dir){
+ if(VMODE)return;
  if(swBusy&&Date.now()-swT0>500)swBusy=false;
  if(view!=='feed'||DATA.length<2||swBusy)return;
  swBusy=true;swT0=Date.now();
@@ -690,6 +712,7 @@ function swipeDeck(dir){
 }
 function feedRepair(){try{const f=$('#feed');f.style.transform='';f.style.transition='';f.style.opacity='';f.className='';const i=Math.min(curD,DATA.length-1),k=(S.pos&&S.pos.id===DATA[i].id)?S.pos.i:0;showDeck(i,k);}catch(x){try{localStorage.removeItem('dm_decks');}catch(_){}}}
 function feedCheck(){
+ if(VMODE)return;
  if(view!=='feed'||swBusy)return;
  try{
   const f=$('#feed'),e=secOf(cur);
@@ -723,7 +746,7 @@ function popHeart(){const b=$('#bl');b.classList.add('pop');setTimeout(()=>b.cla
 /* Lesefortschritt: Eine Karte zählt erst nach ihrer Lesezeit (ca. 0,15 s pro Wort + 1 s, mindestens 3 s, höchstens 9 s) */
 const readMs=f=>Math.min(9000,Math.max(3000,f.x.split(/\s+/).length*150+1000))+(f.i===f.d.cards.length-1?1000:0);
 let dwellT;
-function startDwell(){clearTimeout(dwellT);if(view!=='feed')return;const n=cur;dwellT=setTimeout(()=>markRead(n),readMs(F[n]));}
+function startDwell(){clearTimeout(dwellT);if(VMODE)return;if(view!=='feed')return;const n=cur;dwellT=setTimeout(()=>markRead(n),readMs(F[n]));}
 function markRead(n){
  const f=F[n];if(!f)return;rollDay();
  const r=S.read[f.d.id]||(S.read[f.d.id]=[]);
@@ -865,7 +888,7 @@ function mosaic(ids){
  return '<div class="mos">'+h+'</div>';
 }
 function cardRows(ids,removable){
- return ids.map(i=>byId[i]).filter(Boolean).map(f=>'<div class="li" role="button" tabindex="0" data-go="'+F.indexOf(f)+'"><span class="e">'+f.e+'</span><p>'+esc(f.x)+'</p>'+(removable?'<button class="x" type="button" data-rm="'+f.id+'" aria-label="Entfernen">♥</button>':'')+'</div>').join('');
+ return ids.map(i=>byId[i]).filter(Boolean).map(f=>'<div class="li" role="button" tabindex="0" data-go="'+F.indexOf(f)+'"><span class="e">'+(VMODE&&isVid(f.d.id)?'▶':f.e)+'</span><p>'+esc(VMODE&&isVid(f.d.id)?'Video: '+f.d.t:f.x)+'</p>'+(removable?'<button class="x" type="button" data-rm="'+f.id+'" aria-label="Entfernen">♥</button>':'')+'</div>').join('');
 }
 function renderLib(){
  try{renderLib0();}catch(e){
@@ -1889,6 +1912,7 @@ function setView(v){
  $('#meb').hidden=(v==='feed'||v==='me'||v==='fb');try{updateMeBtn();}catch(e){}
  if(v==='lib')renderLib();else if(v==='disc')renderDisc();else if(v==='prog')renderProg();else if(v==='fb')renderFb();else if(v==='me')renderMe();else if(v==='quiz'){if(qz)renderQuiz();else renderQuizHome();}
  else{syncFeed();startDwell();}
+ if(VMODE)vfPost({t:v==='feed'?'play':'pause'});
 }
 $('#nav').onclick=e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v);};
 $('#goal').onclick=()=>setView('prog');
@@ -1966,7 +1990,7 @@ $('#uniFile').addEventListener('change',e=>{
 $('#meb').onclick=()=>setView('me');$('#meb2').onclick=()=>setView('me');
 let hintT=0;
 function hideHint(done){const e=$('#swh');if(e)e.hidden=true;clearTimeout(hintT);if(done&&S.hint<99){S.hint=99;persistLocal();}}
-function maybeHint(){
+function maybeHint(){if(VMODE)return;
  if(S.hint>=99||S.hint>=3||!S.onb||view!=='feed'||DATA.length<2)return;
  clearTimeout(hintT);hintT=setTimeout(()=>{if(view!=='feed'||S.hint>=99)return;S.hint=(S.hint||0)+1;persistLocal();const e=$('#swh');e.hidden=false;hintT=setTimeout(()=>{e.hidden=true;},7000);},2200);
 }
@@ -2001,7 +2025,7 @@ if(!S.onb){onbSel=(S.prefs||[]).slice();onbStep(1);}
 updateMeBtn();maybeHint();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.target.isConnected){const n=+e.target.dataset.n;if(!F[n]||F[n].d!==DATA[curD])return;cur=n;syncFeed();startDwell();}}),{root:$('#feed'),threshold:.6});
 ioRef=io;
-showDeck(startDeck(),S.pos&&S.pos.i||0);if(S.onb&&noneLeft())showEmpty();
+showDeck(startDeck(),S.pos&&S.pos.i||0);if(!VMODE&&S.onb&&noneLeft())showEmpty();vInit();
 $('#bl').onclick=openSave;
 $('#bs').onclick=share;
 let tx0=0,ty0=0,tT0=0,tOn=false,tLock=false;
