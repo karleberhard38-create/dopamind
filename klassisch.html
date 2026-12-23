@@ -365,7 +365,7 @@ textarea.fld{height:110px;resize:none}
 body.vmode #vf{display:block}body.vmode #feed,body.vmode #dk,body.vmode #swh{display:none!important}
 body.vmode #top{pointer-events:none;background:linear-gradient(#000c,#0000)}body.vmode #top .r{pointer-events:auto}
 body.vmode #rail{bottom:84px}
-body.vmode #nav button[data-v="disc"]{display:none}
+body.vmode #nav button[data-v="disc"],body.vmode #nav button[data-v="quiz"]{display:none}
 #nav button{min-width:0;padding:2px 4px;flex:1}
 .pth-sec{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:20px 0 8px}
 .pth{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:0;background:var(--panel);border-radius:16px;padding:12px 14px;margin-bottom:8px;cursor:pointer;color:var(--fg);font:inherit}
@@ -665,7 +665,8 @@ function vSelect(id){const di=DATA.findIndex(d=>d.id===id);if(di<0)return;curD=d
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const m=e.data||{};if(!m.dmv)return;
  if(m.t==='pos'){vPending=null;vSelect(m.id);}
  else if(m.t==='done'){vPending=m.id;}
- else if(m.t==='quiz'){if(vPending===m.id){vPending=null;if(m.ok)vComplete(m.id);else{try{const d=DATA.find(x=>x.id===m.id);if(d){queueRev(d);save();syncBadges();}}catch(x){}toast('Knapp daneben. Die Frage kommt später unter „Üben“ nochmal.');}}}
+ else if(m.t==='review'){if(m.ok){S.xp=(S.xp||0)+10;save();syncGoal();toast('+10 XP · gut gemerkt');}}
+ else if(m.t==='quiz'){if(vPending===m.id){vPending=null;if(m.ok)vComplete(m.id);else{try{const d=DATA.find(x=>x.id===m.id);if(d){queueRev(d);save();syncBadges();}}catch(x){}toast('Knapp daneben. Die Frage kommt später im Feed nochmal.');}}}
 });
 function vInit(){if(!VMODE)return;const st=S.pos&&isVid(S.pos.id)?S.pos.id:VIDEO_IDS[0];let ord=VIDEO_IDS.slice();try{const rk=id=>{const d=DATA.find(x=>x.id===id);return d&&inPrefs(d)?0:1;};ord=VIDEO_IDS.map((id,i)=>[id,i]).sort((a,b)=>rk(a[0])-rk(b[0])||a[1]-b[1]).map(x=>x[0]);}catch(e){}
  $('#vf').src='video/kit/?embed=1&v='+encodeURIComponent(st)+'&order='+ord.join(',');}
