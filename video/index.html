@@ -90,31 +90,31 @@ function softStop(a,cb){const v0=a.volume;let k=0;const t=setInterval(()=>{k++;a
 // Jede Szene: Bild (draw) + Sätze. Sätze werden gesprochen und als Untertitel gezeigt.
 // *Wort* wird im Untertitel gelb hervorgehoben.
 const SCENES=[
- {tag:'Wissenschaft',draw:'sky',t0:0,t1:8.57,at:[0, 1.59, 5.04, 7.59],lines:[
+ {tag:'Wissenschaft',draw:'sky',t0:0,t1:8.59,at:[0, 1.59, 5.04, 7.59],lines:[
   'Schau mal nach oben.',
   'Da oben ist nur Luft. Kein Dach, keine Farbe.',
   'Und trotzdem ist der Himmel *blau*.',
   'Wie kann das sein?']},
- {tag:'Streuung',draw:'scatter',t0:0,t1:9.11,at:[0, 2.22, 4.69, 7.27],lines:[
+ {tag:'Streuung',draw:'scatter',t0:0,t1:9.13,at:[0, 2.22, 4.69, 7.27],lines:[
   'Sonnenlicht rast durch die Luft.',
   'Dabei prallt es an winzigen Luftteilchen ab.',
   'Und fliegt in *alle Richtungen* weiter.',
   'Das nennt man *Rayleigh-Streuung*.']},
  {quiz:1},
- {tag:'Wellen',draw:'waves',t0:0,t1:15.2,at:[0, 3.09, 5.33, 7.48, 9.59, 13.22],lines:[
+ {tag:'Wellen',draw:'waves',t0:0,t1:15.22,at:[0, 3.09, 5.33, 7.48, 9.59, 13.22],lines:[
   'Sonnenlicht ist ein Mix aus allen Farben.',
   'Und jede Farbe ist eine Welle.',
   'Rot hat *lange*, gemütliche Wellen.',
   'Blau hat *kurze*, schnelle Wellen.',
   'Und genau die kurzen werden viel stärker gestreut.',
   'Deshalb kommt Blau von überall am Himmel zu dir.']},
- {tag:'Dein Auge',draw:'eye',t0:0,t1:13.45,at:[0, 0.97, 5.44, 9.4, 12.5],lines:[
+ {tag:'Dein Auge',draw:'eye',t0:0,t1:13.47,at:[0, 0.97, 5.44, 9.4, 12.5],lines:[
   'Moment mal.',
   'Violett hat noch kürzere Wellen. Warum ist der Himmel dann nicht lila?',
   'Erstens: Im Sonnenlicht steckt *weniger Violett* als Blau.',
   'Zweitens: Deine Augen sehen *Blau viel besser*.',
   'Also gewinnt Blau.']},
- {tag:'Sonnenuntergang',draw:'sunset',t0:0,t1:13.27,at:[0, 1.38, 6.03, 9.12, 11.38],lines:[
+ {tag:'Sonnenuntergang',draw:'sunset',t0:0,t1:13.29,at:[0, 1.38, 6.03, 9.12, 11.38],lines:[
   'Und abends?',
   'Dann steht die Sonne tief. Ihr Licht muss einen *viel längeren Weg* durch die Luft.',
   'Unterwegs wird fast das ganze Blau weggestreut.',
@@ -134,7 +134,7 @@ const nScenes=SCENES.filter(s=>!s.quiz).length;
 // ---------- Stimme: Karls Aufnahme ----------
 // Ein einziger Player (auf dem iPhone reicht dann ein Tipp zum Freischalten), Quelle wechselt pro Szene
 // Eine durchgehende Tonspur für das ganze Video: kein Umschalten zwischen Dateien, daher kein Knacken
-const OFFS=[0.0, 8.49, 17.52, 32.64, 46.01];let n=0;SCENES.forEach(x=>{if(!x.quiz){x.o=OFFS[n++];x.src='voice.mp3?v=6'}});
+const OFFS=[0.0, 8.84, 18.22, 33.69, 47.41];let n=0;SCENES.forEach(x=>{if(!x.quiz){x.o=OFFS[n++];x.src='voice.mp3?v=7'}});
 const audio=new Audio(SCENES[0].src);audio.preload='auto';let muted=false,tok=0;
 function stopSpeech(){tok++;audio.pause()}
 // Spielt eine Szene aus der Aufnahme ab und blendet die Untertitel passend ein.
@@ -145,7 +145,7 @@ function playScene(s,my,onLine){
     const nextIsScene=()=>{const i=SCENES.indexOf(s);const nx=SCENES[i+1];return nx&&!nx.quiz};
     const fin=()=>{if(done)return;done=true;if(!nextIsScene())audio.pause();res()};
     if(!audio.src.includes('voice.mp3'))audio.src=s.src;audio.muted=muted;
-    if(Math.abs(audio.currentTime-s.o)>.35){try{audio.currentTime=s.o}catch(e){}}
+    const dt=audio.currentTime-s.o;if(dt<-.4||dt>.8){try{audio.currentTime=s.o}catch(e){}}
     if(audio.paused){const p=audio.play();if(p&&p.catch)p.catch(()=>{})}
     const startWall=performance.now();
     (function tick(){
