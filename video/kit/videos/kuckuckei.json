@@ -14,7 +14,7 @@
    },
    "lines": [
     "Der Kuckuck zieht seine Jungen *nicht selbst* auf.",
-    "Er ist Europas einziger Vogel, der *zwingend* auf fremde Nester setzt.",
+    "In Mitteleuropa ist er der einzige Vogel, der *zwingend* auf fremde Nester setzt.",
     "Ein sogenannter *Brutparasit*."
    ]
   },
@@ -46,8 +46,8 @@
     "mode": "hatch"
    },
    "lines": [
-    "Der Kuckuck brütet nur etwa *zwölf Tage*, kürzer als die Wirte.",
-    "Deshalb schlüpft er *zuerst*.",
+    "Ein Kuckucksei braucht nur etwa *zwölf Tage* bis zum Schlüpfen, weniger als die Eier der Wirte.",
+    "Deshalb schlüpft der junge Kuckuck *zuerst*.",
     "Und binnen Stunden schiebt er die anderen Eier und Jungen *aus dem Nest*."
    ]
   },
@@ -65,9 +65,9 @@
  ],
  "quiz": [
   "Warum schlüpft der junge Kuckuck vor den Jungen der Wirtsvögel?",
-  "Seine Brutzeit ist kürzer",
+  "Sein Ei braucht weniger Zeit bis zum Schlüpfen",
   "Er wird im Nest zuerst gelegt",
-  "Die Wirte bebrüten ihn wärmer"
+  "Die Wirte wärmen sein Ei stärker"
  ],
  "sources": [
   {
