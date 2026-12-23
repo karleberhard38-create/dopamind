@@ -1,0 +1,75 @@
+{
+ "title": "Wie schlafen Delfine mit nur einer Gehirnhälfte?",
+ "k": "Biologie",
+ "pal": [
+  "#041424",
+  "#0a2a44",
+  "#145070"
+ ],
+ "scenes": [
+  {
+   "block": "dolphin",
+   "p": {
+    "mode": "eye"
+   },
+   "lines": [
+    "Ein Delfin ruht, und ein Auge bleibt *offen*.",
+    "Denn ein Teil seines Gehirns bleibt wach."
+   ]
+  },
+  {
+   "block": "dolphin",
+   "p": {
+    "mode": "brain"
+   },
+   "lines": [
+    "Nur *eine Gehirnhälfte* schläft tief.",
+    "Die andere bleibt wach.",
+    "Forschende sehen das im EEG an großen, langsamen Wellen."
+   ]
+  },
+  {
+   "block": "dolphin",
+   "p": {
+    "mode": "others"
+   },
+   "lines": [
+    "Das können nicht nur Delfine.",
+    "Auch *Robben* und einige *Vogelarten*."
+   ]
+  },
+  {
+   "block": "dolphin",
+   "p": {
+    "mode": "why"
+   },
+   "lines": [
+    "Warum das Ganze?",
+    "Wer fest schläft, wird leicht zur *Beute*.",
+    "Die wache Hälfte passt auf."
+   ]
+  },
+  {
+   "block": "dolphin",
+   "p": {
+    "mode": "lilly"
+   },
+   "lines": [
+    "Entdeckt hat man das in den *1960er-Jahren*.",
+    "Der Forscher John Lilly sah, dass Delfine beim Ruhen nur *ein Auge* schlossen."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum bleibt beim Delfin eine Gehirnhälfte wach?",
+  "Damit er sich auch im Ruhen vor Gefahren schützen kann",
+  "Damit er schneller träumt",
+  "Damit er beim Schlafen wächst"
+ ],
+ "sources": [
+  {
+   "t": "Spektrum: Schlafen mit einer Hirnhälfte",
+   "u": "https://www.spektrum.de/magazin/einige-tiere-koennen-mit-nur-einer-hirnhaelfte-schlafen/1667072"
+  }
+ ]
+}

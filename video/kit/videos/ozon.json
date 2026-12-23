@@ -1,0 +1,74 @@
+{
+ "title": "Ozonschicht: Wie wurde das Ozonloch bekämpft?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#081428",
+  "#102a50",
+  "#204a80"
+ ],
+ "scenes": [
+  {
+   "block": "ozone",
+   "p": {
+    "mode": "hole"
+   },
+   "lines": [
+    "Über der Erde gab es ein gefährliches *Loch*.",
+    "Im Schutzschild aus *Ozon*."
+   ]
+  },
+  {
+   "block": "ozone",
+   "p": {
+    "mode": "fckw"
+   },
+   "lines": [
+    "Schuld waren Stoffe namens *FCKW*, etwa aus Spraydosen und Kühlschränken.",
+    "Sie zerstören das Ozon und heizen das Klima bis zu *14.000 Mal* stärker auf als CO₂."
+   ]
+  },
+  {
+   "block": "ozone",
+   "p": {
+    "mode": "treaty"
+   },
+   "lines": [
+    "*1987* einigten sich 24 Staaten und die Europäische Gemeinschaft:",
+    "Das *Montrealer Protokoll*.",
+    "Der Ausstieg aus FCKW wurde Pflicht."
+   ]
+  },
+  {
+   "block": "ozone",
+   "p": {
+    "mode": "kigali"
+   },
+   "lines": [
+    "*2016* wurde das Abkommen erweitert.",
+    "Jetzt gilt es auch für weitere klimaschädliche Stoffe."
+   ]
+  },
+  {
+   "block": "ozone",
+   "p": {
+    "mode": "heal"
+   },
+   "lines": [
+    "Heute werden FCKW kaum noch verwendet.",
+    "Ihre Menge in der Luft sinkt langsam, und das *Ozonloch wird kleiner*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum wird das Ozonloch heute kleiner?",
+  "Weil FCKW durch ein Abkommen kaum noch verwendet werden",
+  "Weil sich die Erde schneller dreht",
+  "Weil mehr Ozon aus Fabriken freigesetzt wird"
+ ],
+ "sources": [
+  {
+   "t": "Umweltbundesamt: 30 Jahre Montrealer Protokoll",
+   "u": "https://www.umweltbundesamt.de/themen/30-jahre-montrealer-protokoll-schutz-von"
+  }
+ ]
+}

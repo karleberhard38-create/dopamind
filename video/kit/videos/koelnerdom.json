@@ -1,0 +1,80 @@
+{
+ "title": "Der Kölner Dom: 632 Jahre Bauzeit",
+ "k": "Geschichte",
+ "pal": [
+  "#141420",
+  "#2a2a3e",
+  "#4a4a66"
+ ],
+ "scenes": [
+  {
+   "block": "dom",
+   "p": {
+    "mode": "build"
+   },
+   "lines": [
+    "*1248* wurde mit dem Bau begonnen.",
+    "Fertig war der Kölner Dom erst *1880*.",
+    "*632 Jahre* Bauzeit."
+   ]
+  },
+  {
+   "block": "dom",
+   "p": {
+    "mode": "pause"
+   },
+   "lines": [
+    "Fast *300 Jahre* lang passierte gar nichts.",
+    "Von 1528 bis 1823 ruhten die Arbeiten.",
+    "Auf dem Turm stand die ganze Zeit ein alter *Holzkran*."
+   ]
+  },
+  {
+   "block": "dom",
+   "p": {
+    "mode": "tall"
+   },
+   "lines": [
+    "Bei seiner Fertigstellung war er das *höchste Gebäude der Welt*.",
+    "Die Türme sind rund *157 Meter* hoch."
+   ]
+  },
+  {
+   "block": "dom",
+   "p": {
+    "mode": "bell"
+   },
+   "lines": [
+    "In einem Turm hängt der *Dicke Pitter*.",
+    "*24 Tonnen* schwer, eine der größten frei schwingenden Glocken der Welt."
+   ]
+  },
+  {
+   "block": "dom",
+   "p": {
+    "mode": "war"
+   },
+   "lines": [
+    "Im Zweiten Weltkrieg trafen ihn rund *70 Bomben*.",
+    "Er blieb trotzdem stehen.",
+    "Heute kommen täglich rund *20.000* Besucher."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie lange dauerte der Bau des Kölner Doms insgesamt?",
+  "632 Jahre",
+  "63 Jahre",
+  "163 Jahre"
+ ],
+ "sources": [
+  {
+   "t": "deutschland.de: Kölner Dom",
+   "u": "https://www.deutschland.de/de/topic/kultur/koelner-dom-geschichte-bedeutung-architektur"
+  },
+  {
+   "t": "Planet Wissen: Superlative des Kölner Doms",
+   "u": "https://www.planet-wissen.de/kultur/nordrhein_westfalen/koelner_dom/pwiesuperlativedeskoelnerdoms100.html"
+  }
+ ]
+}

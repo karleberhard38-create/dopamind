@@ -365,6 +365,15 @@ textarea.fld{height:110px;resize:none}
 body.vmode #vf{display:block}body.vmode #feed,body.vmode #dk,body.vmode #swh{display:none!important}
 body.vmode #top{pointer-events:none;background:linear-gradient(#000c,#0000)}body.vmode #top .r{pointer-events:auto}
 body.vmode #rail{bottom:84px}
+#nav button{min-width:0;padding:2px 4px;flex:1}
+.pth-sec{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:20px 0 8px}
+.pth{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:0;background:var(--panel);border-radius:16px;padding:12px 14px;margin-bottom:8px;cursor:pointer;color:var(--fg);font:inherit}
+.pth .pe{font-size:26px;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#a78bfa22;flex:none}
+.pth b{display:block;font-size:15px}.pth small{color:var(--mut);font-size:12px}
+.pbar{height:6px;border-radius:3px;background:#0002;margin-top:6px;overflow:hidden}.pbar i{display:block;height:100%;background:#7c5ac7;border-radius:3px}
+.pv{display:flex;gap:12px;align-items:center;width:100%;border:0;background:var(--panel);border-radius:14px;padding:11px 12px;margin-bottom:7px;cursor:pointer;text-align:left;color:var(--fg);font:inherit}
+.pv .pn{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;background:#a78bfa33;flex:none}.pv.done .pn{background:#4ade80;color:#06240f}
+.pv.soon{opacity:.5;cursor:default}
 </style>
 
 <div id="app">
@@ -380,6 +389,7 @@ body.vmode #rail{bottom:84px}
   </div>
 
   <section class="view lite" id="v-lib"><div id="libc"></div></section>
+  <section class="view lite" id="v-paths"><div id="pathc"></div></section>
   <section class="view lite" id="v-disc"><div id="discc"></div></section>
   <section class="view lite" id="v-quiz"><div id="quizc"></div></section>
   <section class="view lite" id="v-prog"><div id="progc"></div></section>
@@ -390,6 +400,7 @@ body.vmode #rail{bottom:84px}
 
   <nav id="nav">
     <button type="button" data-v="feed" class="on"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6"/></svg>Feed</button>
+    <button type="button" data-v="paths" id="navpaths"><svg viewBox="0 0 24 24"><path d="M5 19c3-6 11-2 14-12"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/></svg>Lernpfade</button>
     <button type="button" data-v="lib"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Bibliothek</button>
     <button type="button" data-v="disc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Entdecken</button>
     <button type="button" data-v="quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Üben<i class="bdg" id="qbdg" hidden></i></button>
@@ -643,7 +654,7 @@ function shapes(i){let h='';for(let j=0;j<7;j++){const l=(j*37+i*19+7)%92,t=(j*5
 var ioRef=null;
 /* ===== Video-Feed: Videos statt Lesekarten (alte Version: klassisch.html) ===== */
 const VMODE=!/klassisch/.test(location.pathname);
-const VIDEO_IDS=["kuckuckei", "chamaeleon", "axolotl", "fotosynthese", "satnav", "zugvogel", "gezeiten", "apollo11", "kolibri", "schwarzloch", "bienentanz", "ezb2", "vulkan", "oktopus", "etf", "polarlicht", "bolt958", "zinseszin", "fosbury", "luftbruecke"];
+const VIDEO_IDS=["vpi","dispo","y3_schufa","fledermaus","ameisen","winterschlaf","groenlandhai","mykorrhiza","regenwurm","baertier","delfinschl","tsunami","jahreszeit","atomuhr","ozon","gutenberg","koelnerdom","limes","mendelejew","curie","kuckuckei", "chamaeleon", "axolotl", "fotosynthese", "satnav", "zugvogel", "gezeiten", "apollo11", "kolibri", "schwarzloch", "bienentanz", "ezb2", "vulkan", "oktopus", "etf", "polarlicht", "bolt958", "zinseszin", "fosbury", "luftbruecke"];
 const isVid=id=>VIDEO_IDS.includes(id);
 if(VMODE)document.body.classList.add('vmode');
 function vfPost(o){try{const w=$('#vf').contentWindow;if(w)w.postMessage(Object.assign({dmv:1},o),location.origin);}catch(e){}}
@@ -657,6 +668,38 @@ window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const
 });
 function vInit(){if(!VMODE)return;const st=S.pos&&isVid(S.pos.id)?S.pos.id:VIDEO_IDS[0];let ord=VIDEO_IDS.slice();try{const rk=id=>{const d=DATA.find(x=>x.id===id);return d&&inPrefs(d)?0:1;};ord=VIDEO_IDS.map((id,i)=>[id,i]).sort((a,b)=>rk(a[0])-rk(b[0])||a[1]-b[1]).map(x=>x[0]);}catch(e){}
  $('#vf').src='video/kit/?embed=1&v='+encodeURIComponent(st)+'&order='+ord.join(',');}
+/* ===== Lernpfade ===== */
+const PATHS=[
+ {sec:'Geld & Alltag',id:'geld',e:'💶',t:'Geld verstehen',d:'Vom Zinseszins bis zur Schufa: was du über dein Geld wissen solltest.',v:['zinseszin','vpi','ezb2','etf','dispo','y3_schufa'],soon:['Sparplan: klein anfangen','Rente: wie sie funktioniert','Steuern: was abgeht']},
+ {sec:'Natur',id:'superkraft',e:'🦎',t:'Tierische Superkräfte',d:'Nachwachsende Beine, blaues Blut, 400 Jahre alt.',v:['axolotl','oktopus','chamaeleon','baertier','groenlandhai','kolibri']},
+ {sec:'Natur',id:'orient',e:'🧭',t:'Wie Tiere sich verständigen',d:'Tanzen, Echo, Magnetsinn: Kommunikation und Orientierung.',v:['bienentanz','zugvogel','fledermaus','delfinschl']},
+ {sec:'Natur',id:'tricks',e:'🪺',t:'Clevere Überlebenstricks',d:'Fremde Nester, Pilzgärten und Winterschlaf.',v:['kuckuckei','ameisen','winterschlaf']},
+ {sec:'Natur',id:'pflanzen',e:'🌱',t:'Pflanzen & Boden',d:'Was unter deinen Füßen und in jedem Blatt passiert.',v:['fotosynthese','mykorrhiza','regenwurm']},
+ {sec:'Erde & Weltall',id:'erde',e:'🌍',t:'Unsere Erde',d:'Ebbe, Jahreszeiten, Vulkane, Tsunamis und der Himmel über uns.',v:['gezeiten','jahreszeit','vulkan','tsunami','polarlicht','ozon']},
+ {sec:'Erde & Weltall',id:'weltall',e:'🚀',t:'Weltall & Technik',d:'Mondlandung, Schwarzes Loch und wie dein Navi weiß, wo du bist.',v:['apollo11','schwarzloch','satnav','atomuhr']},
+ {sec:'Geschichte & Köpfe',id:'geschichte',e:'🏛️',t:'Geschichte erleben',d:'Römer, Dombau und die Luftbrücke.',v:['limes','koelnerdom','luftbruecke']},
+ {sec:'Geschichte & Köpfe',id:'koepfe',e:'💡',t:'Große Köpfe',d:'Menschen, deren Ideen die Welt verändert haben.',v:['gutenberg','mendelejew','curie']},
+ {sec:'Sport',id:'sport',e:'🏃',t:'Rekorde & Technik',d:'Wie Spitzensport funktioniert.',v:['fosbury','bolt958'],soon:['Elfmeter: Psychologie am Punkt','Marathon: warum 42,195 km']},
+];
+let pathOpen=null,pathQueue=null;
+const vDone=id=>{const d=DATA.find(x=>x.id===id);return !!(d&&(S.read[id]||[]).length>=d.cards.length);};
+const vTitle=id=>{const d=DATA.find(x=>x.id===id);return d?d.t:id;};
+function renderPaths(){
+ const el=$('#pathc');
+ const po=pathOpen&&PATHS.find(x=>x.id===pathOpen);
+ if(!po){let h='<h1>Lernpfade</h1><p class="sub">Themen Schritt für Schritt verstehen. Der Feed bleibt zum Entspannen, hier lernst du gezielt.</p>',sec='';
+  PATHS.forEach(p=>{if(p.sec!==sec){sec=p.sec;h+='<div class="pth-sec">'+esc(sec)+'</div>';}const n=p.v.filter(vDone).length;
+   h+='<button class="pth" type="button" data-path="'+p.id+'"><span class="pe">'+p.e+'</span><span style="flex:1"><b>'+esc(p.t)+'</b><small>'+n+' von '+p.v.length+' geschafft'+(p.soon?' · mehr folgt':'')+'</small><div class="pbar"><i style="width:'+Math.round(n/p.v.length*100)+'%"></i></div></span></button>';});
+  el.innerHTML=h;return;}
+ const n=po.v.filter(vDone).length,next=po.v.find(id=>!vDone(id))||po.v[0];
+ el.innerHTML='<button class="btn" type="button" data-pback="1">← Alle Lernpfade</button><h1 style="margin-top:12px">'+po.e+' '+esc(po.t)+'</h1><p class="sub">'+esc(po.d)+'</p><div class="pbar" style="margin:-6px 0 14px"><i style="width:'+Math.round(n/po.v.length*100)+'%"></i></div>'+
+  '<button class="btn pri" type="button" data-pgo="'+next+'" style="margin:0 0 14px">'+(n?'Weiter mit Teil '+(po.v.indexOf(next)+1):'Lernpfad starten')+' ▶</button>'+
+  po.v.map((id,i)=>'<button class="pv'+(vDone(id)?' done':'')+'" type="button" data-pgo="'+id+'"><span class="pn">'+(vDone(id)?'✓':i+1)+'</span><span>'+esc(vTitle(id))+'</span></button>').join('')+
+  (po.soon||[]).map((t,i)=>'<div class="pv soon"><span class="pn">'+(po.v.length+i+1)+'</span><span>'+esc(t)+' · <i>bald</i></span></div>').join('');
+}
+$('#pathc').addEventListener('click',e=>{const a=e.target.closest('[data-path]');if(a){pathOpen=a.dataset.path;renderPaths();$('#v-paths').scrollTop=0;return;}
+ if(e.target.closest('[data-pback]')){pathOpen=null;renderPaths();return;}
+ const g=e.target.closest('[data-pgo]');if(g){const po=PATHS.find(x=>x.id===pathOpen),id=g.dataset.pgo,i=po.v.indexOf(id);pathQueue={name:po.t,ids:po.v,pos:i};setView('feed');vSelect(id);vfPost({t:'goto',id});vfPost({t:'queue',name:po.t,ids:po.v,pos:i});}});
 function build(){
  if(!DATA.length)return;
  if(curD>=DATA.length||curD<0)curD=0;
@@ -1911,7 +1954,7 @@ function setView(v){
  if(v!=='quiz'&&gm)gmStop();
  if(v!=='me'&&v!=='fb')prevView=v;
  $('#meb').hidden=(v==='feed'||v==='me'||v==='fb');try{updateMeBtn();}catch(e){}
- if(v==='lib')renderLib();else if(v==='disc')renderDisc();else if(v==='prog')renderProg();else if(v==='fb')renderFb();else if(v==='me')renderMe();else if(v==='quiz'){if(qz)renderQuiz();else renderQuizHome();}
+ if(v==='lib')renderLib();else if(v==='paths')renderPaths();else if(v==='disc')renderDisc();else if(v==='prog')renderProg();else if(v==='fb')renderFb();else if(v==='me')renderMe();else if(v==='quiz'){if(qz)renderQuiz();else renderQuizHome();}
  else{syncFeed();startDwell();}
  if(VMODE)vfPost({t:v==='feed'?'play':'pause'});
 }

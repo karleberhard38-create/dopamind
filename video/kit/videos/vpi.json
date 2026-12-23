@@ -1,0 +1,81 @@
+{
+ "title": "Wie wird Inflation gemessen?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#14102b",
+  "#2f2466",
+  "#5a48a8"
+ ],
+ "scenes": [
+  {
+   "block": "vpi",
+   "p": {
+    "mode": "basket"
+   },
+   "lines": [
+    "Jeden Monat wird in Deutschland ein riesiger *Einkaufskorb* gefüllt.",
+    "Rund *700 Güterarten*, vom Honig bis zur Polstergarnitur.",
+    "Er soll zeigen, was private Haushalte so kaufen."
+   ]
+  },
+  {
+   "block": "vpi",
+   "p": {
+    "mode": "index"
+   },
+   "lines": [
+    "Jeden Monat wird ausgerechnet, was dieser Korb kostet.",
+    "Das Ergebnis heißt *Verbraucherpreisindex*.",
+    "Er zeigt, wie sich die Preise im Schnitt entwickeln."
+   ]
+  },
+  {
+   "block": "vpi",
+   "p": {
+    "mode": "rate"
+   },
+   "lines": [
+    "Dann vergleicht man mit dem gleichen Monat im *Vorjahr*.",
+    "Die Veränderung in Prozent ist die *Inflationsrate*."
+   ]
+  },
+  {
+   "block": "vpi",
+   "p": {
+    "mode": "weights"
+   },
+   "lines": [
+    "Aber nicht jedes Produkt zählt gleich viel.",
+    "Am stärksten fallen *Wohnen*, *Lebensmittel*, *Energie* und *Mobilität* ins Gewicht.",
+    "Die Anteile stehen im sogenannten Wägungsschema."
+   ]
+  },
+  {
+   "block": "vpi",
+   "p": {
+    "mode": "personal"
+   },
+   "lines": [
+    "Die Inflationsrate ist also nur ein *Durchschnitt*.",
+    "Wie stark sie dich trifft, hängt davon ab, was *du* kaufst.",
+    "Mit einem persönlichen Inflationsrechner kannst du das für dich ausrechnen."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum kann deine persönliche Inflation anders sein als die offizielle Rate?",
+  "Weil die offizielle Rate ein Durchschnitt aller Haushalte ist",
+  "Weil jeder Laden eigene Preise an die Statistik meldet",
+  "Weil die Rate nur für Lebensmittel gilt"
+ ],
+ "sources": [
+  {
+   "t": "Statistisches Bundesamt: Verbraucherpreisindex",
+   "u": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+  },
+  {
+   "t": "Verbraucherzentrale: Inflation verstehen",
+   "u": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/inflation-verstehen-und-geld-sparen-86778"
+  }
+ ]
+}

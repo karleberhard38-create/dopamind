@@ -1,0 +1,76 @@
+{
+ "title": "Wie genau ist eine Atomuhr?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#0a0a1e",
+  "#1a1a3e",
+  "#30306a"
+ ],
+ "scenes": [
+  {
+   "block": "atom",
+   "p": {
+    "mode": "second"
+   },
+   "lines": [
+    "Was ist eigentlich eine *Sekunde*?",
+    "Seit *1967* ist sie über ein Atom festgelegt: *Cäsium*.",
+    "Genau 9.192.631.770 Schwingungen."
+   ]
+  },
+  {
+   "block": "atom",
+   "p": {
+    "mode": "first"
+   },
+   "lines": [
+    "Die erste funktionierende Cäsium-Atomuhr lief *1955* in England.",
+    "Danach wurden die Uhren etwa alle zehn Jahre *zehnmal genauer*."
+   ]
+  },
+  {
+   "block": "atom",
+   "p": {
+    "mode": "fountain"
+   },
+   "lines": [
+    "In einer *Fontänenuhr* werden Atome mit Lasern gekühlt.",
+    "Dann fliegen sie etwa einen Meter hoch und fallen zurück.",
+    "Dabei werden sie zweimal mit Mikrowellen abgefragt."
+   ]
+  },
+  {
+   "block": "atom",
+   "p": {
+    "mode": "optical"
+   },
+   "lines": [
+    "Noch genauer sind *optische Uhren*.",
+    "Sie schwingen im Bereich des Lichts, rund *100.000 Mal schneller* als Cäsium.",
+    "So lässt sich die Zeit noch feiner unterteilen."
+   ]
+  },
+  {
+   "block": "atom",
+   "p": {
+    "mode": "sum"
+   },
+   "lines": [
+    "Atomuhren takten unser *GPS*, das Internet und den Funkuhr-Empfang.",
+    "Ohne sie wüsste kaum ein Gerät, wie spät es genau ist."
+   ]
+  }
+ ],
+ "quiz": [
+  "Womit ist die Sekunde seit 1967 festgelegt?",
+  "Mit den Schwingungen von Cäsium-Atomen",
+  "Mit der Drehung der Erde",
+  "Mit einem Pendel in Paris"
+ ],
+ "sources": [
+  {
+   "t": "Physikalisch-Technische Bundesanstalt",
+   "u": "https://oar.ptb.de/files/download/310.20160202.pdf"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "Wie sparen Tiere im Winterschlaf Energie?",
+ "k": "Biologie",
+ "pal": [
+  "#0a1424",
+  "#16304a",
+  "#2a5070"
+ ],
+ "scenes": [
+  {
+   "block": "dormouse",
+   "p": {
+    "mode": "heart"
+   },
+   "lines": [
+    "Wach schlägt das Herz eines Siebenschläfers rund *350 Mal* pro Minute.",
+    "Im Winterschlaf nur noch etwa *8 Mal*."
+   ]
+  },
+  {
+   "block": "dormouse",
+   "p": {
+    "mode": "temp"
+   },
+   "lines": [
+    "Auch die Körpertemperatur fällt.",
+    "Von rund *37 Grad* auf nur noch *5 bis 7 Grad*.",
+    "Atmung und Herzschlag laufen ganz langsam."
+   ]
+  },
+  {
+   "block": "dormouse",
+   "p": {
+    "mode": "wake"
+   },
+   "lines": [
+    "Aber er schläft nicht durch.",
+    "Immer wieder wacht er für ein paar Stunden auf.",
+    "Kleine Winterschläfer oft für *4 bis 6 Stunden*."
+   ]
+  },
+  {
+   "block": "dormouse",
+   "p": {
+    "mode": "why"
+   },
+   "lines": [
+    "Warum das Ganze?",
+    "Im Winter gibt es kaum Futter.",
+    "Wer fast alles herunterfährt, kommt mit seinen *Fettreserven* viel länger aus."
+   ]
+  },
+  {
+   "block": "dormouse",
+   "p": {
+    "mode": "sum"
+   },
+   "lines": [
+    "Winterschlaf ist also kein normaler Schlaf.",
+    "Es ist ein *Energiesparmodus*, der den Körper fast stillstehen lässt."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum fährt der Siebenschläfer im Winter Herzschlag und Temperatur herunter?",
+  "Damit seine Reserven reichen, weil es kaum Futter gibt",
+  "Damit er schneller wächst",
+  "Damit er sich besser verstecken kann"
+ ],
+ "sources": [
+  {
+   "t": "Vetmeduni Wien",
+   "u": "https://phaidra.vetmeduni.ac.at/api/object/o:984/download"
+  },
+  {
+   "t": "Vetmeduni Wien (idw)",
+   "u": "https://idw-online.de/de/news762500"
+  }
+ ]
+}

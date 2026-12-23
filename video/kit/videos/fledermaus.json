@@ -1,0 +1,79 @@
+{
+ "title": "Wie jagen Fledermäuse im Dunkeln?",
+ "k": "Biologie",
+ "pal": [
+  "#060814",
+  "#121a33",
+  "#26305a"
+ ],
+ "scenes": [
+  {
+   "block": "bat",
+   "p": {
+    "mode": "dark"
+   },
+   "lines": [
+    "Stockfinstere Nacht, und die Fledermaus jagt trotzdem.",
+    "Sie ruft und lauscht auf das *Echo*.",
+    "Das nennt man *Echoortung*."
+   ]
+  },
+  {
+   "block": "bat",
+   "p": {
+    "mode": "echo"
+   },
+   "lines": [
+    "Das Echo verrät ihr, wo *Hindernisse* und *Beute* sind.",
+    "Aber das Bild ist viel *gröber* als beim Sehen, ungefähr tausendmal."
+   ]
+  },
+  {
+   "block": "bat",
+   "p": {
+    "mode": "route"
+   },
+   "lines": [
+    "Trotzdem fliegen Fledermäuse erstaunlich gut.",
+    "Für die Orientierung reichen ihnen offenbar *wenige grobe Signale*."
+   ]
+  },
+  {
+   "block": "bat",
+   "p": {
+    "mode": "moth"
+   },
+   "lines": [
+    "Doch manche Beute hört mit.",
+    "Nachtfalter haben *Ohren*.",
+    "Hören sie den Ruf einer Fledermaus, ändern sie blitzschnell ihre Flugbahn."
+   ]
+  },
+  {
+   "block": "bat",
+   "p": {
+    "mode": "race"
+   },
+   "lines": [
+    "So entsteht ein *Wettrüsten* zwischen Jäger und Beute.",
+    "Der Falter weicht aus, die Fledermaus muss ihn trotzdem finden."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was machen manche Nachtfalter, wenn sie den Ruf einer Fledermaus hören?",
+  "Sie ändern ihre Flugbahn",
+  "Sie rufen laut zurück",
+  "Sie fliegen geradeaus weiter"
+ ],
+ "sources": [
+  {
+   "t": "Max-Planck-Gesellschaft: Fledermaus",
+   "u": "https://www.mpg.de/15111519/fledermaus"
+  },
+  {
+   "t": "LMU: Navigation mit wenig Information",
+   "u": "https://www.lmu.de/de/newsroom/newsuebersicht/news/exzellente-navigation-mit-wenig-information-87896f72.html"
+  }
+ ]
+}

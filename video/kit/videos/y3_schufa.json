@@ -1,0 +1,80 @@
+{
+ "title": "Die Schufa: Was steht über dich drin?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#0b1d24",
+  "#123a48",
+  "#1f6475"
+ ],
+ "scenes": [
+  {
+   "block": "schufa",
+   "p": {
+    "mode": "denied"
+   },
+   "lines": [
+    "Handyvertrag abgelehnt. Der Grund: eine schlechte *Schufa*.",
+    "Die Schufa ist eine Firma, die Daten über Menschen sammelt.",
+    "Weißt du, was sie über dich gespeichert hat?"
+   ]
+  },
+  {
+   "block": "schufa",
+   "p": {
+    "mode": "score"
+   },
+   "lines": [
+    "Aus diesen Daten berechnet sie eine *Punktzahl*.",
+    "Die soll zeigen, wie wahrscheinlich du deine Rechnungen bezahlst."
+   ]
+  },
+  {
+   "block": "schufa",
+   "p": {
+    "mode": "data"
+   },
+   "lines": [
+    "Gespeichert sind zum Beispiel *Name*, *Geburtsdatum* und *Adresse*.",
+    "Ob du ein Konto oder einen Handyvertrag hast.",
+    "Und ob du Rechnungen oder Raten *nicht pünktlich* gezahlt hast."
+   ]
+  },
+  {
+   "block": "schufa",
+   "p": {
+    "mode": "notin"
+   },
+   "lines": [
+    "Was *nicht* in die Punktzahl einfließt:",
+    "Dein *Gehalt*, dein Beruf, dein Arbeitgeber und deine Religion."
+   ]
+  },
+  {
+   "block": "schufa",
+   "p": {
+    "mode": "request"
+   },
+   "lines": [
+    "Du kannst einen Ausdruck aller Daten über dich anfordern, *ohne Grund*.",
+    "Mindestens einmal im Jahr ist das *kostenlos*.",
+    "Und wenn etwas falsch ist, muss es korrigiert werden."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was fließt NICHT in deine Schufa-Punktzahl ein?",
+  "Dein Gehalt",
+  "Unbezahlte Rechnungen",
+  "Ob du einen Handyvertrag hast"
+ ],
+ "sources": [
+  {
+   "t": "Verbraucherzentrale Bundesverband: Schufa",
+   "u": "https://www.verbraucherzentrale.de/node/54786"
+  },
+  {
+   "t": "BfDI: Auskunftsrecht",
+   "u": "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Allgemein/Betroffenenrechte/Betroffenenrechte_Auskunftsrecht.html"
+  }
+ ]
+}
