@@ -1,0 +1,75 @@
+{
+ "title": "Das Wunder von Bern: das WM-Finale 1954",
+ "k": "Sport",
+ "pal": [
+  "#141408",
+  "#2e2e10",
+  "#55551c"
+ ],
+ "scenes": [
+  {
+   "block": "bern",
+   "p": {
+    "mode": "favorite"
+   },
+   "lines": [
+    "*4. Juli 1954*, WM-Finale in Bern.",
+    "Deutschland gegen *Ungarn*.",
+    "Die Ungarn waren seit 32 Spielen ungeschlagen."
+   ]
+  },
+  {
+   "block": "bern",
+   "p": {
+    "mode": "start"
+   },
+   "lines": [
+    "Nach *acht Minuten* steht es schon *0:2*.",
+    "Fast alle glauben, das Spiel ist gelaufen."
+   ]
+  },
+  {
+   "block": "bern",
+   "p": {
+    "mode": "comeback"
+   },
+   "lines": [
+    "Doch dann: Max Morlock trifft zum *1:2*.",
+    "Und Helmut Rahn gleicht in der 18. Minute aus. *2:2*."
+   ]
+  },
+  {
+   "block": "bern",
+   "p": {
+    "mode": "herberger"
+   },
+   "lines": [
+    "In der Vorrunde hatte Deutschland noch *3:8* gegen Ungarn verloren.",
+    "Trainer Sepp Herberger hatte damals auf sieben Positionen gewechselt."
+   ]
+  },
+  {
+   "block": "bern",
+   "p": {
+    "mode": "goal"
+   },
+   "lines": [
+    "Dann, in der zweiten Halbzeit, schießt Helmut Rahn zum *3:2*.",
+    "Im Radio ruft der Reporter: *Tor, Tor, Tor!*",
+    "Deutschland ist zum ersten Mal Weltmeister."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum spricht man vom „Wunder von Bern“?",
+  "Deutschland drehte gegen den großen Favoriten Ungarn ein 0:2",
+  "Deutschland gewann ohne ein einziges Gegentor",
+  "Das Spiel wurde im Elfmeterschießen entschieden"
+ ],
+ "sources": [
+  {
+   "t": "DFB: WM 1954, das Wunder von Bern",
+   "u": "https://www.dfb.de/news/wm-1954-das-wunder-von-bern"
+  }
+ ]
+}

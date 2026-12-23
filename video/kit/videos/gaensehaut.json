@@ -1,0 +1,73 @@
+{
+ "title": "Gänsehaut: Wozu ist sie eigentlich gut?",
+ "k": "Biologie",
+ "pal": [
+  "#1a1420",
+  "#342640",
+  "#584068"
+ ],
+ "scenes": [
+  {
+   "block": "goose",
+   "p": {
+    "mode": "trigger"
+   },
+   "lines": [
+    "Kalter Wind, oder dein Lieblingslied.",
+    "Und plötzlich: *Gänsehaut*."
+   ]
+  },
+  {
+   "block": "goose",
+   "p": {
+    "mode": "muscle"
+   },
+   "lines": [
+    "An jedem Haar sitzt ein winziger *Muskel*.",
+    "Zieht er sich zusammen, *richtet sich das Haar auf*."
+   ]
+  },
+  {
+   "block": "goose",
+   "p": {
+    "mode": "warm"
+   },
+   "lines": [
+    "Aufgerichtete Haare bremsen den Wind an der Haut.",
+    "So bleibt eine dünne *warme Luftschicht* länger erhalten."
+   ]
+  },
+  {
+   "block": "goose",
+   "p": {
+    "mode": "fur"
+   },
+   "lines": [
+    "Bei unseren Vorfahren mit dichtem Fell war das viel wirksamer.",
+    "Ein gesträubtes Fell ließ sie auch *größer* wirken, wie heute bei Hunden oder Schimpansen."
+   ]
+  },
+  {
+   "block": "goose",
+   "p": {
+    "mode": "music"
+   },
+   "lines": [
+    "Gänsehaut bei Musik ist eine *schwache Form* desselben Reflexes.",
+    "Ein Überbleibsel aus der Zeit, als wir noch Fell hatten."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wozu diente das Aufrichten der Haare ursprünglich?",
+  "Zum Wärmen und um bei Gefahr größer zu wirken",
+  "Damit Schweiß schneller trocknet",
+  "Um Insekten von der Haut fernzuhalten"
+ ],
+ "sources": [
+  {
+   "t": "Tagesspiegel: Warum bekommen wir Gänsehaut?",
+   "u": "https://www.tagesspiegel.de/gesundheit/warum-bekommen-wir-eine-gansehaut-1112695.html"
+  }
+ ]
+}

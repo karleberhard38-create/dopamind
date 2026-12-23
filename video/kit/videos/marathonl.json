@@ -1,0 +1,73 @@
+{
+ "title": "Marathon: Warum genau 42,195 Kilometer?",
+ "k": "Sport",
+ "pal": [
+  "#1a1208",
+  "#3a2810",
+  "#6a4a1a"
+ ],
+ "scenes": [
+  {
+   "block": "marathon",
+   "p": {
+    "mode": "legend"
+   },
+   "lines": [
+    "Warum ist ein Marathon so krumm: *42,195* Kilometer?",
+    "Der Name kommt von einer Legende.",
+    "Ein Läufer soll eine Siegesnachricht von Marathon nach Athen gebracht haben."
+   ]
+  },
+  {
+   "block": "marathon",
+   "p": {
+    "mode": "athens"
+   },
+   "lines": [
+    "Bei den ersten modernen Olympischen Spielen *1896* waren es genau *40 Kilometer*."
+   ]
+  },
+  {
+   "block": "marathon",
+   "p": {
+    "mode": "london"
+   },
+   "lines": [
+    "*1908* in London startete der Marathon am *Schloss Windsor*.",
+    "Doch die Königin wollte das Ziel direkt vor ihrer *Loge* haben."
+   ]
+  },
+  {
+   "block": "marathon",
+   "p": {
+    "mode": "extra"
+   },
+   "lines": [
+    "Also wurde die Strecke verlängert.",
+    "Auf genau *42,195 Kilometer*."
+   ]
+  },
+  {
+   "block": "marathon",
+   "p": {
+    "mode": "standard"
+   },
+   "lines": [
+    "Seit *1921* ist das die offizielle Distanz.",
+    "Die krumme Zahl kommt also nicht aus der Antike, sondern von einem *königlichen Wunsch*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Woher kommt die krumme Marathon-Länge von 42,195 Kilometern?",
+  "Von der Strecke in London 1908, mit dem Ziel vor der Königsloge",
+  "Von der genauen Strecke des antiken Läufers",
+  "Von den ersten Spielen in Athen 1896"
+ ],
+ "sources": [
+  {
+   "t": "web.de: Warum 42,195 Kilometer?",
+   "u": "https://web.de/magazine/wissen/geschichte/marathonstrecke-genau-42195-kilometer-lang-33268454"
+  }
+ ]
+}

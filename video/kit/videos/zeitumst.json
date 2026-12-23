@@ -1,0 +1,74 @@
+{
+ "title": "Zeitumstellung: Warum drehen wir immer noch an der Uhr?",
+ "k": "Alltag",
+ "pal": [
+  "#14102a",
+  "#2a2050",
+  "#46387a"
+ ],
+ "scenes": [
+  {
+   "block": "dst",
+   "p": {
+    "mode": "origin"
+   },
+   "lines": [
+    "Die Sommerzeit gibt es in Deutschland seit *1916*.",
+    "Mitten im Ersten Weltkrieg, um *Rohstoffe zu sparen*."
+   ]
+  },
+  {
+   "block": "dst",
+   "p": {
+    "mode": "europe"
+   },
+   "lines": [
+    "Seit *1980* gilt in Europa eine einheitliche Regelung.",
+    "Damit der gemeinsame Markt besser funktioniert."
+   ]
+  },
+  {
+   "block": "dst",
+   "p": {
+    "mode": "dates"
+   },
+   "lines": [
+    "Umgestellt wird am *letzten Sonntag im März* und am *letzten Sonntag im Oktober*.",
+    "Im Frühling vor, im Herbst zurück."
+   ]
+  },
+  {
+   "block": "dst",
+   "p": {
+    "mode": "vote"
+   },
+   "lines": [
+    "*2019* stimmte das Europaparlament dafür, die Umstellung abzuschaffen.",
+    "Eigentlich schon ab 2021."
+   ]
+  },
+  {
+   "block": "dst",
+   "p": {
+    "mode": "stuck"
+   },
+   "lines": [
+    "Doch die EU-Staaten können sich nicht einigen:",
+    "Dauerhaft *Sommerzeit* oder dauerhaft *Winterzeit*?",
+    "Solange es keine Lösung gibt, drehen wir weiter."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum gibt es die Zeitumstellung immer noch?",
+  "Die EU-Staaten einigen sich nicht auf Sommer- oder Winterzeit",
+  "Das Europaparlament hat dagegen gestimmt",
+  "Sie ist im Grundgesetz festgeschrieben"
+ ],
+ "sources": [
+  {
+   "t": "BMWE: Fragen zur Zeitumstellung",
+   "u": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/FAQ/zeitumstellung/faq-zeitumstellung.html"
+  }
+ ]
+}

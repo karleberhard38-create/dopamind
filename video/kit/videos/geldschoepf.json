@@ -1,0 +1,75 @@
+{
+ "title": "Geldschöpfung: Wie entsteht das Geld auf deinem Konto?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#1a0f24",
+  "#33204a",
+  "#56387a"
+ ],
+ "scenes": [
+  {
+   "block": "money",
+   "p": {
+    "mode": "book"
+   },
+   "lines": [
+    "Das Geld auf deinem Konto ist kein Bargeld.",
+    "Es heißt *Buchgeld*.",
+    "Und es wird größtenteils von ganz normalen *Banken* geschaffen."
+   ]
+  },
+  {
+   "block": "money",
+   "p": {
+    "mode": "credit"
+   },
+   "lines": [
+    "Gibt dir eine Bank einen Kredit, schreibt sie dir den Betrag einfach *gut*.",
+    "In diesem Moment entsteht *neues Geld*."
+   ]
+  },
+  {
+   "block": "money",
+   "p": {
+    "mode": "notsavings"
+   },
+   "lines": [
+    "Dafür muss nicht vorher jemand genau dieses Geld eingezahlt haben.",
+    "Die Bank schöpft es selbst."
+   ]
+  },
+  {
+   "block": "money",
+   "p": {
+    "mode": "central"
+   },
+   "lines": [
+    "Bargeld dagegen kommt von der *Zentralbank*.",
+    "Sie setzt den Rahmen, zum Beispiel mit einer *Mindestreserve*, die Banken halten müssen."
+   ]
+  },
+  {
+   "block": "money",
+   "p": {
+    "mode": "vanish"
+   },
+   "lines": [
+    "Und wird der Kredit zurückgezahlt?",
+    "Dann *verschwindet* das Buchgeld wieder.",
+    "Geld entsteht und vergeht also mit Krediten."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was passiert, wenn eine Bank einen Kredit vergibt?",
+  "Sie schreibt den Betrag gut, und neues Buchgeld entsteht",
+  "Sie druckt dafür neue Geldscheine",
+  "Sie nimmt das Geld von anderen Kundenkonten weg"
+ ],
+ "sources": [
+  {
+   "t": "Deutsche Bundesbank: Geldschöpfung",
+   "u": "https://www.bundesbank.de/resource/blob/614528/b73ec3b7972916b306335a94bdb5bff5/mL/haeufig-gestellte-fragen-geldschoepfung-data.pdf"
+  }
+ ]
+}

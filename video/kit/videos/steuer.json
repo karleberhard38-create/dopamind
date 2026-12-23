@@ -1,0 +1,76 @@
+{
+ "title": "Wie funktioniert die Einkommensteuer?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#141a10",
+  "#2a3a1e",
+  "#4a6a30"
+ ],
+ "scenes": [
+  {
+   "block": "tax",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Gehaltserhöhung, und am Ende hast du *weniger* raus?",
+    "Das ist ein Mythos.",
+    "So funktioniert die Steuer nicht."
+   ]
+  },
+  {
+   "block": "tax",
+   "p": {
+    "mode": "free"
+   },
+   "lines": [
+    "Ein Teil deines Einkommens bleibt *immer steuerfrei*: der *Grundfreibetrag*.",
+    "2024 waren das *11.604 Euro* im Jahr."
+   ]
+  },
+  {
+   "block": "tax",
+   "p": {
+    "mode": "steps"
+   },
+   "lines": [
+    "Darüber beginnt die Steuer mit *14 Prozent*.",
+    "Und der Satz steigt, je mehr du verdienst."
+   ]
+  },
+  {
+   "block": "tax",
+   "p": {
+    "mode": "marginal"
+   },
+   "lines": [
+    "Aber: Der höhere Satz gilt nur für die *zusätzlichen Euro*.",
+    "Nicht für dein ganzes Einkommen.",
+    "Das ist der *Grenzsteuersatz*."
+   ]
+  },
+  {
+   "block": "tax",
+   "p": {
+    "mode": "top"
+   },
+   "lines": [
+    "Den Spitzensteuersatz von *42 Prozent* gab es 2024 erst ab gut 66.000 Euro.",
+    "Und auch der gilt nur für den Teil darüber.",
+    "Merke: Bei der Einkommensteuer heißt mehr Brutto immer auch mehr Netto."
+   ]
+  }
+ ],
+ "quiz": [
+  "Du verdienst 100 Euro mehr und rutschst in einen höheren Steuersatz. Was passiert?",
+  "Nur die zusätzlichen 100 Euro werden höher besteuert",
+  "Dein ganzes Einkommen wird höher besteuert",
+  "Du hast danach weniger Netto als vorher"
+ ],
+ "sources": [
+  {
+   "t": "bpb: Grundlagen der Besteuerung",
+   "u": "https://www.bpb.de/shop/zeitschriften/izpb/steuern-und-finanzen-360/555583/grundlagen-der-besteuerung/"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "title": "Pfand: Wie viel kostet es und wo gibst du es zurück?",
+ "k": "Alltag",
+ "pal": [
+  "#0e1a14",
+  "#1a3426",
+  "#2a5a3e"
+ ],
+ "scenes": [
+  {
+   "block": "pfand",
+   "p": {
+    "mode": "cost"
+   },
+   "lines": [
+    "Auf Einwegflaschen und Dosen liegen immer *25 Cent* Pfand.",
+    "Bei Mehrwegflaschen sind es meist *8 bis 15 Cent*."
+   ]
+  },
+  {
+   "block": "pfand",
+   "p": {
+    "mode": "logo"
+   },
+   "lines": [
+    "Pfandpflichtige Einwegverpackungen erkennst du an diesem *Pfandzeichen*.",
+    "Im Laden muss am Regal deutlich *EINWEG* stehen."
+   ]
+  },
+  {
+   "block": "pfand",
+   "p": {
+    "mode": "where"
+   },
+   "lines": [
+    "Und zurückgeben?",
+    "In jedem Laden, der Einwegverpackungen aus *demselben Material* verkauft."
+   ]
+  },
+  {
+   "block": "pfand",
+   "p": {
+    "mode": "material"
+   },
+   "lines": [
+    "Die *Marke* ist egal, der Inhalt auch.",
+    "Verkauft der Laden Plastikflaschen, muss er deine Plastikflasche nehmen."
+   ]
+  },
+  {
+   "block": "pfand",
+   "p": {
+    "mode": "small"
+   },
+   "lines": [
+    "Nur kleine Läden unter *200 Quadratmetern* dürfen sich auf ihr eigenes Sortiment beschränken."
+   ]
+  }
+ ],
+ "quiz": [
+  "Ein großer Supermarkt verkauft Plastikflaschen, aber nicht deine Marke. Muss er deine Einwegflasche zurücknehmen?",
+  "Ja, entscheidend ist das Material, nicht die Marke",
+  "Nein, nur Flaschen der eigenen Marken",
+  "Nur, wenn du den Kassenbon dabeihast"
+ ],
+ "sources": [
+  {
+   "t": "Verbraucherzentrale: Einwegpfand",
+   "u": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/fragen-und-antworten-alles-zum-einwegpfand-und-dosenpfand-11505"
+  }
+ ]
+}

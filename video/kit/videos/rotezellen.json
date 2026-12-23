@@ -1,0 +1,73 @@
+{
+ "title": "Rote Blutkörperchen: Wie lange leben sie?",
+ "k": "Biologie",
+ "pal": [
+  "#1e0a10",
+  "#3e1420",
+  "#6a2032"
+ ],
+ "scenes": [
+  {
+   "block": "rbc",
+   "p": {
+    "mode": "life"
+   },
+   "lines": [
+    "Jedes rote Blutkörperchen in dir lebt nur etwa *120 Tage*.",
+    "Dann wird es ersetzt."
+   ]
+  },
+  {
+   "block": "rbc",
+   "p": {
+    "mode": "marrow"
+   },
+   "lines": [
+    "Neue entstehen im *Knochenmark*.",
+    "Ständig, Tag und Nacht."
+   ]
+  },
+  {
+   "block": "rbc",
+   "p": {
+    "mode": "epo"
+   },
+   "lines": [
+    "Das Startsignal kommt aus der *Niere*.",
+    "Wird der Sauerstoff knapp, schickt sie ein Hormon namens *EPO* los."
+   ]
+  },
+  {
+   "block": "rbc",
+   "p": {
+    "mode": "spleen"
+   },
+   "lines": [
+    "Alte Blutkörperchen werden vor allem in der *Milz* abgebaut.",
+    "Das Eisen darin wird *wiederverwendet*."
+   ]
+  },
+  {
+   "block": "rbc",
+   "p": {
+    "mode": "daily"
+   },
+   "lines": [
+    "Jeden Tag wird so etwa *ein Hundertzwanzigstel* deines roten Blutes erneuert.",
+    "Ein ständiger Kreislauf aus Bauen und Recyceln."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was passiert mit dem Eisen aus alten roten Blutkörperchen?",
+  "Es wird gespeichert und wiederverwendet",
+  "Es wird mit dem Atem ausgeschieden",
+  "Es bleibt dauerhaft in der Milz liegen"
+ ],
+ "sources": [
+  {
+   "t": "MSD Manual: Bildung der roten Blutkörperchen",
+   "u": "https://www.msdmanuals.com/de/profi/hämatologie-und-onkologie/untersuchung-des-anämischen-patienten/bildung-der-roten-blutkörperchen"
+  }
+ ]
+}

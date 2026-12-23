@@ -1,0 +1,75 @@
+{
+ "title": "Warum hat ein Baby mehr Knochen als ein Erwachsener?",
+ "k": "Biologie",
+ "pal": [
+  "#1a1424",
+  "#32284a",
+  "#544478"
+ ],
+ "scenes": [
+  {
+   "block": "bones",
+   "p": {
+    "mode": "count"
+   },
+   "lines": [
+    "Ein Baby kommt mit rund *300 Knochen* zur Welt.",
+    "Ein Erwachsener hat meist nur *206*."
+   ]
+  },
+  {
+   "block": "bones",
+   "p": {
+    "mode": "where"
+   },
+   "lines": [
+    "Fast 100 Knochen weniger.",
+    "Gehen die etwa verloren?",
+    "Nein. Sie *wachsen zusammen*."
+   ]
+  },
+  {
+   "block": "bones",
+   "p": {
+    "mode": "cartilage"
+   },
+   "lines": [
+    "Der Trick ist der *Knorpel*.",
+    "Knochen kann nur an seiner *Außenseite* wachsen."
+   ]
+  },
+  {
+   "block": "bones",
+   "p": {
+    "mode": "growth"
+   },
+   "lines": [
+    "Knorpel dagegen wächst auch von *innen*, in den sogenannten *Wachstumsfugen*.",
+    "So können die Knochen länger werden."
+   ]
+  },
+  {
+   "block": "bones",
+   "p": {
+    "mode": "fuse"
+   },
+   "lines": [
+    "Ist das Wachstum fertig, verknöchern die Fugen.",
+    "Aus mehreren Teilen wird ein Knochen.",
+    "Merke: Wir verlieren keine Knochen, sie verschmelzen."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum hat ein Erwachsener weniger Knochen als ein Baby?",
+  "Viele Knochen wachsen beim Wachstum zusammen",
+  "Einige Knochen bauen sich komplett ab",
+  "Babys haben zusätzliche Ersatzknochen"
+ ],
+ "sources": [
+  {
+   "t": "Case Western Reserve University",
+   "u": "https://case.edu/news/anatomys-darin-croft-explains-why-adults-have-nearly-100-fewer-bones-when-they-are-born"
+  }
+ ]
+}

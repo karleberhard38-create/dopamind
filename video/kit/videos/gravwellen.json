@@ -1,0 +1,79 @@
+{
+ "title": "Wie wurden Gravitationswellen erstmals gemessen?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#06060f",
+  "#141430",
+  "#262658"
+ ],
+ "scenes": [
+  {
+   "block": "grav",
+   "p": {
+    "mode": "signal"
+   },
+   "lines": [
+    "*14. September 2015*.",
+    "Zwei Detektoren in den USA fangen ein Signal auf, nur *0,2 Sekunden* lang.",
+    "Einstein hatte es rund 100 Jahre vorher vorhergesagt."
+   ]
+  },
+  {
+   "block": "grav",
+   "p": {
+    "mode": "merge"
+   },
+   "lines": [
+    "Es waren *Gravitationswellen*: Schwingungen der Raumzeit.",
+    "Ausgelöst von zwei *Schwarzen Löchern*, die miteinander verschmolzen."
+   ]
+  },
+  {
+   "block": "grav",
+   "p": {
+    "mode": "far"
+   },
+   "lines": [
+    "Das geschah vor rund *1,3 Milliarden* Jahren.",
+    "So lange war das Signal zu uns unterwegs."
+   ]
+  },
+  {
+   "block": "grav",
+   "p": {
+    "mode": "laser"
+   },
+   "lines": [
+    "Gemessen wird mit *Laserstrahlen* in kilometerlangen Röhren.",
+    "Die Welle dehnt und staucht die Strecke minimal.",
+    "Weniger als ein Zehntausendstel eines Protons."
+   ]
+  },
+  {
+   "block": "grav",
+   "p": {
+    "mode": "lisa"
+   },
+   "lines": [
+    "Bald soll es noch größer werden: *LISA*.",
+    "Drei Satelliten im All, *2,5 Millionen Kilometer* voneinander entfernt."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wie werden Gravitationswellen auf der Erde gemessen?",
+  "Mit Laserstrahlen, deren Laufstrecke sich minimal verändert",
+  "Mit sehr großen Fernrohren",
+  "Mit Erdbeben-Messgeräten"
+ ],
+ "sources": [
+  {
+   "t": "Max-Planck-Gesellschaft: Gravitationswellen entdeckt",
+   "u": "https://www.mpg.de/9959901/gravitationswellen-100-jahre-nach-einsteins-vorhersage-entdeckt"
+  },
+  {
+   "t": "DLR: LISA",
+   "u": "https://www.dlr.de/de/ar/themen-missionen/weltraumforschung/erkundung-des-weltraums/entstehung-des-universums/lisa"
+  }
+ ]
+}

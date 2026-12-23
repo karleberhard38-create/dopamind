@@ -1,0 +1,75 @@
+{
+ "title": "9. November 1989: Wie kam es zum Mauerfall?",
+ "k": "Geschichte",
+ "pal": [
+  "#141418",
+  "#2a2a34",
+  "#45455a"
+ ],
+ "scenes": [
+  {
+   "block": "wall",
+   "p": {
+    "mode": "press"
+   },
+   "lines": [
+    "*9. November 1989*, 18 Uhr, Pressekonferenz in Ost-Berlin.",
+    "Günter Schabowski verkündet eine neue Reiseregelung für die DDR."
+   ]
+  },
+  {
+   "block": "wall",
+   "p": {
+    "mode": "sofort"
+   },
+   "lines": [
+    "Auf die Frage, ab wann sie gilt, sagt er:",
+    "*Sofort, unverzüglich.*",
+    "Eigentlich sollte sie erst am nächsten Tag gelten."
+   ]
+  },
+  {
+   "block": "wall",
+   "p": {
+    "mode": "news"
+   },
+   "lines": [
+    "Minuten später melden Nachrichtenagenturen: *DDR öffnet Grenzen*.",
+    "Tausende Berliner eilen zu den Grenzübergängen."
+   ]
+  },
+  {
+   "block": "wall",
+   "p": {
+    "mode": "open"
+   },
+   "lines": [
+    "Die Grenzsoldaten haben keine klaren Befehle.",
+    "An der Bornholmer Straße wird es immer voller.",
+    "Kurz vor Mitternacht öffnen sie das Tor."
+   ]
+  },
+  {
+   "block": "wall",
+   "p": {
+    "mode": "end"
+   },
+   "lines": [
+    "*28 Jahre* hatte die Mauer gestanden.",
+    "Noch in der Nacht schlagen Menschen Stücke als Andenken heraus."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was löste den Ansturm auf die Grenzübergänge am 9. November aus?",
+  "Schabowskis Satz, die Reiseregelung gelte „sofort“",
+  "Ein Befehl an die Soldaten, die Tore zu öffnen",
+  "Ein Generalstreik in Ost-Berlin"
+ ],
+ "sources": [
+  {
+   "t": "bpb: Der 9. November 1989",
+   "u": "https://www.bpb.de/geschichte/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989"
+  }
+ ]
+}

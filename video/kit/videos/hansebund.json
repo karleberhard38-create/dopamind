@@ -1,0 +1,77 @@
+{
+ "title": "Die Hanse: ein Bund von bis zu 200 Städten",
+ "k": "Geschichte",
+ "pal": [
+  "#0a1624",
+  "#14304a",
+  "#245072"
+ ],
+ "scenes": [
+  {
+   "block": "hanse",
+   "p": {
+    "mode": "intro"
+   },
+   "lines": [
+    "Im Mittelalter taten sich Kaufleute aus Norddeutschland zusammen.",
+    "Ohne Satzung, ohne Vertrag, ohne gemeinsame Kasse.",
+    "Und trotzdem hielt ihr Bund jahrhundertelang: die *Hanse*."
+   ]
+  },
+  {
+   "block": "hanse",
+   "p": {
+    "mode": "london"
+   },
+   "lines": [
+    "Schon im 11. Jahrhundert kauften *Kölner* Kaufleute ein Haus in *London*.",
+    "Um günstig an englische Schafwolle zu kommen."
+   ]
+  },
+  {
+   "block": "hanse",
+   "p": {
+    "mode": "luebeck"
+   },
+   "lines": [
+    "*Lübeck* wurde zum Zentrum.",
+    "*1356* trafen sich dort die Städte zum ersten *Hansetag*.",
+    "Zur Blütezeit waren bis zu rund *200 Städte* dabei."
+   ]
+  },
+  {
+   "block": "hanse",
+   "p": {
+    "mode": "kontore"
+   },
+   "lines": [
+    "Sie hatten Stützpunkte im Ausland, sogenannte *Kontore*.",
+    "In Brügge, London, Bergen und Nowgorod.",
+    "Mitgemacht hat man aus *Eigeninteresse*: gemeinsam war man stärker."
+   ]
+  },
+  {
+   "block": "hanse",
+   "p": {
+    "mode": "end"
+   },
+   "lines": [
+    "Ab dem 15. Jahrhundert verlor die Hanse an Macht.",
+    "Dänemark verlangte Zölle, und die Städte wurden uneinig.",
+    "Der letzte Hansetag war *1669*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was hielt die Hanse ohne Satzung und Vertrag zusammen?",
+  "Das gemeinsame wirtschaftliche Interesse der Kaufleute und Städte",
+  "Ein König, der alle Städte regierte",
+  "Eine gemeinsame Armee"
+ ],
+ "sources": [
+  {
+   "t": "Planet Wissen: Hanse",
+   "u": "https://www.planet-wissen.de/geschichte/mittelalter/hanse/index.html"
+  }
+ ]
+}
