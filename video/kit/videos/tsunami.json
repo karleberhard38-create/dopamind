@@ -1,0 +1,74 @@
+{
+ "title": "Wie entsteht ein Tsunami?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#041420",
+  "#0a2a40",
+  "#14466a"
+ ],
+ "scenes": [
+  {
+   "block": "tsunami",
+   "p": {
+    "mode": "quake"
+   },
+   "lines": [
+    "Ein Tsunami ist keine normale Welle.",
+    "Er entsteht meist, wenn ein Erdbeben den *Meeresboden* ruckartig anhebt oder absenkt."
+   ]
+  },
+  {
+   "block": "tsunami",
+   "p": {
+    "mode": "speed"
+   },
+   "lines": [
+    "Über tiefem Ozean rast er mit bis zu *800 Kilometern pro Stunde*.",
+    "So schnell wie ein Flugzeug."
+   ]
+  },
+  {
+   "block": "tsunami",
+   "p": {
+    "mode": "flat"
+   },
+   "lines": [
+    "Trotzdem merkt man ihn auf hoher See kaum.",
+    "Die Welle ist dort *flach*."
+   ]
+  },
+  {
+   "block": "tsunami",
+   "p": {
+    "mode": "coast"
+   },
+   "lines": [
+    "Gefährlich wird es an der *Küste*.",
+    "Das Wasser wird flacher, die Welle langsamer, und sie türmt sich auf.",
+    "Bis zu *30 Meter* hoch."
+   ]
+  },
+  {
+   "block": "tsunami",
+   "p": {
+    "mode": "rule"
+   },
+   "lines": [
+    "Die Regel dahinter:",
+    "Je *tiefer* das Wasser, desto *schneller* die Welle."
+   ]
+  }
+ ],
+ "quiz": [
+  "Warum türmt sich ein Tsunami an der Küste auf?",
+  "Weil er im flachen Wasser langsamer wird",
+  "Weil der Wind an der Küste stärker ist",
+  "Weil das Wasser dort wärmer ist"
+ ],
+ "sources": [
+  {
+   "t": "GEOMAR: Tsunami",
+   "u": "https://www.Geomar.de/fileadmin/content/entdecken/naturgefahren_meer/rollup_tsunami.pdf"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "title": "Bärtierchen: Wie überleben sie sogar im Weltraum?",
+ "k": "Biologie",
+ "pal": [
+  "#081018",
+  "#142436",
+  "#2a4058"
+ ],
+ "scenes": [
+  {
+   "block": "tardi",
+   "p": {
+    "mode": "intro"
+   },
+   "lines": [
+    "Dieses Tier ist nur etwa *einen Millimeter* groß.",
+    "Und es hat schon einen *Weltraumflug* überlebt.",
+    "Das *Bärtierchen*."
+   ]
+  },
+  {
+   "block": "tardi",
+   "p": {
+    "mode": "tun"
+   },
+   "lines": [
+    "Wird es zu kalt oder zu trocken, fährt es seinen Stoffwechsel fast komplett herunter.",
+    "Dieser Zustand heißt *Kryptobiose*.",
+    "Wird es besser, ist es innerhalb einer Stunde wieder wach."
+   ]
+  },
+  {
+   "block": "tardi",
+   "p": {
+    "mode": "space"
+   },
+   "lines": [
+    "Forschende schickten Bärtierchen in *270 Kilometer* Höhe.",
+    "*Zehn Tage* lang, ohne Schutz, im Vakuum und in der Weltraumstrahlung."
+   ]
+  },
+  {
+   "block": "tardi",
+   "p": {
+    "mode": "result"
+   },
+   "lines": [
+    "Das *Vakuum* machte ihnen kaum etwas aus.",
+    "Die *Strahlung* schon: Von einer Art überlebten nur gut *zwei Prozent*."
+   ]
+  },
+  {
+   "block": "tardi",
+   "p": {
+    "mode": "open"
+   },
+   "lines": [
+    "Damit gelten sie als die ersten Tiere, die schutzlos im All überlebt haben.",
+    "Wie genau sie das schaffen, ist noch *offen*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was schadete den Bärtierchen im All am meisten?",
+  "Die Weltraumstrahlung",
+  "Das Vakuum",
+  "Die Schwerelosigkeit"
+ ],
+ "sources": [
+  {
+   "t": "wissenschaft.de: Bärtierchen im All",
+   "u": "https://wissenschaft.de/artikel/baertierchen-im-all"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "Wie züchten Blattschneiderameisen Pilze?",
+ "k": "Biologie",
+ "pal": [
+  "#1a1006",
+  "#3a2410",
+  "#6a4a20"
+ ],
+ "scenes": [
+  {
+   "block": "ant",
+   "p": {
+    "mode": "carry"
+   },
+   "lines": [
+    "Blattschneiderameisen schleppen Blätter in ihr Nest.",
+    "Aber sie *fressen sie nicht*.",
+    "Sie füttern damit einen *Pilz*, und der ist ihre Nahrung."
+   ]
+  },
+  {
+   "block": "ant",
+   "p": {
+    "mode": "garden"
+   },
+   "lines": [
+    "Im Nest legen sie richtige *Pilzgärten* an.",
+    "Doch ein Schädling bedroht die Ernte: ein Parasit namens *Escovopsis*."
+   ]
+  },
+  {
+   "block": "ant",
+   "p": {
+    "mode": "bacteria"
+   },
+   "lines": [
+    "Die Ameisen wehren sich mit *Bakterien* auf ihrem Körper.",
+    "Diese Bakterien bilden *Antibiotika*.",
+    "Ein Stoff namens *Candicidin* bremst den Parasiten."
+   ]
+  },
+  {
+   "block": "ant",
+   "p": {
+    "mode": "cut"
+   },
+   "lines": [
+    "Auch beim Ernten sind sie clever.",
+    "Sie steuern, wie groß ihre Blattstücke werden.",
+    "Dabei helfen ihre Hinterbeine und Härchen am Kopf."
+   ]
+  },
+  {
+   "block": "ant",
+   "p": {
+    "mode": "sum"
+   },
+   "lines": [
+    "Passende Stücke lassen sich leichter tragen.",
+    "Also: handliche Blätter ernten, Pilz züchten, Garten mit Antibiotika schützen."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wozu nutzen Blattschneiderameisen die Blätter?",
+  "Sie füttern damit einen Pilz, den sie essen",
+  "Sie fressen die Blätter direkt",
+  "Sie bauen daraus ihre Nester"
+ ],
+ "sources": [
+  {
+   "t": "MPI für chemische Ökologie",
+   "u": "https://beutenberg.de/fileadmin/import/images/e260bf8d74/MPI-CE_Pressem_Haeder2009_de.pdf"
+  },
+  {
+   "t": "Universität Würzburg (idw)",
+   "u": "https://idw-online.de/de/news817473"
+  }
+ ]
+}

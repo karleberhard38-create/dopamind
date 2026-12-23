@@ -1,0 +1,74 @@
+{
+ "title": "Regenwurm: Was macht er unter deinen Füßen?",
+ "k": "Biologie",
+ "pal": [
+  "#1a1208",
+  "#3a2812",
+  "#5a3e1e"
+ ],
+ "scenes": [
+  {
+   "block": "worm",
+   "p": {
+    "mode": "field"
+   },
+   "lines": [
+    "Unter einem Feld leben mehr Tiere, als du denkst.",
+    "Bis zu *drei Tonnen Regenwürmer* pro Hektar."
+   ]
+  },
+  {
+   "block": "worm",
+   "p": {
+    "mode": "tunnel"
+   },
+   "lines": [
+    "Der Tauwurm gräbt senkrechte Gänge.",
+    "Bis zu *drei Meter* tief."
+   ]
+  },
+  {
+   "block": "worm",
+   "p": {
+    "mode": "food"
+   },
+   "lines": [
+    "Er frisst vor allem *abgestorbene Pflanzenreste*.",
+    "Die zieht er in seinen Gang und verdaut sie teilweise vor."
+   ]
+  },
+  {
+   "block": "worm",
+   "p": {
+    "mode": "cast"
+   },
+   "lines": [
+    "Was übrig bleibt, landet als *Kot* an der Oberfläche.",
+    "Auf einer Weide bis zu *40 Tonnen* pro Hektar und Jahr."
+   ]
+  },
+  {
+   "block": "worm",
+   "p": {
+    "mode": "soil"
+   },
+   "lines": [
+    "In seinem Darm entsteht stabiler *Humus*.",
+    "Der Boden speichert so mehr Wasser und hält besser zusammen.",
+    "Und Wurzeln wachsen in seinen Gängen nach unten."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was frisst der Regenwurm vor allem?",
+  "Abgestorbene Pflanzenreste",
+  "Lebende Wurzeln",
+  "Kleine Insekten"
+ ],
+ "sources": [
+  {
+   "t": "Spektrum: Regenwurm",
+   "u": "https://www.spektrum.de/lexikon/biologie-kompakt/regenwurm/9722"
+  }
+ ]
+}

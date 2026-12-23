@@ -1,0 +1,74 @@
+{
+ "title": "Marie Curie: Pionierin der Radioaktivität",
+ "k": "Geschichte",
+ "pal": [
+  "#140a1e",
+  "#2a163e",
+  "#4a2a66"
+ ],
+ "scenes": [
+  {
+   "block": "curie",
+   "p": {
+    "mode": "paris"
+   },
+   "lines": [
+    "*1891* zieht eine junge Frau aus Warschau nach Paris, um an der *Sorbonne* zu studieren.",
+    "Ihr Name: *Maria Skłodowska*."
+   ]
+  },
+  {
+   "block": "curie",
+   "p": {
+    "mode": "elements"
+   },
+   "lines": [
+    "Mit ihrem Mann Pierre Curie entdeckt sie zwei neue Elemente.",
+    "*Polonium*, benannt nach ihrer Heimat Polen.",
+    "Und *Radium*."
+   ]
+  },
+  {
+   "block": "curie",
+   "p": {
+    "mode": "nobel1"
+   },
+   "lines": [
+    "*1903* bekommt sie dafür den *Nobelpreis für Physik*.",
+    "Zusammen mit Pierre Curie und Henri Becquerel."
+   ]
+  },
+  {
+   "block": "curie",
+   "p": {
+    "mode": "professor"
+   },
+   "lines": [
+    "Nach Pierres Tod wird sie *Professorin* an der Sorbonne.",
+    "Als erste Frau auf diesem Posten."
+   ]
+  },
+  {
+   "block": "curie",
+   "p": {
+    "mode": "nobel2"
+   },
+   "lines": [
+    "*1911* folgt ein zweiter Nobelpreis, diesmal für *Chemie*.",
+    "Und auch ihre Tochter Irène gewinnt später einen Nobelpreis."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wonach benannte Marie Curie das Element Polonium?",
+  "Nach ihrem Heimatland Polen",
+  "Nach ihrem Mann Pierre",
+  "Nach dem Nordpol"
+ ],
+ "sources": [
+  {
+   "t": "Nobelprize.org: Marie Curie",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/"
+  }
+ ]
+}

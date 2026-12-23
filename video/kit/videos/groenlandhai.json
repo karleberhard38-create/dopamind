@@ -1,0 +1,75 @@
+{
+ "title": "Grönlandhai: Wie alt kann ein Wirbeltier werden?",
+ "k": "Biologie",
+ "pal": [
+  "#04101a",
+  "#0a2436",
+  "#16405a"
+ ],
+ "scenes": [
+  {
+   "block": "shark",
+   "p": {
+    "mode": "age"
+   },
+   "lines": [
+    "Dieser Hai könnte schon gelebt haben, als Goethe geboren wurde.",
+    "Der *Grönlandhai* gilt als das langlebigste bekannte Wirbeltier.",
+    "Ein Weibchen war *mindestens 272 Jahre* alt."
+   ]
+  },
+  {
+   "block": "shark",
+   "p": {
+    "mode": "lens"
+   },
+   "lines": [
+    "Aber wie misst man das?",
+    "In der *Augenlinse*.",
+    "Dort steckt radioaktiver Kohlenstoff, *C-14*, aus der Zeit, als sich die Linse gebildet hat."
+   ]
+  },
+  {
+   "block": "shark",
+   "p": {
+    "mode": "slow"
+   },
+   "lines": [
+    "Grönlandhaie wachsen extrem langsam.",
+    "Weniger als *einen Zentimeter* pro Jahr."
+   ]
+  },
+  {
+   "block": "shark",
+   "p": {
+    "mode": "mature"
+   },
+   "lines": [
+    "Weibchen bekommen erst mit etwa *150 Jahren* Nachwuchs.",
+    "Das größte untersuchte Tier war gut *5 Meter* lang."
+   ]
+  },
+  {
+   "block": "shark",
+   "p": {
+    "mode": "range"
+   },
+   "lines": [
+    "Für dieses Weibchen schätzt die Studie ein Alter von *272 bis 512 Jahren*.",
+    "Gemessen im Auge, gewachsen im Schneckentempo."
+   ]
+  }
+ ],
+ "quiz": [
+  "Wo haben Forschende das Alter des Grönlandhais gemessen?",
+  "In der Augenlinse",
+  "An Wachstumsringen in den Zähnen",
+  "In der Rückenflosse"
+ ],
+ "sources": [
+  {
+   "t": "Scientific American",
+   "u": "https://www.scientificamerican.com/article/near-blind-shark-is-world-s-longest-lived-vertebrate1"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Warum gibt es Jahreszeiten?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#0a1430",
+  "#1a2a5a",
+  "#3a4a8a"
+ ],
+ "scenes": [
+  {
+   "block": "season",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Im Sommer sind wir näher an der Sonne, oder?",
+    "*Nein.* Das ist ein Irrtum."
+   ]
+  },
+  {
+   "block": "season",
+   "p": {
+    "mode": "tilt"
+   },
+   "lines": [
+    "Der Grund ist die *schiefe Erdachse*.",
+    "Sie ist um rund *23,4 Grad* geneigt."
+   ]
+  },
+  {
+   "block": "season",
+   "p": {
+    "mode": "orbit"
+   },
+   "lines": [
+    "Und sie zeigt das ganze Jahr in *dieselbe Richtung*.",
+    "Deshalb bekommen mal der Norden, mal der Süden die steileren Sonnenstrahlen."
+   ]
+  },
+  {
+   "block": "season",
+   "p": {
+    "mode": "june"
+   },
+   "lines": [
+    "Im *Juni* ist der Nordpol zur Sonne geneigt.",
+    "Dann ist bei uns *Sommer*."
+   ]
+  },
+  {
+   "block": "season",
+   "p": {
+    "mode": "january"
+   },
+   "lines": [
+    "Und jetzt der Beweis:",
+    "Am nächsten an der Sonne ist die Erde im *Januar*.",
+    "Mitten in unserem Winter."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was ist der Hauptgrund für die Jahreszeiten?",
+  "Die Neigung der Erdachse",
+  "Der wechselnde Abstand zur Sonne",
+  "Die Drehung der Erde um sich selbst"
+ ],
+ "sources": [
+  {
+   "t": "NOAA: Why does Earth have seasons?",
+   "u": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
+  }
+ ]
+}

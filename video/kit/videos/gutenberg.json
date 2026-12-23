@@ -1,0 +1,74 @@
+{
+ "title": "Gutenberg: Wie veränderte der Buchdruck die Welt?",
+ "k": "Geschichte",
+ "pal": [
+  "#1a1208",
+  "#3a2a14",
+  "#6a4a24"
+ ],
+ "scenes": [
+  {
+   "block": "press",
+   "p": {
+    "mode": "letters"
+   },
+   "lines": [
+    "Vor Gutenberg wurden Bücher meist *von Hand* abgeschrieben.",
+    "Im 15. Jahrhundert erfand er in Mainz den Druck mit *einzelnen Metallbuchstaben*.",
+    "Die ließen sich immer wieder neu zusammensetzen."
+   ]
+  },
+  {
+   "block": "press",
+   "p": {
+    "mode": "bible"
+   },
+   "lines": [
+    "Sein berühmtestes Werk: die *Gutenberg-Bibel*.",
+    "Rund *180 Exemplare* wurden gedruckt."
+   ]
+  },
+  {
+   "block": "press",
+   "p": {
+    "mode": "korea"
+   },
+   "lines": [
+    "Ganz allein war er aber nicht.",
+    "In *Korea* wurden schon vorher Buchstaben aus Metall gegossen."
+   ]
+  },
+  {
+   "block": "press",
+   "p": {
+    "mode": "long"
+   },
+   "lines": [
+    "Gutenbergs Druckprinzip hielt sich über *300 Jahre*.",
+    "Erst im 19. Jahrhundert kamen eiserne Pressen und Gießmaschinen."
+   ]
+  },
+  {
+   "block": "press",
+   "p": {
+    "mode": "news"
+   },
+   "lines": [
+    "Der Buchdruck machte auch *Zeitungen* möglich.",
+    "Als erste Zeitung der Welt gilt meist eine aus *Straßburg*, *1605*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was war das Neue an Gutenbergs Buchdruck?",
+  "Einzelne Metallbuchstaben, die sich neu zusammensetzen ließen",
+  "Er erfand das Papier",
+  "Er druckte als Erster mit Farbe"
+ ],
+ "sources": [
+  {
+   "t": "Stadt Mainz / Gutenberg-Museum",
+   "u": "https://www.Mainz.de/medien/internet/downloads/gutenberg_museum_dt.pdf"
+  }
+ ]
+}

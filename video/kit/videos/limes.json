@@ -1,0 +1,74 @@
+{
+ "title": "Der Limes: Wie sicherten die Römer ihre Grenze?",
+ "k": "Geschichte",
+ "pal": [
+  "#1a140a",
+  "#3a2e16",
+  "#5a4a26"
+ ],
+ "scenes": [
+  {
+   "block": "limes",
+   "p": {
+    "mode": "map"
+   },
+   "lines": [
+    "Quer durch Deutschland verlief einst die *Grenze des Römischen Reichs*.",
+    "Der *Limes*.",
+    "Rund *550 Kilometer* vom Rhein bis zur Donau."
+   ]
+  },
+  {
+   "block": "limes",
+   "p": {
+    "mode": "states"
+   },
+   "lines": [
+    "Heute liegt er in *vier Bundesländern*:",
+    "Rheinland-Pfalz, Hessen, Baden-Württemberg und Bayern."
+   ]
+  },
+  {
+   "block": "limes",
+   "p": {
+    "mode": "towers"
+   },
+   "lines": [
+    "Entlang der Grenze standen etwa *900 Wachtürme*.",
+    "Dazu kamen Militärlager."
+   ]
+  },
+  {
+   "block": "limes",
+   "p": {
+    "mode": "emperors"
+   },
+   "lines": [
+    "Ausgebaut wurde er vor allem unter den Kaisern *Hadrian*, *Antoninus Pius* und *Septimius Severus*.",
+    "Ungefähr zwischen den Jahren 120 und 200 nach Christus."
+   ]
+  },
+  {
+   "block": "limes",
+   "p": {
+    "mode": "unesco"
+   },
+   "lines": [
+    "Seit *2005* ist der Limes *UNESCO-Welterbe*.",
+    "Zusammen mit dem Hadrianswall in Britannien."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was war der Limes?",
+  "Die befestigte Grenze des Römischen Reichs in Germanien",
+  "Eine römische Straße von Rom nach Köln",
+  "Ein Kanal zwischen Rhein und Donau"
+ ],
+ "sources": [
+  {
+   "t": "UNESCO-Welterbezentrum",
+   "u": "https://whc.unesco.org/document/178674"
+  }
+ ]
+}

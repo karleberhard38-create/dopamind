@@ -1,0 +1,75 @@
+{
+ "title": "Mykorrhiza: Was tauschen Pilze und Pflanzen aus?",
+ "k": "Biologie",
+ "pal": [
+  "#0f1a0a",
+  "#24361a",
+  "#3f5a2a"
+ ],
+ "scenes": [
+  {
+   "block": "myco",
+   "p": {
+    "mode": "intro"
+   },
+   "lines": [
+    "Unter dem Waldboden läuft ein riesiger *Tauschhandel*.",
+    "Pflanzen und Pilze arbeiten zusammen.",
+    "Das heißt *Mykorrhiza*."
+   ]
+  },
+  {
+   "block": "myco",
+   "p": {
+    "mode": "sugar"
+   },
+   "lines": [
+    "Die Pflanze gibt dem Pilz *Zucker*.",
+    "Den stellt sie mit Licht in ihren Blättern her."
+   ]
+  },
+  {
+   "block": "myco",
+   "p": {
+    "mode": "nutrients"
+   },
+   "lines": [
+    "Der Pilz liefert dafür *Wasser*, *Phosphat* und *Stickstoff*.",
+    "Er holt sie aus viel mehr Boden, als die Wurzeln allein erreichen.",
+    "Außerdem schützt er vor Schadstoffen und Krankheitserregern."
+   ]
+  },
+  {
+   "block": "myco",
+   "p": {
+    "mode": "common"
+   },
+   "lines": [
+    "Das ist kein Sonderfall.",
+    "Rund *80 Prozent* der Pflanzenarten machen bei einer Form davon mit."
+   ]
+  },
+  {
+   "block": "myco",
+   "p": {
+    "mode": "tree"
+   },
+   "lines": [
+    "Ein einzelner Baum kann mit bis zu *100 Pilzarten* zusammenleben.",
+    "Zucker für den Pilz, Nährstoffe und Wasser für die Pflanze."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was bekommt die Pflanze vom Pilz?",
+  "Wasser und Nährstoffe wie Phosphat und Stickstoff",
+  "Zucker aus dem Boden",
+  "Licht für die Blätter"
+ ],
+ "sources": [
+  {
+   "t": "WSL / waldwissen.net: Mykorrhizapilze",
+   "u": "https://www.waldwissen.net/de/lebensraum-wald/pilze-und-flechten/mykorrhizapilze-die-geheimen-helfer-im-wald"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Mendelejew: Wie ordnete er die Elemente?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#0c1420",
+  "#182a40",
+  "#2a4a6a"
+ ],
+ "scenes": [
+  {
+   "block": "pse",
+   "p": {
+    "mode": "chaos"
+   },
+   "lines": [
+    "*1869* waren rund *60 Elemente* bekannt.",
+    "Aber niemand hatte eine gute Ordnung."
+   ]
+  },
+  {
+   "block": "pse",
+   "p": {
+    "mode": "order"
+   },
+   "lines": [
+    "Dmitri Mendelejew sortierte sie nach dem *Gewicht ihrer Atome*.",
+    "Und Elemente mit ähnlichen Eigenschaften stellte er *untereinander*."
+   ]
+  },
+  {
+   "block": "pse",
+   "p": {
+    "mode": "gaps"
+   },
+   "lines": [
+    "Das Geniale: Er ließ *Lücken*.",
+    "Für Elemente, die noch niemand kannte.",
+    "Er war sicher, dass es sie geben muss."
+   ]
+  },
+  {
+   "block": "pse",
+   "p": {
+    "mode": "found"
+   },
+   "lines": [
+    "Und er hatte recht.",
+    "*Scandium*, *Gallium* und *Germanium* wurden später tatsächlich entdeckt."
+   ]
+  },
+  {
+   "block": "pse",
+   "p": {
+    "mode": "today"
+   },
+   "lines": [
+    "Heute hat das Periodensystem *118 Elemente*.",
+    "Fast doppelt so viele wie damals."
+   ]
+  }
+ ],
+ "quiz": [
+  "Was war das Besondere an Mendelejews Periodensystem?",
+  "Er ließ Lücken für noch unbekannte Elemente",
+  "Er ordnete die Elemente nach Farbe",
+  "Er kannte schon alle 118 Elemente"
+ ],
+ "sources": [
+  {
+   "t": "chemie.de: 150 Jahre Periodensystem",
+   "u": "https://www.chemie.de/news/1159924/die-ordnung-des-universums-150-jahre-periodensystem-der-elemente.html"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "title": "Wie funktioniert der Dispo, und warum ist er so teuer?",
+ "k": "Wirtschaft",
+ "pal": [
+  "#2a0d12",
+  "#5a1a24",
+  "#8a2a36"
+ ],
+ "scenes": [
+  {
+   "block": "dispo",
+   "p": {
+    "mode": "minus"
+   },
+   "lines": [
+    "Dein Konto rutscht ins Minus, und trotzdem kannst du weiter zahlen.",
+    "Das ist der *Dispokredit*.",
+    "Fast die Hälfte der 18- bis 29-Jährigen hat ihr Konto schon mal überzogen."
+   ]
+  },
+  {
+   "block": "dispo",
+   "p": {
+    "mode": "rates"
+   },
+   "lines": [
+    "Das Problem: Dispozinsen sind *teuer*.",
+    "Im Schnitt liegen sie bei rund *11 Prozent*, bei manchen Banken bei über 15.",
+    "Ein Ratenkredit ist meist deutlich günstiger."
+   ]
+  },
+  {
+   "block": "dispo",
+   "p": {
+    "mode": "tolerated"
+   },
+   "lines": [
+    "Gehst du über deinen Dispo hinaus, *duldet* die Bank das Minus vielleicht noch.",
+    "Einen Anspruch darauf hast du aber nicht.",
+    "Und auch das kostet meist deutlich mehr als ein Ratenkredit."
+   ]
+  },
+  {
+   "block": "dispo",
+   "p": {
+    "mode": "card"
+   },
+   "lines": [
+    "Noch teurer ist oft die *Teilzahlung* per Kreditkarte.",
+    "Fast jeder Dritte, der so zahlt, glaubt fälschlich, gar keine Zinsen zu zahlen."
+   ]
+  },
+  {
+   "block": "dispo",
+   "p": {
+    "mode": "fix"
+   },
+   "lines": [
+    "Bist du dauerhaft im Minus, such dir einen *günstigen Ratenkredit*.",
+    "Und vergleich die Zinsen, sie unterscheiden sich von Bank zu Bank stark.",
+    "Klappt das nicht, hilft eine *Schuldnerberatung*."
+   ]
+  }
+ ],
+ "quiz": [
+  "Du bist seit Monaten im Dispo. Was ist meist günstiger?",
+  "Den Dispo mit einem Ratenkredit ablösen",
+  "Auf Teilzahlung per Kreditkarte umsteigen",
+  "Weiter über den Dispo hinaus überziehen"
+ ],
+ "sources": [
+  {
+   "t": "BaFin: Junge Erwachsene und Kredite",
+   "u": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2024/fa_bj_0205_Junge_Erwachsene_Kredite.html"
+  },
+  {
+   "t": "Verbraucherzentrale Hamburg: Dispozinsen",
+   "u": "https://www.vzhh.de/themen/finanzen/konto-karte/dispozinsen-weiter-gestiegen"
+  }
+ ]
+}
