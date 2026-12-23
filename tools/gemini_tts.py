@@ -21,33 +21,43 @@ def modelle():
     tts.sort(key=lambda n: (('flash' not in n), n), reverse=False)
     return tts
 
-def sprich(model, text, voice):
-    body = {'contents': [{'parts': [{'text': text}]}],
-            'generationConfig': {'responseModalities': ['AUDIO'],
-                                 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
-    req = urllib.request.Request(f'{BASE}/{model}:generateContent?key={KEY}', data=json.dumps(body).encode(),
-                                 headers={'Content-Type': 'application/json'})
-    for versuch in range(6):
-        try:
-            with urllib.request.urlopen(req, timeout=180) as r: res = json.load(r)
-            part = res['candidates'][0]['content']['parts'][0]['inlineData']
-            return base64.b64decode(part['data']), part.get('mimeType', '')
-        except urllib.error.HTTPError as e:
-            msg = e.read().decode()[:400]; log('HTTP', e.code, msg)
-            if e.code in (429, 500, 503): time.sleep(30 * (versuch + 1)); continue
-            raise
-    raise RuntimeError('zu viele Fehlversuche')
+AKTIV = {'i': 0}
+def sprich(modelle_, text, voice):
+    """Probiert die Modelle der Reihe nach; ist das Tageskontingent eines Modells weg, geht es zum nächsten."""
+    while AKTIV['i'] < len(modelle_):
+        model = modelle_[AKTIV['i']]
+        body = {'contents': [{'parts': [{'text': text}]}],
+                'generationConfig': {'responseModalities': ['AUDIO'],
+                                     'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
+        req = urllib.request.Request(f'{BASE}/{model}:generateContent?key={KEY}', data=json.dumps(body).encode(),
+                                     headers={'Content-Type': 'application/json'})
+        weiter = False
+        for versuch in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r: res = json.load(r)
+                part = res['candidates'][0]['content']['parts'][0]['inlineData']
+                return base64.b64decode(part['data']), part.get('mimeType', ''), model
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(); log('HTTP', e.code, model, msg[:1500])
+                if e.code == 429 and ('quota' in msg.lower() or 'exhausted' in msg.lower()) and versuch >= 1: weiter = True; break
+                if e.code in (429, 500, 503): time.sleep(25 * (versuch + 1)); continue
+                if e.code == 400 and 'voice' in msg.lower(): weiter = True; break
+                raise
+        AKTIV['i'] += 1; log('wechsle Modell ->', modelle_[AKTIV['i']] if AKTIV['i'] < len(modelle_) else 'keins mehr')
+    raise RuntimeError('Kein Modell mit freiem Kontingent')
 
 def main():
     req = json.load(open('video/tts/request.json', encoding='utf-8'))
     ms = modelle(); log('TTS-Modelle:', ms)
     if not ms: raise SystemExit('Kein TTS-Modell verfügbar')
-    model = req.get('model') or ms[0]; voice = req.get('voice') or VOICE; log('nehme', model, voice)
+    wunsch = req.get('models') or [req.get('model') or ms[0]]
+    reihe = [m for m in wunsch if m in ms] + [m for m in ('models/gemini-3.8-flash-lite-tts', 'models/gemini-3.1-flash-tts-preview') if m in ms and m not in wunsch]
+    voice = req.get('voice') or VOICE; log('Reihenfolge', reihe, voice)
     for v in req['videos']:
         sk = json.load(open(v['script'], encoding='utf-8')); out = f"video/tts/{v['id']}"; os.makedirs(out, exist_ok=True); timing = []
         for si, sc in enumerate(sk['scenes']):
             lines = [l.replace('*', '') if isinstance(l, str) else l['text'].replace('*', '') for l in sc['lines']]
-            pcm, mime = sprich(model, ' '.join(lines), voice)
+            pcm, mime, model = sprich(reihe, ' '.join(lines), voice)
             rate = 24000
             if 'rate=' in mime: rate = int(mime.split('rate=')[1].split(';')[0])
             wav = f'{out}/s{si}.wav'
@@ -58,8 +68,8 @@ def main():
             S, st = align(wav, lines); os.remove(wav)
             dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3], capture_output=True, text=True).stdout)
             timing.append({'src': f"s{si}.mp3", 'at': [round(max(0, t - .05) + (.15 if i else 0), 2) for i, t in enumerate(st)], 't1': round(dur, 2)})
-            log(v['id'], 'Szene', si, 'fertig', timing[-1]); time.sleep(8)
-        json.dump({'model': model, 'voice': voice, 'scenes': timing}, open(f'{out}/timing.json', 'w'), indent=1)
+            log(v['id'], 'Szene', si, 'fertig', model, timing[-1]); time.sleep(8)
+        json.dump({'model': reihe[min(AKTIV['i'], len(reihe) - 1)], 'voice': voice, 'scenes': timing}, open(f'{out}/timing.json', 'w'), indent=1)
 
 try: main()
 finally: open('video/tts/log.txt', 'w').write('\n'.join(LOG))
