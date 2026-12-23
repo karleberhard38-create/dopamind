@@ -1,1 +1,1 @@
-{"voice": "Bodi", "videos": [{"id": "himmel", "script": "video/script.json"}]}
+{"model": "models/gemini-3.8-flash-tts", "voice": "Bodi", "videos": [{"id": "himmel", "script": "video/script.json"}]}
