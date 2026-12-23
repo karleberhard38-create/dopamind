@@ -62,10 +62,10 @@
   }
  ],
  "quiz": [
-  "Wie viele Satelliten braucht ein Navi mindestens für eine eindeutige Position?",
-  "Mindestens vier",
-  "Genau einen",
-  "Mindestens zwei"
+  "Wie findet dein Navi heraus, wo du bist?",
+  "Aus der Laufzeit der Signale mehrerer Satelliten",
+  "Es schickt deine Position an einen Satelliten",
+  "Aus der Stärke des Handynetzes"
  ],
  "sources": [
   {
