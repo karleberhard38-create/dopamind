@@ -92,7 +92,7 @@ body.emb #rv{padding-top:96px;padding-right:78px}
 <script>
 function softStop(a,cb){const v0=a.volume;let k=0;const t=setInterval(()=>{k++;a.volume=Math.max(0,v0*(1-k/4));if(k>=4){clearInterval(t);a.pause();a.volume=v0;cb&&cb()}},15)}
 {
-const VIDS=['rente','steuer','einlagensich','geldschoepf','marathonl','elfmeter','olymp1896','wunderbern','hansebund','mauerfall','knochen','rotezellen','gaensehaut','doppelhelix','zeitumst','schaltjahr','einwegpfand','leitungswasser','treibhaus','gravwellen','vpi','dispo','y3_schufa','fledermaus','ameisen','winterschlaf','groenlandhai','mykorrhiza','regenwurm','baertier','delfinschl','tsunami','jahreszeit','atomuhr','ozon','gutenberg','koelnerdom','limes','mendelejew','curie','kuckuckei','chamaeleon','axolotl','fotosynthese','satnav','zugvogel','gezeiten','apollo11','kolibri','schwarzloch','bienentanz','ezb2','vulkan','oktopus','etf','polarlicht','bolt958','zinseszin','fosbury','luftbruecke'];
+const VIDS=['himmel','rente','steuer','einlagensich','geldschoepf','marathonl','elfmeter','olymp1896','wunderbern','hansebund','mauerfall','knochen','rotezellen','gaensehaut','doppelhelix','zeitumst','schaltjahr','einwegpfand','leitungswasser','treibhaus','gravwellen','vpi','dispo','y3_schufa','fledermaus','ameisen','winterschlaf','groenlandhai','mykorrhiza','regenwurm','baertier','delfinschl','tsunami','jahreszeit','atomuhr','ozon','gutenberg','koelnerdom','limes','mendelejew','curie','kuckuckei','chamaeleon','axolotl','fotosynthese','satnav','zugvogel','gezeiten','apollo11','kolibri','schwarzloch','bienentanz','ezb2','vulkan','oktopus','etf','polarlicht','bolt958','zinseszin','fosbury','luftbruecke'];
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cv=$('#cv');let X=cv.getContext('2d');let W=0,H=0;const pc=$('#pc'),PX=pc.getContext('2d');
 function fit(){const d=Math.min(3,Math.max(2,devicePixelRatio||1)),r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0);pc.width=W*d;pc.height=H*d;PX.setTransform(d,0,0,d,0,0)}
@@ -1070,6 +1070,33 @@ const B={
    if(m==='laser'){const L=W*.6,ox=W*.2,oy=H*.6;const st=1+Math.sin(S*6)*.03*(li>=1?1:0);X.strokeStyle='#8a8aa8';X.lineWidth=10;X.beginPath();X.moveTo(ox,oy);X.lineTo(ox+L*st,oy);X.moveTo(ox,oy);X.lineTo(ox,oy-L*.6/st);X.stroke();X.strokeStyle='#f87171';X.lineWidth=2;X.beginPath();X.moveTo(ox,oy);X.lineTo(ox+L*st,oy);X.moveTo(ox,oy);X.lineTo(ox,oy-L*.6/st);X.stroke();
      txt('Laser',ox-30,oy+20,13,'#f87171',800);txt(li>=2?'< 1/10.000 Proton':'4 km lange Arme',cx,H*.12,20,'#ffe066')}
    if(m==='lisa'){const R=Math.min(W*.3,120),a0=S*.2;const pts=[0,1,2].map(i=>[cx+Math.cos(a0+i*2.094)*R,H*.42+Math.sin(a0+i*2.094)*R]);X.strokeStyle='#f8717190';X.lineWidth=2;X.beginPath();pts.forEach(([x,y],i)=>i?X.lineTo(x,y):X.moveTo(x,y));X.closePath();X.stroke();pts.forEach(([x,y])=>{X.fillStyle='#d9d9e0';rr(x-10,y-8,20,16,3);X.fill()});txt('LISA',cx,H*.42,22,'#fff');if(li>=1)txt('2,5 Mio. km Seitenlänge',cx,H*.72,15,'#ffe066');txt('bald im All',cx,H*.12,20,'#ffe066')}},
+ // ---- Himmel blau ----
+ sky(p,S,li,lt){const m=p.mode,cx=W/2;
+   const skyBg=(top,bot)=>{const g=X.createLinearGradient(0,0,0,H*.72);g.addColorStop(0,top);g.addColorStop(1,bot);X.fillStyle=g;X.fillRect(0,0,W,H*.72)};
+   const ground=()=>{X.fillStyle='#1d3b2a';X.beginPath();X.moveTo(0,H*.72);for(let x=0;x<=W;x+=20)X.lineTo(x,H*.66+Math.sin(x*.02)*10);X.lineTo(W,H*.72);X.fill()};
+   const person=(x,y)=>{X.fillStyle='#f3d2b0';X.beginPath();X.arc(x,y-46,11,0,7);X.fill();X.strokeStyle='#f3d2b0';X.lineWidth=5;X.lineCap='round';X.beginPath();X.moveTo(x,y-34);X.lineTo(x,y-8);X.moveTo(x,y-8);X.lineTo(x-8,y+10);X.moveTo(x,y-8);X.lineTo(x+8,y+10);X.moveTo(x,y-28);X.lineTo(x-12,y-16);X.moveTo(x,y-28);X.lineTo(x+12,y-16);X.stroke()};
+   const wave=(y,len,amp,col,lw,ph)=>{X.strokeStyle=col;X.lineWidth=lw;X.beginPath();for(let x=W*.08;x<=W*.92;x+=2)X.lineTo(x,y+Math.sin((x-W*.08)/len*Math.PI*2-ph)*amp);X.stroke()};
+   const COLS=['#ff4d4d','#ff9f40','#ffe066','#4ade80','#5fb3ff','#8b6cff'];
+   if(m==='look'){skyBg('#2f7ff0','#9fd3ff');ground();person(cx,H*.66);const k=li>=2?1:0;X.globalAlpha=k?1:.25;txt('?',cx+30,H*.48+Math.sin(S*2)*4,34,'#fff');X.globalAlpha=1;txt(li>=3?'Wie kann das sein?':'nur Luft …',cx,H*.12,22,'#fff')}
+   if(m==='scatter'){skyBg('#0b1a3a','#123a6a');const sx=W*.08,sy=H*.2;sun(sx,sy,20,'#ffd34d',2);
+     const mol=[[.45,.38],[.6,.5],[.72,.32],[.35,.55],[.55,.22]];
+     mol.forEach(([a,b],i)=>{const x=W*a,y=H*b;X.fillStyle='#cfe3ff';X.beginPath();X.arc(x,y,6,0,7);X.fill();X.beginPath();X.arc(x+7,y+2,4,0,7);X.fill();
+       const t=((S*.45+i*.2)%1);if(t<.5){const u=t/.5;X.fillStyle='#fff';X.beginPath();X.arc(lerp(sx,x,u),lerp(sy,y,u),3,0,7);X.fill()}else if(li>=1){const u=(t-.5)/.5;for(let d=0;d<6;d++){const an=d/6*Math.PI*2;X.fillStyle=`rgba(95,179,255,${1-u})`;X.beginPath();X.arc(x+Math.cos(an)*u*60,y+Math.sin(an)*u*60,3,0,7);X.fill()}}});
+     txt(li>=3?'Rayleigh-Streuung':li>=2?'in alle Richtungen':'Licht trifft Luftteilchen',cx,H*.1,20,'#ffe066')}
+   if(m==='waves'){X.fillStyle='#0e1830';X.fillRect(0,0,W,H*.72);
+     if(li<=1){COLS.forEach((c,i)=>wave(H*(.2+i*.075),40+(5-i)*14,10,c,3,S*3));txt(li===0?'Sonnenlicht = alle Farben':'jede Farbe = eine Welle',cx,H*.1,20,'#ffe066')}
+     else{wave(H*.28,110,18,'#ff4d4d',4,S*2);txt('Rot: lange Wellen',cx,H*.38,15,'#ff4d4d',800);if(li>=3){wave(H*.5,34,18,'#5fb3ff',4,S*4);txt('Blau: kurze Wellen',cx,H*.6,15,'#5fb3ff',800)}
+       if(li>=4){const k=1+.15*Math.sin(S*4);X.fillStyle='#5fb3ff';for(let d=0;d<8;d++){const an=d/8*Math.PI*2+S;X.beginPath();X.arc(W*.85+Math.cos(an)*24*k,H*.5+Math.sin(an)*24*k,3,0,7);X.fill()}}
+       txt(li>=5?'Blau kommt von überall':li>=4?'Blau wird stärker gestreut':'Wellenlänge',cx,H*.1,20,'#ffe066')}}
+   if(m==='eye'){X.fillStyle='#0e1830';X.fillRect(0,0,W,H*.72);
+     if(li<=1){wave(H*.3,26,16,'#8b6cff',4,S*4);txt('Violett: noch kürzer',cx,H*.42,15,'#8b6cff',800);txt('Warum nicht lila?',cx,H*.1,22,'#ffe066')}
+     else if(li===2){const bars=[['Violett',.45,'#8b6cff'],['Blau',.8,'#5fb3ff']];bars.forEach(([n,v,c],i)=>{const x=W*(.3+i*.4),h=H*.36*v;X.fillStyle=c;rr(x-28,H*.62-h,56,h,8);X.fill();txt(n,x,H*.66,14,'#fff',800)});txt('1. weniger Violett im Licht',cx,H*.1,19,'#ffe066')}
+     else{X.save();X.translate(cx,H*.36);X.fillStyle='#fff';X.beginPath();X.ellipse(0,0,W*.3,H*.12,0,0,7);X.fill();X.fillStyle='#3b82f6';X.beginPath();X.arc(0,0,H*.09,0,7);X.fill();X.fillStyle='#0b1020';X.beginPath();X.arc(0,0,H*.04,0,7);X.fill();X.fillStyle='#fff';X.beginPath();X.arc(H*.025,-H*.025,H*.012,0,7);X.fill();X.restore();
+       txt(li>=4?'Blau gewinnt':'2. Augen sehen Blau besser',cx,H*.1,19,'#ffe066')}}
+   if(m==='sunset'){const t=li>=1?Math.min(1,lt/2+ (li>=2?1:0)):0;skyBg(li>=2?'#3a2a6a':'#2f7ff0',li>=2?'#ff8a3d':'#9fd3ff');
+     const sy=lerp(H*.2,H*.6,li>=1?ease(Math.min(1,t)):0);sun(W*.75,sy,26,li>=2?'#ff6a3d':'#ffd34d',2);ground();
+     if(li>=1){X.strokeStyle='#ffffff60';X.setLineDash([6,6]);X.lineWidth=2;X.beginPath();X.moveTo(W*.75,sy);X.lineTo(W*.2,H*.66);X.stroke();X.setLineDash([])}
+     person(W*.2,H*.68);txt(li>=3?'Rot und Orange bleiben':li>=1?'langer Weg durch die Luft':'Und abends?',cx,H*.1,20,'#fff')}},
 };
 
 // ---------- Ablauf ----------

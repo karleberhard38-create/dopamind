@@ -1,0 +1,148 @@
+{
+ "title": "Warum ist der Himmel blau?",
+ "k": "Wissenschaft",
+ "pal": [
+  "#06122a",
+  "#0b2550",
+  "#123a6a"
+ ],
+ "quiz": [
+  "Warum ist der Himmel blau?",
+  "Blaues Licht wird an der Luft stärker gestreut",
+  "Der Himmel spiegelt das Meer",
+  "In der Luft steckt blauer Farbstoff"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Rayleigh-Streuung",
+   "u": "https://de.wikipedia.org/wiki/Rayleigh-Streuung"
+  },
+  {
+   "t": "NASA Space Place",
+   "u": "https://spaceplace.nasa.gov/blue-sky/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "sky",
+   "p": {
+    "mode": "look"
+   },
+   "lines": [
+    "Schau mal nach oben.",
+    "Da oben ist nur Luft. Kein Dach, keine Farbe.",
+    "Und trotzdem ist der Himmel *blau*.",
+    "Wie kann das sein?"
+   ]
+  },
+  {
+   "block": "sky",
+   "p": {
+    "mode": "scatter"
+   },
+   "lines": [
+    "Sonnenlicht rast durch die Luft.",
+    "Dabei prallt es an winzigen Luftteilchen ab.",
+    "Und fliegt in *alle Richtungen* weiter.",
+    "Das nennt man *Rayleigh-Streuung*."
+   ]
+  },
+  {
+   "block": "sky",
+   "p": {
+    "mode": "waves"
+   },
+   "lines": [
+    "Sonnenlicht ist ein Mix aus allen Farben.",
+    "Und jede Farbe ist eine Welle.",
+    "Rot hat *lange*, gemütliche Wellen.",
+    "Blau hat *kurze*, schnelle Wellen.",
+    "Und genau die kurzen werden viel stärker gestreut.",
+    "Deshalb kommt Blau von überall am Himmel zu dir."
+   ]
+  },
+  {
+   "block": "sky",
+   "p": {
+    "mode": "eye"
+   },
+   "lines": [
+    "Moment mal.",
+    "Violett hat noch kürzere Wellen. Warum ist der Himmel dann nicht lila?",
+    "Erstens: Im Sonnenlicht steckt *weniger Violett* als Blau.",
+    "Zweitens: Deine Augen sehen *Blau viel besser*.",
+    "Also gewinnt Blau."
+   ]
+  },
+  {
+   "block": "sky",
+   "p": {
+    "mode": "sunset"
+   },
+   "lines": [
+    "Und abends?",
+    "Dann steht die Sonne tief. Ihr Licht muss einen *viel längeren Weg* durch die Luft.",
+    "Unterwegs wird fast das ganze Blau weggestreut.",
+    "Übrig bleiben *Rot und Orange*.",
+    "Achte beim nächsten Sonnenuntergang mal drauf."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/himmel-v0.mp3",
+   "at": [
+    0,
+    1.59,
+    5.04,
+    7.59
+   ],
+   "t1": 8.73
+  },
+  {
+   "src": "audio/himmel-v1.mp3",
+   "at": [
+    0,
+    2.22,
+    4.69,
+    7.27
+   ],
+   "t1": 9.24
+  },
+  {
+   "src": "audio/himmel-v2.mp3",
+   "at": [
+    0,
+    3.09,
+    5.33,
+    7.48,
+    9.59,
+    13.22
+   ],
+   "t1": 15.61
+  },
+  {
+   "src": "audio/himmel-v3.mp3",
+   "at": [
+    0,
+    0.97,
+    5.44,
+    9.4,
+    12.5
+   ],
+   "t1": 14.09
+  },
+  {
+   "src": "audio/himmel-v4.mp3",
+   "at": [
+    0,
+    1.38,
+    6.03,
+    9.12,
+    11.38
+   ],
+   "t1": 13.48
+  }
+ ],
+ "voiceName": "Bodi"
+}
