@@ -23,6 +23,8 @@ def modelle():
     return tts
 
 AKTIV = {'i': 0}
+LEER = set()
+
 def sprich(modelle_, text, voice):
     """Probiert die Modelle der Reihe nach; ist das Tageskontingent eines Modells weg, geht es zum nächsten."""
     while AKTIV['i'] < len(modelle_):
@@ -93,20 +95,34 @@ def main():
     wunsch = req.get('models') or [req.get('model') or ms[0]]
     reihe = [m for m in wunsch if m in ms] + [m for m in ('models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview') if m in ms and m not in wunsch]
     voice = req.get('voice') or VOICE; log('Reihenfolge', reihe, voice)
+    fertig = 0
     for v in req['videos']:
-        sk = json.load(open(v['script'], encoding='utf-8')); out = f"video/tts/{v['id']}"; os.makedirs(out, exist_ok=True)
+        out = f"video/tts/{v['id']}"
+        if os.path.exists(f'{out}/timing.json') and not v.get('force'): log(v['id'], 'schon vertont, übersprungen'); continue
+        sk = json.load(open(v['script'], encoding='utf-8')); os.makedirs(out, exist_ok=True)
         stimme = v.get('voice') or voice
-        eigene = [m for m in (v.get('models') or []) if m in ms]
-        modelle_v = eigene or reihe
-        if eigene: AKTIV['i'] = 0
+        versuche = [tuple(t) for t in v.get('tries', [])] or [(m, stimme) for m in ([m for m in (v.get('models') or []) if m in ms] or reihe)]
+        versuche = [(m, st) for m, st in versuche if m in ms]
         text = '\n\n'.join(' '.join((l if isinstance(l, str) else l['text']).replace('*', '') for l in sc['lines']) for sc in sk['scenes'])
-        pcm, mime, model = sprich(modelle_v, text, stimme)
+        erg = None
+        for m, st in versuche:
+            if m in LEER: continue
+            AKTIV['i'] = 0
+            try: erg = sprich([m], text, st) + (st,); break
+            except RuntimeError: LEER.add(m) if 'PerDay' in ''.join(LOG[-2:]) else None; log(v['id'], 'kein Erfolg mit', m, st)
+            except Exception as e: log(v['id'], 'Fehler', m, st, repr(e)[:300])
+        if not erg: log(v['id'], 'NICHT vertont (Kontingent?)'); continue
+        pcm, mime, model, st = erg
         rate = int(mime.split('rate=')[1].split(';')[0]) if 'rate=' in mime else 24000
         wav = f'{out}/ganz.wav'
         with wave.open(wav, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
-        timing = szenen_aus_einem(wav, sk, out, v['id']); os.remove(wav)
-        json.dump({'model': model, 'voice': stimme, 'scenes': timing}, open(f'{out}/timing.json', 'w'), indent=1)
-        log(v['id'], 'fertig', model, stimme); time.sleep(25)
+        try: timing = szenen_aus_einem(wav, sk, out, v['id'])
+        except Exception as e: log(v['id'], 'Schnitt-Fehler', repr(e)[:300]); continue
+        finally:
+            if os.path.exists(wav): os.remove(wav)
+        json.dump({'model': model, 'voice': st, 'scenes': timing}, open(f'{out}/timing.json', 'w'), indent=1)
+        fertig += 1; log(v['id'], 'fertig', model, st); time.sleep(25)
+    log('FERTIG', fertig, 'von', len(req['videos']))
 
 if __name__ == '__main__':
     try: main()
