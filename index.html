@@ -655,7 +655,7 @@ function shapes(i){let h='';for(let j=0;j<7;j++){const l=(j*37+i*19+7)%92,t=(j*5
 var ioRef=null;
 /* ===== Video-Feed: Videos statt Lesekarten (alte Version: klassisch.html) ===== */
 const VMODE=!/klassisch/.test(location.pathname);
-const VIDEO_IDS=["rente","steuer","einlagensich","geldschoepf","marathonl","elfmeter","olymp1896","wunderbern","hansebund","mauerfall","knochen","rotezellen","gaensehaut","doppelhelix","zeitumst","schaltjahr","einwegpfand","leitungswasser","treibhaus","gravwellen","vpi","dispo","y3_schufa","fledermaus","ameisen","winterschlaf","groenlandhai","mykorrhiza","regenwurm","baertier","delfinschl","tsunami","jahreszeit","atomuhr","ozon","gutenberg","koelnerdom","limes","mendelejew","curie","kuckuckei", "chamaeleon", "axolotl", "fotosynthese", "satnav", "zugvogel", "gezeiten", "apollo11", "kolibri", "schwarzloch", "bienentanz", "ezb2", "vulkan", "oktopus", "etf", "polarlicht", "bolt958", "zinseszin", "fosbury", "luftbruecke"];
+const VIDEO_IDS=["himmel","rente","steuer","einlagensich","geldschoepf","marathonl","elfmeter","olymp1896","wunderbern","hansebund","mauerfall","knochen","rotezellen","gaensehaut","doppelhelix","zeitumst","schaltjahr","einwegpfand","leitungswasser","treibhaus","gravwellen","vpi","dispo","y3_schufa","fledermaus","ameisen","winterschlaf","groenlandhai","mykorrhiza","regenwurm","baertier","delfinschl","tsunami","jahreszeit","atomuhr","ozon","gutenberg","koelnerdom","limes","mendelejew","curie","kuckuckei", "chamaeleon", "axolotl", "fotosynthese", "satnav", "zugvogel", "gezeiten", "apollo11", "kolibri", "schwarzloch", "bienentanz", "ezb2", "vulkan", "oktopus", "etf", "polarlicht", "bolt958", "zinseszin", "fosbury", "luftbruecke"];
 const isVid=id=>VIDEO_IDS.includes(id);
 if(VMODE)document.body.classList.add('vmode');
 function vfPost(o){try{const w=$('#vf').contentWindow;if(w)w.postMessage(Object.assign({dmv:1},o),location.origin);}catch(e){}}
@@ -679,7 +679,7 @@ const PATHS=[
  {sec:'Natur',id:'orient',e:'🧭',t:'Wie Tiere sich verständigen',d:'Tanzen, Echo, Magnetsinn: Kommunikation und Orientierung.',v:['bienentanz','zugvogel','fledermaus','delfinschl']},
  {sec:'Natur',id:'tricks',e:'🪺',t:'Clevere Überlebenstricks',d:'Fremde Nester, Pilzgärten und Winterschlaf.',v:['kuckuckei','ameisen','winterschlaf']},
  {sec:'Natur',id:'pflanzen',e:'🌱',t:'Pflanzen & Boden',d:'Was unter deinen Füßen und in jedem Blatt passiert.',v:['fotosynthese','mykorrhiza','regenwurm']},
- {sec:'Erde & Weltall',id:'erde',e:'🌍',t:'Unsere Erde',d:'Ebbe, Jahreszeiten, Vulkane, Tsunamis, Klima und der Himmel über uns.',v:['gezeiten','jahreszeit','vulkan','tsunami','polarlicht','ozon','treibhaus']},
+ {sec:'Erde & Weltall',id:'erde',e:'🌍',t:'Unsere Erde',d:'Ebbe, Jahreszeiten, Vulkane, Tsunamis, Klima und der Himmel über uns.',v:['himmel','gezeiten','jahreszeit','vulkan','tsunami','polarlicht','ozon','treibhaus']},
  {sec:'Erde & Weltall',id:'weltall',e:'🚀',t:'Weltall & Technik',d:'Mondlandung, Schwarzes Loch und wie dein Navi weiß, wo du bist.',v:['apollo11','schwarzloch','gravwellen','satnav','atomuhr']},
  {sec:'Geschichte & Köpfe',id:'geschichte',e:'🏛️',t:'Geschichte erleben',d:'Römer, Hanse, Dombau, Luftbrücke und Mauerfall.',v:['limes','hansebund','koelnerdom','luftbruecke','mauerfall']},
  {sec:'Geschichte & Köpfe',id:'koepfe',e:'💡',t:'Große Köpfe',d:'Menschen, deren Ideen die Welt verändert haben.',v:['gutenberg','mendelejew','curie']},
