@@ -76,5 +76,51 @@
    "t": "Vetmeduni Wien (idw)",
    "u": "https://idw-online.de/de/news762500"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/winterschlaf-v0.mp3",
+   "at": [
+    0,
+    5.83
+   ],
+   "t1": 8.06
+  },
+  {
+   "src": "audio/winterschlaf-v1.mp3",
+   "at": [
+    0,
+    2.44,
+    6.8
+   ],
+   "t1": 9.52
+  },
+  {
+   "src": "audio/winterschlaf-v2.mp3",
+   "at": [
+    0,
+    2.37,
+    5.28
+   ],
+   "t1": 8.12
+  },
+  {
+   "src": "audio/winterschlaf-v3.mp3",
+   "at": [
+    0,
+    1.76,
+    3.74
+   ],
+   "t1": 7.78
+  },
+  {
+   "src": "audio/winterschlaf-v4.mp3",
+   "at": [
+    0,
+    3.27
+   ],
+   "t1": 7.22
+  }
+ ],
+ "voiceName": "Kore"
 }

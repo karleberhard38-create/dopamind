@@ -71,5 +71,50 @@
    "t": "wissenschaft.de: Bärtierchen im All",
    "u": "https://wissenschaft.de/artikel/baertierchen-im-all"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/baertier-v0.mp3",
+   "at": [
+    0,
+    4.54,
+    7.41
+   ],
+   "t1": 8.56
+  },
+  {
+   "src": "audio/baertier-v1.mp3",
+   "at": [
+    0,
+    6.27,
+    8.63
+   ],
+   "t1": 12.17
+  },
+  {
+   "src": "audio/baertier-v2.mp3",
+   "at": [
+    0,
+    6.33
+   ],
+   "t1": 10.12
+  },
+  {
+   "src": "audio/baertier-v3.mp3",
+   "at": [
+    0,
+    3.12
+   ],
+   "t1": 7.25
+  },
+  {
+   "src": "audio/baertier-v4.mp3",
+   "at": [
+    0,
+    4.81
+   ],
+   "t1": 6.96
+  }
+ ],
+ "voiceName": "Aoede"
 }

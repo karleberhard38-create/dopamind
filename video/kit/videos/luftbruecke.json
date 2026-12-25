@@ -142,47 +142,47 @@
    "src": "audio/luftbruecke-v0.mp3",
    "at": [
     0,
-    6.86,
-    11.5,
-    15.82
+    6.33,
+    10.74,
+    14.54
    ],
-   "t1": 18.15
+   "t1": 16.47
   },
   {
    "src": "audio/luftbruecke-v1.mp3",
    "at": [
     0,
-    7.63,
-    8.91
+    5.84,
+    7.08
    ],
-   "t1": 13.76
+   "t1": 11.53
   },
   {
    "src": "audio/luftbruecke-v2.mp3",
    "at": [
     0,
-    3.2,
-    6.75
+    3.51,
+    6.08
    ],
-   "t1": 11.51
+   "t1": 10.22
   },
   {
    "src": "audio/luftbruecke-v3.mp3",
    "at": [
     0,
-    3.87
+    3.11
    ],
-   "t1": 8.73
+   "t1": 7.54
   },
   {
    "src": "audio/luftbruecke-v4.mp3",
    "at": [
     0,
-    5.69,
-    9.82
+    5.31,
+    9.35
    ],
-   "t1": 13.77
+   "t1": 12.51
   }
  ],
- "voiceName": "Gemini TTS · Bodi"
+ "voiceName": "Bodi"
 }

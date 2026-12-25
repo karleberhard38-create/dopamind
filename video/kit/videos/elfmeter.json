@@ -69,5 +69,48 @@
    "t": "IFAB: The Penalty Kick",
    "u": "https://www.theifab.com/laws/latest/the-penalty-kick/"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/elfmeter-v0.mp3",
+   "at": [
+    0,
+    3.27
+   ],
+   "t1": 6.99
+  },
+  {
+   "src": "audio/elfmeter-v1.mp3",
+   "at": [
+    0,
+    3.31
+   ],
+   "t1": 5.16
+  },
+  {
+   "src": "audio/elfmeter-v2.mp3",
+   "at": [
+    0,
+    3.92
+   ],
+   "t1": 7.81
+  },
+  {
+   "src": "audio/elfmeter-v3.mp3",
+   "at": [
+    0,
+    4.0
+   ],
+   "t1": 6.36
+  },
+  {
+   "src": "audio/elfmeter-v4.mp3",
+   "at": [
+    0,
+    3.54
+   ],
+   "t1": 5.3
+  }
+ ],
+ "voiceName": "Bodi"
 }

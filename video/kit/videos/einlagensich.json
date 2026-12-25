@@ -70,5 +70,49 @@
    "t": "BaFin: Einlagensicherung",
    "u": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einlagensicherung-anlegerentschaedigung/einlagensicherung-anlegerentschaedigung_node.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/einlagensich-v0.mp3",
+   "at": [
+    0,
+    1.55,
+    2.73
+   ],
+   "t1": 2.99
+  },
+  {
+   "src": "audio/einlagensich-v1.mp3",
+   "at": [
+    0,
+    6.59
+   ],
+   "t1": 9.74
+  },
+  {
+   "src": "audio/einlagensich-v2.mp3",
+   "at": [
+    0,
+    2.62
+   ],
+   "t1": 5.81
+  },
+  {
+   "src": "audio/einlagensich-v3.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.7
+  },
+  {
+   "src": "audio/einlagensich-v4.mp3",
+   "at": [
+    0,
+    4.92,
+    7.9
+   ],
+   "t1": 9.77
+  }
+ ],
+ "voiceName": "Bodi"
 }

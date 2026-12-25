@@ -70,5 +70,49 @@
    "t": "Stadt Mainz / Gutenberg-Museum",
    "u": "https://www.Mainz.de/medien/internet/downloads/gutenberg_museum_dt.pdf"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/gutenberg-v0.mp3",
+   "at": [
+    0,
+    4.31,
+    9.74
+   ],
+   "t1": 12.11
+  },
+  {
+   "src": "audio/gutenberg-v1.mp3",
+   "at": [
+    0,
+    3.56
+   ],
+   "t1": 6.3
+  },
+  {
+   "src": "audio/gutenberg-v2.mp3",
+   "at": [
+    0,
+    2.2
+   ],
+   "t1": 5.49
+  },
+  {
+   "src": "audio/gutenberg-v3.mp3",
+   "at": [
+    0,
+    4.06
+   ],
+   "t1": 7.76
+  },
+  {
+   "src": "audio/gutenberg-v4.mp3",
+   "at": [
+    0,
+    3.07
+   ],
+   "t1": 7.76
+  }
+ ],
+ "voiceName": "Kore"
 }

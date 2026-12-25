@@ -70,5 +70,49 @@
    "t": "GEOMAR: Tsunami",
    "u": "https://www.Geomar.de/fileadmin/content/entdecken/naturgefahren_meer/rollup_tsunami.pdf"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/tsunami-v0.mp3",
+   "at": [
+    0,
+    2.92
+   ],
+   "t1": 8.2
+  },
+  {
+   "src": "audio/tsunami-v1.mp3",
+   "at": [
+    0,
+    5.22
+   ],
+   "t1": 6.44
+  },
+  {
+   "src": "audio/tsunami-v2.mp3",
+   "at": [
+    0,
+    2.8
+   ],
+   "t1": 4.15
+  },
+  {
+   "src": "audio/tsunami-v3.mp3",
+   "at": [
+    0,
+    2.35,
+    6.66
+   ],
+   "t1": 8.2
+  },
+  {
+   "src": "audio/tsunami-v4.mp3",
+   "at": [
+    0,
+    2.05
+   ],
+   "t1": 4.45
+  }
+ ],
+ "voiceName": "Charon"
 }

@@ -76,5 +76,51 @@
    "t": "Planet Wissen: Superlative des Kölner Doms",
    "u": "https://www.planet-wissen.de/kultur/nordrhein_westfalen/koelner_dom/pwiesuperlativedeskoelnerdoms100.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/koelnerdom-v0.mp3",
+   "at": [
+    0,
+    3.03,
+    6.46
+   ],
+   "t1": 9.01
+  },
+  {
+   "src": "audio/koelnerdom-v1.mp3",
+   "at": [
+    0,
+    3.27,
+    8.31
+   ],
+   "t1": 11.34
+  },
+  {
+   "src": "audio/koelnerdom-v2.mp3",
+   "at": [
+    0,
+    3.66
+   ],
+   "t1": 6.31
+  },
+  {
+   "src": "audio/koelnerdom-v3.mp3",
+   "at": [
+    0,
+    2.98
+   ],
+   "t1": 7.08
+  },
+  {
+   "src": "audio/koelnerdom-v4.mp3",
+   "at": [
+    0,
+    3.95,
+    5.45
+   ],
+   "t1": 8.34
+  }
+ ],
+ "voiceName": "Bodi"
 }

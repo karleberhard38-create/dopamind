@@ -75,5 +75,50 @@
    "t": "LMU: Navigation mit wenig Information",
    "u": "https://www.lmu.de/de/newsroom/newsuebersicht/news/exzellente-navigation-mit-wenig-information-87896f72.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/fledermaus-v0.mp3",
+   "at": [
+    0,
+    4.62,
+    5.8
+   ],
+   "t1": 6.77
+  },
+  {
+   "src": "audio/fledermaus-v1.mp3",
+   "at": [
+    0,
+    6.45
+   ],
+   "t1": 9.34
+  },
+  {
+   "src": "audio/fledermaus-v2.mp3",
+   "at": [
+    0,
+    2.24
+   ],
+   "t1": 9.48
+  },
+  {
+   "src": "audio/fledermaus-v3.mp3",
+   "at": [
+    0,
+    2.6,
+    4.89
+   ],
+   "t1": 9.39
+  },
+  {
+   "src": "audio/fledermaus-v4.mp3",
+   "at": [
+    0,
+    3.95
+   ],
+   "t1": 8.18
+  }
+ ],
+ "voiceName": "Puck"
 }

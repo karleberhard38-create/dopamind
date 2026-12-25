@@ -71,5 +71,50 @@
    "t": "Deutsche Bundesbank: Geldschöpfung",
    "u": "https://www.bundesbank.de/resource/blob/614528/b73ec3b7972916b306335a94bdb5bff5/mL/haeufig-gestellte-fragen-geldschoepfung-data.pdf"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/geldschoepf-v0.mp3",
+   "at": [
+    0,
+    2.85,
+    4.39
+   ],
+   "t1": 7.37
+  },
+  {
+   "src": "audio/geldschoepf-v1.mp3",
+   "at": [
+    0,
+    5.1
+   ],
+   "t1": 7.45
+  },
+  {
+   "src": "audio/geldschoepf-v2.mp3",
+   "at": [
+    0,
+    4.33
+   ],
+   "t1": 5.61
+  },
+  {
+   "src": "audio/geldschoepf-v3.mp3",
+   "at": [
+    0,
+    3.26
+   ],
+   "t1": 7.47
+  },
+  {
+   "src": "audio/geldschoepf-v4.mp3",
+   "at": [
+    0,
+    2.63,
+    4.89
+   ],
+   "t1": 7.59
+  }
+ ],
+ "voiceName": "Bodi"
 }
