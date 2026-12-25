@@ -70,5 +70,49 @@
    "t": "Spektrum: Regenwurm",
    "u": "https://www.spektrum.de/lexikon/biologie-kompakt/regenwurm/9722"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/regenwurm-v0.mp3",
+   "at": [
+    0,
+    3.3
+   ],
+   "t1": 6.01
+  },
+  {
+   "src": "audio/regenwurm-v1.mp3",
+   "at": [
+    0,
+    2.8
+   ],
+   "t1": 4.45
+  },
+  {
+   "src": "audio/regenwurm-v2.mp3",
+   "at": [
+    0,
+    3.03
+   ],
+   "t1": 6.09
+  },
+  {
+   "src": "audio/regenwurm-v3.mp3",
+   "at": [
+    0,
+    4.07
+   ],
+   "t1": 7.59
+  },
+  {
+   "src": "audio/regenwurm-v4.mp3",
+   "at": [
+    0,
+    3.31,
+    6.88
+   ],
+   "t1": 9.46
+  }
+ ],
+ "voiceName": "Bodi"
 }

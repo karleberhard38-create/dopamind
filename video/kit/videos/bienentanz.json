@@ -34,7 +34,7 @@
     "mode": "angle"
    },
    "lines": [
-    "Der Winkel der Schwänzelstrecke zeigt die *Richtung*.",
+    "Der Winkel der Schwänzelstrecke zur *Senkrechten* zeigt die *Richtung*.",
     "Er entspricht dem Winkel zwischen Sonne und Futterquelle.",
     "Wandert die Sonne, ändert sich auch die Tanzrichtung."
    ]
@@ -82,44 +82,44 @@
    "src": "audio/bienentanz-v0.mp3",
    "at": [
     0,
-    2.92,
-    6.08
+    3.0,
+    6.24
    ],
-   "t1": 7.76
+   "t1": 8.06
   },
   {
    "src": "audio/bienentanz-v1.mp3",
    "at": [
     0,
-    4.74
+    4.4
    ],
-   "t1": 6.96
+   "t1": 6.73
   },
   {
    "src": "audio/bienentanz-v2.mp3",
    "at": [
     0,
-    3.65,
-    6.94
+    3.91,
+    6.99
    ],
-   "t1": 9.92
+   "t1": 9.51
   },
   {
    "src": "audio/bienentanz-v3.mp3",
    "at": [
     0,
-    2.22,
-    4.68
+    1.56,
+    3.89
    ],
-   "t1": 9.21
+   "t1": 8.56
   },
   {
    "src": "audio/bienentanz-v4.mp3",
    "at": [
     0,
-    3.49
+    2.56
    ],
-   "t1": 8.11
+   "t1": 8.12
   }
  ],
  "voiceName": "Aoede"

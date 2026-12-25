@@ -70,5 +70,49 @@
    "t": "Deutsche Rentenversicherung: Umlageverfahren",
    "u": "https://www.deutsche-rentenversicherung.de/SharedDocs/FAQ/65_Jahre_Rentenreform/faq_liste_65_jahre_rentenreform_umlageverfahren.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/rente-v0.mp3",
+   "at": [
+    0,
+    3.25
+   ],
+   "t1": 6.92
+  },
+  {
+   "src": "audio/rente-v1.mp3",
+   "at": [
+    0,
+    4.34
+   ],
+   "t1": 8.72
+  },
+  {
+   "src": "audio/rente-v2.mp3",
+   "at": [
+    0,
+    4.1,
+    6.08
+   ],
+   "t1": 8.71
+  },
+  {
+   "src": "audio/rente-v3.mp3",
+   "at": [
+    0,
+    4.55
+   ],
+   "t1": 6.49
+  },
+  {
+   "src": "audio/rente-v4.mp3",
+   "at": [
+    0,
+    5.81
+   ],
+   "t1": 9.58
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -70,5 +70,49 @@
    "t": "Umweltbundesamt: 30 Jahre Montrealer Protokoll",
    "u": "https://www.umweltbundesamt.de/themen/30-jahre-montrealer-protokoll-schutz-von"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/ozon-v0.mp3",
+   "at": [
+    0,
+    3.14
+   ],
+   "t1": 4.94
+  },
+  {
+   "src": "audio/ozon-v1.mp3",
+   "at": [
+    0,
+    3.84
+   ],
+   "t1": 12.76
+  },
+  {
+   "src": "audio/ozon-v2.mp3",
+   "at": [
+    0,
+    6.87,
+    9.09
+   ],
+   "t1": 11.63
+  },
+  {
+   "src": "audio/ozon-v3.mp3",
+   "at": [
+    0,
+    3.22
+   ],
+   "t1": 6.03
+  },
+  {
+   "src": "audio/ozon-v4.mp3",
+   "at": [
+    0,
+    3.55
+   ],
+   "t1": 8.52
+  }
+ ],
+ "voiceName": "Bodi"
 }

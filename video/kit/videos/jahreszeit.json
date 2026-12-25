@@ -70,5 +70,49 @@
    "t": "NOAA: Why does Earth have seasons?",
    "u": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/jahreszeit-v0.mp3",
+   "at": [
+    0,
+    2.99
+   ],
+   "t1": 4.72
+  },
+  {
+   "src": "audio/jahreszeit-v1.mp3",
+   "at": [
+    0,
+    2.83
+   ],
+   "t1": 5.87
+  },
+  {
+   "src": "audio/jahreszeit-v2.mp3",
+   "at": [
+    0,
+    3.68
+   ],
+   "t1": 8.26
+  },
+  {
+   "src": "audio/jahreszeit-v3.mp3",
+   "at": [
+    0,
+    3.53
+   ],
+   "t1": 4.75
+  },
+  {
+   "src": "audio/jahreszeit-v4.mp3",
+   "at": [
+    0,
+    2.45,
+    6.0
+   ],
+   "t1": 7.39
+  }
+ ],
+ "voiceName": "Bodi"
 }

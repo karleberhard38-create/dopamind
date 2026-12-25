@@ -71,5 +71,50 @@
    "t": "WSL / waldwissen.net: Mykorrhizapilze",
    "u": "https://www.waldwissen.net/de/lebensraum-wald/pilze-und-flechten/mykorrhizapilze-die-geheimen-helfer-im-wald"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/mykorrhiza-v0.mp3",
+   "at": [
+    0,
+    3.82,
+    6.25
+   ],
+   "t1": 8.02
+  },
+  {
+   "src": "audio/mykorrhiza-v1.mp3",
+   "at": [
+    0,
+    2.74
+   ],
+   "t1": 4.99
+  },
+  {
+   "src": "audio/mykorrhiza-v2.mp3",
+   "at": [
+    0,
+    4.12,
+    8.3
+   ],
+   "t1": 11.29
+  },
+  {
+   "src": "audio/mykorrhiza-v3.mp3",
+   "at": [
+    0,
+    2.04
+   ],
+   "t1": 5.81
+  },
+  {
+   "src": "audio/mykorrhiza-v4.mp3",
+   "at": [
+    0,
+    4.81
+   ],
+   "t1": 8.1
+  }
+ ],
+ "voiceName": "Leda"
 }

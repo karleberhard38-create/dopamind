@@ -76,5 +76,51 @@
    "t": "BfDI: Auskunftsrecht",
    "u": "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Allgemein/Betroffenenrechte/Betroffenenrechte_Auskunftsrecht.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/y3_schufa-v0.mp3",
+   "at": [
+    0,
+    4.4,
+    7.92
+   ],
+   "t1": 9.49
+  },
+  {
+   "src": "audio/y3_schufa-v1.mp3",
+   "at": [
+    0,
+    3.26
+   ],
+   "t1": 6.35
+  },
+  {
+   "src": "audio/y3_schufa-v2.mp3",
+   "at": [
+    0,
+    4.2,
+    7.04
+   ],
+   "t1": 10.39
+  },
+  {
+   "src": "audio/y3_schufa-v3.mp3",
+   "at": [
+    0,
+    2.9
+   ],
+   "t1": 5.5
+  },
+  {
+   "src": "audio/y3_schufa-v4.mp3",
+   "at": [
+    0,
+    4.61,
+    8.26
+   ],
+   "t1": 10.86
+  }
+ ],
+ "voiceName": "Bodi"
 }

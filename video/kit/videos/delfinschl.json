@@ -71,5 +71,50 @@
    "t": "Spektrum: Schlafen mit einer Hirnhälfte",
    "u": "https://www.spektrum.de/magazin/einige-tiere-koennen-mit-nur-einer-hirnhaelfte-schlafen/1667072"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/delfinschl-v0.mp3",
+   "at": [
+    0,
+    3.26
+   ],
+   "t1": 5.56
+  },
+  {
+   "src": "audio/delfinschl-v1.mp3",
+   "at": [
+    0,
+    2.8,
+    4.28
+   ],
+   "t1": 7.7
+  },
+  {
+   "src": "audio/delfinschl-v2.mp3",
+   "at": [
+    0,
+    2.02
+   ],
+   "t1": 3.99
+  },
+  {
+   "src": "audio/delfinschl-v3.mp3",
+   "at": [
+    0,
+    1.7,
+    2.86
+   ],
+   "t1": 3.95
+  },
+  {
+   "src": "audio/delfinschl-v4.mp3",
+   "at": [
+    0,
+    5.05
+   ],
+   "t1": 9.27
+  }
+ ],
+ "voiceName": "Bodi"
 }

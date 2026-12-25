@@ -70,5 +70,49 @@
    "t": "wissen.de: Olympische Spiele 1896",
    "u": "https://www.wissen.de/olympische-spiele-premiere-der-neuzeit"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/olymp1896-v0.mp3",
+   "at": [
+    0,
+    3.77
+   ],
+   "t1": 7.67
+  },
+  {
+   "src": "audio/olymp1896-v1.mp3",
+   "at": [
+    0,
+    4.7
+   ],
+   "t1": 7.43
+  },
+  {
+   "src": "audio/olymp1896-v2.mp3",
+   "at": [
+    0,
+    3.18,
+    5.08
+   ],
+   "t1": 7.98
+  },
+  {
+   "src": "audio/olymp1896-v3.mp3",
+   "at": [
+    0,
+    3.33
+   ],
+   "t1": 6.57
+  },
+  {
+   "src": "audio/olymp1896-v4.mp3",
+   "at": [
+    0,
+    4.1
+   ],
+   "t1": 6.98
+  }
+ ],
+ "voiceName": "Bodi"
 }

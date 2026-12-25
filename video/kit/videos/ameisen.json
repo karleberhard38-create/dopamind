@@ -76,5 +76,51 @@
    "t": "Universität Würzburg (idw)",
    "u": "https://idw-online.de/de/news817473"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/ameisen-v0.mp3",
+   "at": [
+    0,
+    2.05,
+    3.45
+   ],
+   "t1": 8.55
+  },
+  {
+   "src": "audio/ameisen-v1.mp3",
+   "at": [
+    0,
+    3.41
+   ],
+   "t1": 7.7
+  },
+  {
+   "src": "audio/ameisen-v2.mp3",
+   "at": [
+    0,
+    3.76,
+    6.56
+   ],
+   "t1": 9.65
+  },
+  {
+   "src": "audio/ameisen-v3.mp3",
+   "at": [
+    0,
+    2.47,
+    5.58
+   ],
+   "t1": 8.49
+  },
+  {
+   "src": "audio/ameisen-v4.mp3",
+   "at": [
+    0,
+    3.9
+   ],
+   "t1": 8.35
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -77,5 +77,52 @@
    "t": "Verbraucherzentrale Hamburg: Dispozinsen",
    "u": "https://www.vzhh.de/themen/finanzen/konto-karte/dispozinsen-weiter-gestiegen"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/dispo-v0.mp3",
+   "at": [
+    0,
+    3.59,
+    5.35
+   ],
+   "t1": 9.53
+  },
+  {
+   "src": "audio/dispo-v1.mp3",
+   "at": [
+    0,
+    3.01,
+    7.59
+   ],
+   "t1": 9.82
+  },
+  {
+   "src": "audio/dispo-v2.mp3",
+   "at": [
+    0,
+    4.08,
+    6.13
+   ],
+   "t1": 8.99
+  },
+  {
+   "src": "audio/dispo-v3.mp3",
+   "at": [
+    0,
+    3.35
+   ],
+   "t1": 7.46
+  },
+  {
+   "src": "audio/dispo-v4.mp3",
+   "at": [
+    0,
+    3.74,
+    7.44
+   ],
+   "t1": 9.62
+  }
+ ],
+ "voiceName": "Charon"
 }
