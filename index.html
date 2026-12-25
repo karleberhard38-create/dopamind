@@ -365,6 +365,12 @@ textarea.fld{height:110px;resize:none}
 body.vmode #vf{display:block}body.vmode #feed,body.vmode #dk,body.vmode #swh{display:none!important}
 body.vmode #top{pointer-events:none;background:linear-gradient(#000c,#0000)}body.vmode #top .r{pointer-events:auto}
 body.vmode #rail{bottom:84px}
+#rail #brp svg{fill:none;stroke:#fff;stroke-width:2}
+body.plain #cele{display:none!important}body.plain [data-ptab="wear"],body.plain [data-me="pet"]{display:none!important}
+#duel{position:absolute;left:12px;right:70px;bottom:92px;z-index:8;background:#16162acc;backdrop-filter:blur(12px);border:1px solid #ffffff22;border-radius:16px;padding:10px 12px;display:flex;align-items:center;gap:10px;color:#fff;font-size:13px;font-weight:600;transform:translateY(20px);opacity:0;pointer-events:none;transition:.3s}
+#duel.show{transform:none;opacity:1;pointer-events:auto}#duel .btn{padding:7px 12px;font-size:13px;white-space:nowrap}#duel .x{background:none;border:0;color:#fff9;font-size:18px;cursor:pointer}
+.rp-op{display:flex;flex-direction:column;gap:8px;margin:10px 0}.rp-op button{text-align:left;padding:12px 14px;border-radius:12px;border:1px solid #ffffff22;background:#ffffff0d;color:inherit;font:inherit;font-weight:600;cursor:pointer}.rp-op button.on{border-color:var(--pink);background:#ff4fa01a}
+.inst{border:1px solid #ffffff22;border-radius:14px;padding:12px 14px;margin:6px 0 10px;background:#ffffff08;font-size:14px;line-height:1.45}.inst b{display:block;margin-bottom:4px}
 body.vmode #nav button[data-v="disc"],body.vmode #nav button[data-v="quiz"]{display:none}
 #nav button{min-width:0;padding:2px 4px;flex:1}
 .pth-sec{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:20px 0 8px}
@@ -387,7 +393,9 @@ body.vmode #nav button[data-v="disc"],body.vmode #nav button[data-v="quiz"]{disp
   <div id="rail">
     <button id="bl" type="button" aria-label="In Ordner speichern"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.7 8 3.6 4.8 6.9 4.8c1.9 0 3.6 1 5.1 3 1.5-2 3.2-3 5.1-3 3.3 0 5.2 3.2 4.1 6.4-1.7 4.7-9.2 9.3-9.2 9.3z"/></svg><small>Merken</small></button>
     <button id="bs" type="button" aria-label="Teilen"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg><small>Teilen</small></button>
+    <button id="brp" type="button" aria-label="Fehler melden"><svg viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg><small>Melden</small></button>
   </div>
+  <div id="duel"><span style="flex:1">Richtig! Schafft das auch jemand, den du kennst?</span><button class="btn pri" type="button" id="duelgo">Herausfordern</button><button class="x" type="button" id="duelx" aria-label="Schließen">×</button></div>
 
   <section class="view lite" id="v-lib"><div id="libc"></div></section>
   <section class="view lite" id="v-paths"><div id="pathc"></div></section>
@@ -636,6 +644,7 @@ const STAR_PTS='50,6 62,36 94,38 69,58 78,90 50,72 22,90 31,58 6,38 38,36';
 let celeT,celeAct=null;
 function hideCele(){clearTimeout(celeT);$('#cele').hidden=true;}
 function celebrate(o){
+ if(S.plain&&!o.force)return;
  const c=$('#cele');clearTimeout(celeT);
  $$('.pt',c).forEach(p=>p.remove());
  $('.ct',c).textContent=o.title;$('.cs',c).textContent=o.sub||'';$('#cgo').hidden=!o.act;if(o.act)$('#cgo').textContent=o.act.t;celeAct=o.act?o.act.fn:null;
@@ -660,15 +669,52 @@ const isVid=id=>VIDEO_IDS.includes(id);
 if(VMODE)document.body.classList.add('vmode');
 function vfPost(o){try{const w=$('#vf').contentWindow;if(w)w.postMessage(Object.assign({dmv:1},o),location.origin);}catch(e){}}
 let vPending=null;
-function vComplete(id){const d=DATA.find(x=>x.id===id);if(!d)return;F.forEach((f,n)=>{if(f.d===d)markRead(n);});}
+function vComplete(id){const d=DATA.find(x=>x.id===id);if(!d)return;try{if(!S.wd)S.wd={};const k=dk();const first=!S.wd[k];S.wd[k]=(S.wd[k]||0)+1;const lim=new Date(now());lim.setDate(lim.getDate()-70);Object.keys(S.wd).forEach(x=>{if(x<dk(lim))delete S.wd[x];});if(first&&weekDays(0)===WEEK_GOAL&&!S.plain)toast('Wochenziel geschafft: '+WEEK_GOAL+' Lerntage diese Woche');}catch(e){}F.forEach((f,n)=>{if(f.d===d)markRead(n);});}
 function vSelect(id){const di=DATA.findIndex(d=>d.id===id);if(di<0)return;curD=di;const n=F.findIndex(f=>f.d.id===id);if(n<0)return;cur=n;try{S.pos={id,i:0};persistLocal();}catch(x){}try{syncFeed();}catch(x){}}
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const m=e.data||{};if(!m.dmv)return;
+ try{if(m.t==='pos'){if(!seenV[m.id]){seenV[m.id]=1;track('video/'+m.id+'/start');}}else if(m.t==='done')track('video/'+m.id+'/fertig');else if(m.t==='quiz')track('quiz/'+m.id+'/'+(m.ok?'richtig':'falsch'));else if(m.t==='review')track('wiederholung/'+(m.ok?'richtig':'falsch'));if(m.t==='quiz'&&m.ok&&vPending===m.id)maybeDuel();}catch(x){}
  if(m.t==='pos'){vPending=null;vSelect(m.id);}
  else if(m.t==='done'){vPending=m.id;}
- else if(m.t==='review'){if(m.ok){S.xp=(S.xp||0)+10;save();syncGoal();toast('+10 XP · gut gemerkt');}}
+ else if(m.t==='review'){if(m.ok){S.xp=(S.xp||0)+10;save();syncGoal();toast(S.plain?'Gut gemerkt':'+10 XP · gut gemerkt');}}
  else if(m.t==='quiz'){if(vPending===m.id){vPending=null;if(m.ok)vComplete(m.id);else{try{const d=DATA.find(x=>x.id===m.id);if(d){queueRev(d);save();syncBadges();}}catch(x){}toast('Knapp daneben. Die Frage kommt später im Feed nochmal.');}}}
 });
-function vInit(){if(!VMODE)return;const st=S.pos&&isVid(S.pos.id)?S.pos.id:VIDEO_IDS[0];let ord=VIDEO_IDS.slice();try{const rk=id=>{const d=DATA.find(x=>x.id===id);return d&&inPrefs(d)?0:1;};ord=VIDEO_IDS.map((id,i)=>[id,i]).sort((a,b)=>rk(a[0])-rk(b[0])||a[1]-b[1]).map(x=>x[0]);}catch(e){}
+const seenV={};
+/* ===== Statistik (GoatCounter: ohne Cookies, ohne Namen). Aus, solange GC_CODE leer ist. ===== */
+const GC_CODE='';
+function track(p){try{if(!GC_CODE||!window.goatcounter||!window.goatcounter.count)return;window.goatcounter.count({path:p,title:p,event:true});}catch(e){}}
+if(GC_CODE){try{window.goatcounter={no_onload:true,allow_local:false};const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://'+GC_CODE+'.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';s.onload=()=>{try{const t=dk();if(!S.first){S.first=t;save();}const tage=Math.round((new Date(t)-new Date(S.first))/864e5);if(S.lastVisit!==t){S.lastVisit=t;save();track('besuch/'+(tage===0?'tag-0':tage<=7?'woche-1':tage<=30?'monat-1':'spaeter'));}if(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)track('start/als-app');}catch(e){}};document.head.appendChild(s);}catch(e){}}
+/* ===== Quiz-Duell: nach einer richtigen Antwort ab und zu anbieten ===== */
+let duelT;
+function maybeDuel(){S.duelN=(S.duelN||0)+1;if(S.duelN%3!==1)return;const el=$('#duel');if(!el)return;el.classList.add('show');clearTimeout(duelT);duelT=setTimeout(()=>el.classList.remove('show'),7000);}
+$('#duelgo').onclick=()=>{$('#duel').classList.remove('show');shareSheet('duel');};
+$('#duelx').onclick=()=>$('#duel').classList.remove('show');
+/* ===== Fehler melden ===== */
+let rpWhy='';
+function reportSheet(){
+ const id=(S.pos&&S.pos.id)||'';const d=DATA.find(x=>x.id===id);rpWhy='';
+ sheetMode='report';
+ $('#panel').innerHTML='<h2>Fehler melden</h2><p class="hint">Video: <b>'+esc(d?d.t:id)+'</b>. Was stimmt nicht?</p><div class="rp-op">'+['Ein Fakt ist falsch','Ton oder Untertitel haken','Bild passt nicht zum Text','Quizfrage ist unklar','Etwas anderes'].map(o=>'<button type="button" data-rp="'+esc(o)+'">'+esc(o)+'</button>').join('')+'</div><textarea class="fld" id="rptx" maxlength="400" rows="3" placeholder="Optional: Was genau? Gern mit Quelle."></textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn pri" type="button" id="rpgo">Senden</button><button class="btn" type="button" id="rpx">Abbrechen</button></div>';
+ openSheet();
+}
+$('#brp').onclick=reportSheet;
+$('#panel').addEventListener('click',async e=>{
+ if(sheetMode!=='report')return;
+ const o=e.target.closest('[data-rp]');if(o){rpWhy=o.dataset.rp;$$('[data-rp]').forEach(x=>x.classList.toggle('on',x===o));return;}
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='rpx')return closeSheet();
+ if(b.id==='rpgo'){
+  if(!rpWhy){toast('Bitte einen Grund antippen');return;}
+  const id=(S.pos&&S.pos.id)||'';const tx=($('#rptx').value||'').trim();
+  const r={id,why:rpWhy,tx,ts:Date.now()};if(!S.reports)S.reports=[];S.reports.push(r);S.reports=S.reports.slice(-30);save();
+  track('fehler/'+id+'/'+rpWhy.toLowerCase().replace(/[^a-zäöüß]+/g,'-'));
+  let ok=false;if(db&&uid){try{await db.doc('reports/'+uid+'_'+r.ts).set(r);ok=true;}catch(x){}}
+  closeSheet();
+  if(ok||(GC_CODE&&!tx)){toast('Danke! Wir schauen uns das an.');return;}
+  try{location.href='mailto:'+FB_TO+'?subject='+encodeURIComponent('Dopamind Fehler: '+id)+'&body='+encodeURIComponent('Video: '+id+'\nGrund: '+rpWhy+'\n\n'+(tx||''))}catch(x){}
+  toast('Danke! Deine Mail-App öffnet sich, nur noch Senden tippen.');
+ }
+});
+function vInit(){if(!VMODE)return;let st=S.pos&&isVid(S.pos.id)?S.pos.id:VIDEO_IDS[0];try{const qv=new URLSearchParams(location.search).get('v');if(qv&&isVid(qv)&&!vInit.used){vInit.used=1;st=qv;track('link/'+qv);}}catch(e){}let ord=VIDEO_IDS.slice();try{const rk=id=>{const d=DATA.find(x=>x.id===id);return d&&inPrefs(d)?0:1;};ord=VIDEO_IDS.map((id,i)=>[id,i]).sort((a,b)=>rk(a[0])-rk(b[0])||a[1]-b[1]).map(x=>x[0]);}catch(e){}
  $('#vf').src='video/kit/?embed=1&v='+encodeURIComponent(st)+'&order='+ord.join(',');}
 /* ===== Lernpfade ===== */
 const PATHS=[
@@ -784,7 +830,12 @@ function syncFeed(){
  $('#dkl').innerHTML=esc(f.d.k)+(ownerView()?' <em>· Deck '+(DATA.indexOf(f.d)+1)+' von '+DATA.length+' ▾</em>':'');
  syncGoal();
 }
+const WEEK_GOAL=4;
+const wkStart=d=>{const x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-((x.getDay()+6)%7));return x;};
+function weekDays(off){const s=wkStart(now());s.setDate(s.getDate()-7*(off||0));let n=0;for(let i=0;i<7;i++){const d=new Date(s);d.setDate(s.getDate()+i);if(S.wd&&S.wd[dk(d)])n++;}return n;}
+function weekStreak(){let n=0,o=weekDays(0)>=WEEK_GOAL?0:1;while(o<60&&weekDays(o)>=WEEK_GOAL){n++;o++;}return n;}
 function syncGoal(){
+ if(VMODE){const g=$('#goal');if(g){const n=weekDays(0),ws=weekStreak();g.classList.toggle('ok',n>=WEEK_GOAL);g.innerHTML=I.flame+'Woche '+Math.min(n,WEEK_GOAL)+'/'+WEEK_GOAL+' Tage'+(ws?' · '+ws+(ws===1?' Woche':' Wochen'):'');}syncBadges();return;}
  rollDay();const n=decksDone(),g=$('#goal');
  g.classList.toggle('ok',n>=DAILY_GOAL);
  g.innerHTML=I.flame+'Heute '+Math.min(n,DAILY_GOAL)+'/'+DAILY_GOAL+(streakNow()?' · '+streakNow():'');
@@ -883,7 +934,12 @@ function shareSheet(mode){
  shMode=mode;shImg=null;
  const f=F[cur];
  let h='';
- if(mode==='card'){
+ if(mode==='video'||mode==='duel'){
+  const id=(S.pos&&S.pos.id)||'';const d=DATA.find(x=>x.id===id);const t=d?d.t:'Dopamind';const link=INVITE_URL+'?v='+encodeURIComponent(id);
+  shText=mode==='duel'?'Ich hab die Frage zu „'+t+'“ richtig beantwortet. Schaffst du das auch? Ein Video, eine Minute:\n'+link:'„'+t+'“ in einer Minute erklärt, auf Dopamind:\n'+link;
+  h='<h2>'+(mode==='duel'?'Freund herausfordern':'Video teilen')+'</h2><p class="hint">'+(mode==='duel'?'Dein Freund landet direkt bei diesem Video und bekommt am Ende dieselbe Frage.':'Der Link öffnet direkt dieses Video.')+'</p><textarea class="fld" id="shtxt" readonly rows="4"></textarea>';
+  track('teilen/'+mode+'/'+id);
+ }else if(mode==='card'){
   shText=f.e+' '+f.x+'\n\n– Dopamind · '+f.d.t+'\nProbier es selbst: '+INVITE_URL;
   h='<h2>Karte teilen</h2><p class="hint">Als Bild an Freunde schicken oder als Story posten.</p><div id="shimg" style="text-align:center;margin-bottom:12px;min-height:120px"></div>';
  }else{
@@ -926,7 +982,7 @@ function openDecks(){
 }
 $('#dk').addEventListener('click',e=>{if(view==='feed'&&ownerView())openDecks();});
 $('#panel').addEventListener('click',e=>{if(sheetMode!=='decks')return;const b=e.target.closest('[data-dk]');if(!b)return;const k=+b.dataset.dk;closeSheet();try{showDeck(k,0);}catch(x){lastErr='showDeck['+sdStage+'] '+String(x&&x.message||x).slice(0,60)+' | '+String(x&&x.stack||'').split('\n').slice(0,3).join(' > ').slice(0,200)+' | deck='+(DATA[k]&&DATA[k].id);toast('Fehler: '+lastErr);}});
-function share(){try{const v=visIdx();if(F[v])cur=v;}catch(x){}shareSheet('card');}
+function share(){if(VMODE){shareSheet('video');return;}try{const v=visIdx();if(F[v])cur=v;}catch(x){}shareSheet('card');}
 function invite(){shareSheet('invite');}
 
 /* ===== Bibliothek ===== */
@@ -1086,6 +1142,7 @@ const FQ=[
  {id:'bad',t:'Was hat genervt oder gefehlt?',k:'text'},
  {id:'bug',t:'Fehler oder Absturz? (Gerät und Browser, wenn du magst)',k:'text'}
 ];
+const FB_TO='karleberhard38@gmail.com';
 let fbA={},fbDone=false,fbManual='';
 function renderFb(){
  const el=$('#fbc');
@@ -1123,7 +1180,7 @@ $('#fbc').addEventListener('click',async e=>{
   let ok=false;
   if(db&&uid){try{await db.doc('feedback/'+uid).set({a:fbA,ts:Date.now(),lvl:S.level,xp:S.xp,dev:(navigator.userAgent||'').slice(0,140)});ok=true;}catch(x){ok=false;}}
   fbManual=ok?'':'Dopamind-Feedback\n\n'+text;fbDone=true;renderFb();
-  if(fbManual){try{location.href='mailto:karleberhard38@gmail.com?subject='+encodeURIComponent('Dopamind Feedback')+'&body='+encodeURIComponent(fbManual);}catch(x){}}
+  if(fbManual){try{location.href='mailto:'+FB_TO+'?subject='+encodeURIComponent('Dopamind Feedback')+'&body='+encodeURIComponent(fbManual);}catch(x){}}
  }
 });
 $('#fbc').addEventListener('input',e=>{const q=e.target.dataset&&e.target.dataset.q;if(q&&(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA'))fbA[q]=e.target.value;});
@@ -1971,6 +2028,19 @@ $('#libc').addEventListener('click',e=>{if(e.target.closest('#lgo'))setView('fee
 let meKey='';
 function updateMeBtn(){const w=wrOf(),k=JSON.stringify(w);if(k===meKey)return;meKey=k;const s=avatarSvg(w,'happy');['#meb','#meb2'].forEach(q=>{const b=$(q);if(b)b.innerHTML=s;});}
 const PACKS=[[100,'0,99 €'],[550,'3,99 €'],[1200,'7,99 €']];
+let bip=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;});
+const isStandalone=()=>{try{return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;}catch(e){return false;}};
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function installRow(){if(isStandalone())return '';return '<button class="set" type="button" data-me="install"><span>Als App installieren<small>Dopamind mit Icon auf deinen Startbildschirm legen</small></span><span>›</span></button>';}
+async function doInstall(){
+ if(bip){try{bip.prompt();const r=await bip.userChoice;track('installieren/'+(r&&r.outcome||'?'));bip=null;}catch(e){}return;}
+ sheetMode='install';
+ $('#panel').innerHTML='<h2>Als App installieren</h2>'+(isIOS()?'<div class="inst"><b>iPhone und iPad (Safari)</b>1. Unten auf das Teilen-Symbol tippen (Quadrat mit Pfeil).<br>2. „Zum Home-Bildschirm“ wählen.<br>3. Oben rechts auf „Hinzufügen“.</div>':'<div class="inst"><b>Android (Chrome)</b>1. Oben rechts auf die drei Punkte tippen.<br>2. „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.</div>')+'<p class="hint">Danach startet Dopamind im Vollbild, ohne Browserleiste.</p><button class="btn" type="button" id="instx">Okay</button>';
+ openSheet();track('installieren/anleitung');
+}
+$('#panel').addEventListener('click',e=>{if(sheetMode==='install'&&e.target.closest('#instx'))closeSheet();});
+if('serviceWorker' in navigator&&location.protocol==='https:'){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{});});}
+function applyPlain(){document.body.classList.toggle('plain',!!S.plain);if(S.plain)progTab='stats';}
 function renderMe(){
  const el=$('#mec');
  const tg=(id,on)=>'<span class="tg '+(on?'on':'')+'" id="'+id+'"></span>';
@@ -1982,7 +2052,7 @@ function renderMe(){
  '<div class="sec">Einstellungen</div>'+
  '<button class="set" type="button" data-me="sound"><span>Ton<small>Geräusche und Jubel</small></span>'+tg('tgs',soundOn)+'</button>'+
  '<button class="set" type="button" data-me="prefs"><span>Meine Themen<small>'+((S.prefs&&S.prefs.length)?esc(S.prefs.join(', ')):'Noch keine gewählt')+'</small></span><span>›</span></button>'+
- '<button class="set" type="button" data-me="pet"><span>Mein Tier<small>'+esc(petN())+' wechseln oder aufwerten</small></span><span>›</span></button>'+
+ (VMODE?'<button class="set" type="button" data-me="plain"><span>Ohne Tier und Punkte<small>Nur lernen: kein Tier, keine XP- und Level-Meldungen</small></span>'+tg('tgp',!!S.plain)+'</button>':'')+installRow()+'<button class="set" type="button" data-me="pet"><span>Mein Tier<small>'+esc(petN())+' wechseln oder aufwerten</small></span><span>›</span></button>'+
  '<button class="set" type="button" disabled><span>Erinnerungen<small>Kommt mit der App: Hinweis für Kurzfrage und Serie</small></span><span>🔒</span></button>'+
  (ownerView()||uniDecks().length?'<div class="sec">Uni <span class="plus">Privat</span></div>'+
  '<button class="set" type="button" data-me="unicloud"><span>Uni-Decks laden<small>Mit deinem Passwort, ohne Datei</small></span><span>›</span></button>'+
@@ -1993,11 +2063,13 @@ function renderMe(){
  '<button class="set" type="button" data-me="fb"><span>Feedback geben<small>Fragebogen, dauert 3 Minuten</small></span><span>›</span></button>'+
  '<a class="set" href="impressum.html" target="_blank" rel="noopener"><span>Impressum<small>Anbieter und Hinweise</small></span><span>›</span></a>'+
  '<a class="set" href="datenschutz.html" target="_blank" rel="noopener"><span>Datenschutz<small>Was gespeichert wird und was nicht</small></span><span>›</span></a>'+
- '<p class="vtag">Dopamind Prototyp · Version 32</p>';
+ '<p class="vtag">Dopamind Prototyp · Version 33</p>';
  (async()=>{try{if(user&&uid){const ps=await user.profiles([uid]);const n=ps&&ps[uid]&&ps[uid].name;const e=$('#meName');if(e&&n)e.textContent=n;}}catch(e){}})();
 }
 $('#mec').addEventListener('click',e=>{
  const b=e.target.closest('[data-me]');if(!b)return;const k=b.dataset.me;
+ if(k==='plain'){S.plain=!S.plain;applyPlain();save();renderMe();toast(S.plain?'Tier und Punkte ausgeblendet':'Tier und Punkte wieder an');return;}
+ if(k==='install'){doInstall();return;}
  if(k==='back')setView(prevView||'feed');
  else if(k==='sound'){soundOn=!soundOn;try{localStorage.setItem('dm_sound',soundOn?'1':'0');}catch(x){}syncSnd();if(soundOn){audioCtx();setTimeout(()=>jingle(false),50);}renderMe();}
  else if(k==='prefs'){onbChange=true;onbSel=(S.prefs||[]).slice();onbStep(2);}
@@ -2049,7 +2121,7 @@ function hideOnb(){const o=$('#onb');if(o)o.hidden=true;}
 function onbStep(n){
  const o=$('#onb');o.hidden=false;
  if(n===1){
-  if(VMODE)o.innerHTML='<div class="ob-in"><h1>Dopamind</h1><p style="font-size:19px;line-height:1.35;color:var(--fg);font-weight:600">Lerne jeden Tag etwas Neues, in der Zeit, die du sonst wegscrollst.</p><p>Kurze Wissensvideos von etwa einer Minute, mit Zeichnungen, Stimme und Untertiteln.</p><div class="ob-pt"><div><span>▶️</span>Wischen wie bei TikTok</div><div><span>✅</span>Am Ende eine Frage, die zeigt, was hängen bleibt</div><div><span>🐵</span>Dein Tier wächst mit, wenn du dranbleibst</div></div><div class="ob-proto"><b>Testphase</b>Es gibt erst 20 Videos, neue kommen laufend dazu. Deine Meinung hilft sehr: unter <i>Fortschritt</i> → Profil → <i>Feedback geben</i>.</div>'+'<button class="btn pri big" type="button" data-ob="next">Los geht’s</button><p class="ob-legal"><a href="impressum.html" target="_blank" rel="noopener">Impressum</a> · <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></p></div>';
+  if(VMODE)o.innerHTML='<div class="ob-in"><h1>Dopamind</h1><p style="font-size:19px;line-height:1.35;color:var(--fg);font-weight:600">Lerne jeden Tag etwas Neues, in der Zeit, die du sonst wegscrollst.</p><p>Kurze Wissensvideos von etwa einer Minute, mit Zeichnungen, Stimme und Untertiteln.</p><div class="ob-pt"><div><span>▶️</span>Wischen wie bei TikTok</div><div><span>✅</span>Am Ende eine Frage, die zeigt, was hängen bleibt</div><div><span>🐵</span>Dein Tier wächst mit, wenn du dranbleibst</div></div><div class="ob-proto"><b>Testphase</b>Schon über 60 Videos, und es kommen laufend neue dazu. Findest du einen Fehler, tippe rechts auf <i>Melden</i>. Deine Meinung hilft sehr: unter <i>Fortschritt</i> → Profil → <i>Feedback geben</i>.</div>'+'<button class="btn pri big" type="button" data-ob="next">Los geht’s</button><p class="ob-legal"><a href="impressum.html" target="_blank" rel="noopener">Impressum</a> · <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></p></div>';
   else o.innerHTML='<div class="ob-in"><h1>Dopamind</h1><p style="font-size:19px;line-height:1.35;color:var(--fg);font-weight:600">Kein Bock mehr auf Doomscrollen? Nutze deine Scrollzeit, um jeden Tag etwas Neues zu lernen.</p><p>Dopamind fühlt sich an wie TikTok, macht dich aber schlauer: Du wischst nicht durch endlose Videos, sondern durch kurze Wissens-Decks aus 5 Karten. Kurz, spannend und geprüft, ohne Fachchinesisch.</p><div class="ob-pt"><div><span>⚡</span>Eine Minute pro Deck, die Zeit, die du sonst wegscrollst</div><div><span>🧠</span>Cliffhanger-Fragen machen neugierig, ein Quiz zeigt, was hängen bleibt</div><div><span>🐵</span>Serie, Level und ein Tier, das mit dir wächst, halten dich dran</div></div><div class="ob-proto"><b>Prototyp</b>Dopamind ist noch in der Testphase, Fehler sind möglich. Plus, Muscheln kaufen und die Freunde-Liste sind nur Vorschau, dort ist nichts echt. Uns interessiert, ob sie dich ansprechen. Deine Meinung hilft uns sehr: Tippe unter <i>Fortschritt</i> auf dein Profil, dort findest du in den Einstellungen <i>Feedback geben</i>.</div><button class="btn pri big" type="button" data-ob="next">Los geht’s</button><p class="ob-legal"><a href="impressum.html" target="_blank" rel="noopener">Impressum</a> · <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></p></div>';
  }else{
   o.innerHTML='<div class="ob-in"><h1>Was interessiert dich?</h1><p>Wähle so viele Themen, wie du magst. Daraus bauen wir deinen Feed. Du kannst es später jederzeit ändern.</p><div class="ob-ch">'+CHIPS.map(c=>'<button type="button" data-chip="'+c.n+'" class="'+(onbSel.includes(c.n)?'on':'')+'"><span>'+c.e+'</span>'+c.n+'</button>').join('')+'</div><button class="btn pri big" type="button" data-ob="done" style="margin-top:8px"'+(onbSel.length?'':' disabled')+'>'+(onbSel.length?'Feed starten':'Wähle mindestens ein Thema')+'</button><button class="ob-skip" type="button" data-ob="skip">'+(onbChange?'Abbrechen':'Überspringen')+'</button></div>';
@@ -2075,7 +2147,7 @@ if(!S.onb){onbSel=(S.prefs||[]).slice();onbStep(1);}
 updateMeBtn();maybeHint();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.target.isConnected){const n=+e.target.dataset.n;if(!F[n]||F[n].d!==DATA[curD])return;cur=n;syncFeed();startDwell();}}),{root:$('#feed'),threshold:.6});
 ioRef=io;
-showDeck(startDeck(),S.pos&&S.pos.i||0);if(!VMODE&&S.onb&&noneLeft())showEmpty();vInit();
+applyPlain();showDeck(startDeck(),S.pos&&S.pos.i||0);if(!VMODE&&S.onb&&noneLeft())showEmpty();vInit();
 $('#bl').onclick=()=>{if(VMODE)quickSave();else openSave();};
 $('#bs').onclick=share;
 let tx0=0,ty0=0,tT0=0,tOn=false,tLock=false;
