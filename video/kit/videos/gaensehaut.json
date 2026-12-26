@@ -69,5 +69,48 @@
    "t": "Tagesspiegel: Warum bekommen wir Gänsehaut?",
    "u": "https://www.tagesspiegel.de/gesundheit/warum-bekommen-wir-eine-gansehaut-1112695.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/gaensehaut-v0.mp3",
+   "at": [
+    0,
+    3.39
+   ],
+   "t1": 4.14
+  },
+  {
+   "src": "audio/gaensehaut-v1.mp3",
+   "at": [
+    0,
+    1.72
+   ],
+   "t1": 6.98
+  },
+  {
+   "src": "audio/gaensehaut-v2.mp3",
+   "at": [
+    0,
+    4.1
+   ],
+   "t1": 6.69
+  },
+  {
+   "src": "audio/gaensehaut-v3.mp3",
+   "at": [
+    0,
+    4.27
+   ],
+   "t1": 8.99
+  },
+  {
+   "src": "audio/gaensehaut-v4.mp3",
+   "at": [
+    0,
+    4.98
+   ],
+   "t1": 7.69
+  }
+ ],
+ "voiceName": "Bodi"
 }

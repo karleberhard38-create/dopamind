@@ -71,5 +71,50 @@
    "t": "bpb: Der 9. November 1989",
    "u": "https://www.bpb.de/geschichte/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/mauerfall-v0.mp3",
+   "at": [
+    0,
+    6.47
+   ],
+   "t1": 9.84
+  },
+  {
+   "src": "audio/mauerfall-v1.mp3",
+   "at": [
+    0,
+    2.81,
+    4.84
+   ],
+   "t1": 7.15
+  },
+  {
+   "src": "audio/mauerfall-v2.mp3",
+   "at": [
+    0,
+    5.47
+   ],
+   "t1": 7.86
+  },
+  {
+   "src": "audio/mauerfall-v3.mp3",
+   "at": [
+    0,
+    6.02,
+    7.03
+   ],
+   "t1": 7.87
+  },
+  {
+   "src": "audio/mauerfall-v4.mp3",
+   "at": [
+    0,
+    3.53
+   ],
+   "t1": 6.48
+  }
+ ],
+ "voiceName": "Aoede"
 }

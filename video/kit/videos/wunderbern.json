@@ -71,5 +71,50 @@
    "t": "DFB: WM 1954, das Wunder von Bern",
    "u": "https://www.dfb.de/news/wm-1954-das-wunder-von-bern"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/wunderbern-v0.mp3",
+   "at": [
+    0,
+    5.0,
+    7.01
+   ],
+   "t1": 10.31
+  },
+  {
+   "src": "audio/wunderbern-v1.mp3",
+   "at": [
+    0,
+    3.39
+   ],
+   "t1": 5.64
+  },
+  {
+   "src": "audio/wunderbern-v2.mp3",
+   "at": [
+    0,
+    4.03
+   ],
+   "t1": 7.13
+  },
+  {
+   "src": "audio/wunderbern-v3.mp3",
+   "at": [
+    0,
+    1.81
+   ],
+   "t1": 9.64
+  },
+  {
+   "src": "audio/wunderbern-v4.mp3",
+   "at": [
+    0,
+    4.79,
+    8.89
+   ],
+   "t1": 11.18
+  }
+ ],
+ "voiceName": "Leda"
 }

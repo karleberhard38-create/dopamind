@@ -73,5 +73,52 @@
    "t": "Planet Wissen: Hanse",
    "u": "https://www.planet-wissen.de/geschichte/mittelalter/hanse/index.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/hansebund-v0.mp3",
+   "at": [
+    0,
+    4.13,
+    7.97
+   ],
+   "t1": 11.75
+  },
+  {
+   "src": "audio/hansebund-v1.mp3",
+   "at": [
+    0,
+    4.69
+   ],
+   "t1": 7.29
+  },
+  {
+   "src": "audio/hansebund-v2.mp3",
+   "at": [
+    0,
+    2.5,
+    7.07
+   ],
+   "t1": 10.23
+  },
+  {
+   "src": "audio/hansebund-v3.mp3",
+   "at": [
+    0,
+    4.17,
+    7.16
+   ],
+   "t1": 11.4
+  },
+  {
+   "src": "audio/hansebund-v4.mp3",
+   "at": [
+    0,
+    3.56,
+    7.07
+   ],
+   "t1": 9.95
+  }
+ ],
+ "voiceName": "Bodi"
 }
