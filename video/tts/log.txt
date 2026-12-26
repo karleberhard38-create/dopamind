@@ -1,530 +1,93 @@
 TTS-Modelle: ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-2.5-pro-preview-tts']
 Reihenfolge ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview'] Bodi
-luftbruecke Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 6.33, 10.74, 14.54], 't1': 16.47} 
-luftbruecke Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.84, 7.08], 't1': 11.53} 
-luftbruecke Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.51, 6.08], 't1': 10.22} 
-luftbruecke Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.11], 't1': 7.54} 
-luftbruecke Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.31, 9.35], 't1': 12.51} Knacken
-luftbruecke fertig models/gemini-3.8-flash-lite-tts Bodi
-chamaeleon Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.63, 7.78], 't1': 8.78} 
-chamaeleon Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.19, 7.6], 't1': 9.61} 
-chamaeleon Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.99, 7.77], 't1': 10.16} 
-chamaeleon Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.4], 't1': 8.87} 
-chamaeleon Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.46, 7.7], 't1': 9.93} 
-chamaeleon fertig models/gemini-2.5-flash-preview-tts Leda
-bienentanz Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.0, 6.24], 't1': 8.06} 
-bienentanz Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.4], 't1': 6.73} 
-bienentanz Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.91, 6.99], 't1': 9.51} 
-bienentanz Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.56, 3.89], 't1': 8.56} 
-bienentanz Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.56], 't1': 8.12} 
-bienentanz fertig models/gemini-2.5-flash-preview-tts Aoede
-vpi Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.25, 7.6], 't1': 10.57} 
-vpi Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.86, 6.94], 't1': 9.41} 
-vpi Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.18], 't1': 6.58} 
-vpi Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.55, 8.27], 't1': 11.59} 
-vpi Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.46, 6.47], 't1': 9.93} Knacken
-vpi fertig models/gemini-3.8-flash-lite-tts Bodi
-dispo Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.59, 5.35], 't1': 9.53} 
-dispo Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.01, 7.59], 't1': 9.82} 
-dispo Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.08, 6.13], 't1': 8.99} 
-dispo Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.35], 't1': 7.46} 
-dispo Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.74, 7.44], 't1': 9.62} 
-dispo fertig models/gemini-2.5-flash-preview-tts Charon
-y3_schufa Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.4, 7.92], 't1': 9.49} 
-y3_schufa Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.26], 't1': 6.35} 
-y3_schufa Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.2, 7.04], 't1': 10.39} 
-y3_schufa Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.9], 't1': 5.5} 
-y3_schufa Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.61, 8.26], 't1': 10.86} Knacken
-y3_schufa fertig models/gemini-3.8-flash-lite-tts Bodi
-fledermaus Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.62, 5.8], 't1': 6.77} 
-fledermaus Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 6.45], 't1': 9.34} 
-fledermaus Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.24], 't1': 9.48} 
-fledermaus Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.6, 4.89], 't1': 9.39} 
-fledermaus Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.95], 't1': 8.18} 
-fledermaus fertig models/gemini-2.5-flash-preview-tts Puck
-ameisen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.05, 3.45], 't1': 8.55} 
-ameisen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.41], 't1': 7.7} 
-ameisen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.76, 6.56], 't1': 9.65} 
-ameisen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.47, 5.58], 't1': 8.49} 
-ameisen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.9], 't1': 8.35} Knacken
-ameisen fertig models/gemini-3.8-flash-lite-tts Bodi
-winterschlaf Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.83], 't1': 8.06} 
-winterschlaf Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.44, 6.8], 't1': 9.52} 
-winterschlaf Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.37, 5.28], 't1': 8.12} 
-winterschlaf Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.76, 3.74], 't1': 7.78} 
-winterschlaf Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.27], 't1': 7.22} 
-winterschlaf fertig models/gemini-2.5-flash-preview-tts Kore
-groenlandhai Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.91, 7.6], 't1': 11.15} 
-groenlandhai Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.38, 3.61], 't1': 9.16} 
-groenlandhai Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.45], 't1': 5.24} 
-groenlandhai Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.05], 't1': 6.86} 
-groenlandhai Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 6.97], 't1': 9.98} Knacken
-groenlandhai fertig models/gemini-3.8-flash-lite-tts Bodi
-mykorrhiza Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.82, 6.25], 't1': 8.02} 
-mykorrhiza Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.74], 't1': 4.99} 
-mykorrhiza Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.12, 8.3], 't1': 11.29} 
-mykorrhiza Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.04], 't1': 5.81} 
-mykorrhiza Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.81], 't1': 8.1} 
-mykorrhiza fertig models/gemini-2.5-flash-preview-tts Leda
-regenwurm Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.3], 't1': 6.01} 
-regenwurm Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.8], 't1': 4.45} 
-regenwurm Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.03], 't1': 6.09} 
-regenwurm Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.07], 't1': 7.59} 
-regenwurm Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.31, 6.88], 't1': 9.46} Knacken
-regenwurm fertig models/gemini-3.8-flash-lite-tts Bodi
-baertier Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.54, 7.41], 't1': 8.56} 
-baertier Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 6.27, 8.63], 't1': 12.17} 
-baertier Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 6.33], 't1': 10.12} 
-baertier Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.12], 't1': 7.25} 
-baertier Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.81], 't1': 6.96} 
-baertier fertig models/gemini-2.5-flash-preview-tts Aoede
-delfinschl Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.26], 't1': 5.56} 
-delfinschl Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.8, 4.28], 't1': 7.7} 
-delfinschl Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.02], 't1': 3.99} 
-delfinschl Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.7, 2.86], 't1': 3.95} 
-delfinschl Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.05], 't1': 9.27} Knacken
-delfinschl fertig models/gemini-3.8-flash-lite-tts Bodi
-tsunami Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.92], 't1': 8.2} 
-tsunami Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.22], 't1': 6.44} 
-tsunami Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.8], 't1': 4.15} 
-tsunami Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.35, 6.66], 't1': 8.2} 
-tsunami Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.05], 't1': 4.45} 
-tsunami fertig models/gemini-2.5-flash-preview-tts Charon
-jahreszeit Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.99], 't1': 4.72} 
-jahreszeit Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.83], 't1': 5.87} 
-jahreszeit Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.68], 't1': 8.26} 
-jahreszeit Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.53], 't1': 4.75} 
-jahreszeit Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.45, 6.0], 't1': 7.39} Knacken
-jahreszeit fertig models/gemini-3.8-flash-lite-tts Bodi
-atomuhr Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.73, 7.85], 't1': 14.66} 
-atomuhr Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.7], 't1': 9.25} 
-atomuhr Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.99, 7.07], 't1': 10.03} 
-atomuhr Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.83, 7.54], 't1': 9.92} 
-atomuhr Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.1], 't1': 7.83} 
-atomuhr fertig models/gemini-2.5-flash-preview-tts Puck
-ozon Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.14], 't1': 4.94} 
-ozon Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.84], 't1': 12.76} 
-ozon Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 6.87, 9.09], 't1': 11.63} 
-ozon Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.22], 't1': 6.03} 
-ozon Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.55], 't1': 8.52} Knacken
-ozon fertig models/gemini-3.8-flash-lite-tts Bodi
-gutenberg Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.31, 9.74], 't1': 12.11} 
-gutenberg Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.56], 't1': 6.3} 
-gutenberg Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.2], 't1': 5.49} 
-gutenberg Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.06], 't1': 7.76} 
-gutenberg Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.07], 't1': 7.76} 
-gutenberg fertig models/gemini-2.5-flash-preview-tts Kore
-koelnerdom Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.03, 6.46], 't1': 9.01} 
-koelnerdom Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.27, 8.31], 't1': 11.34} 
-koelnerdom Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.66], 't1': 6.31} 
-koelnerdom Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.98], 't1': 7.08} Knacken
-koelnerdom Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.95, 5.45], 't1': 8.34} Knacken
-koelnerdom fertig models/gemini-3.8-flash-lite-tts Bodi
-HTTP 429 models/gemini-2.5-flash-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-2.5-flash-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h25m6.763336519s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
-        "violations": [
-          {
-            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
-            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
-            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
-            "quotaDimensions": {
-              "location": "global",
-              "model": "gemini-2.5-flash-tts"
-            },
-            "quotaValue": "10"
-wechsle Modell -> keins mehr
-limes kein Erfolg mit models/gemini-2.5-flash-preview-tts Leda
-limes Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.37, 5.48], 't1': 9.23} 
-limes Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.58], 't1': 5.33} 
-limes Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.76], 't1': 6.2} 
-limes Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 6.78], 't1': 10.56} 
-limes Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.82], 't1': 6.25} Knacken
-limes fertig models/gemini-3.8-flash-lite-tts Bodi
-HTTP 429 models/gemini-3.8-flash-lite-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-3.8-flash-lite-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h24m34.154446001s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
-        "violations": [
-          {
-            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
-            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
-            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
-            "quotaDimensions": {
-              "location": "global",
-              "model": "gemini-3.8-flash-lite-tts"
-            },
-            "quotaV
-wechsle Modell -> keins mehr
-mendelejew kein Erfolg mit models/gemini-3.8-flash-lite-tts Bodi
-mendelejew Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.73], 't1': 5.61} 
-mendelejew Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 8.08], 't1': 8.85} 
-mendelejew Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 1.57, 4.0], 't1': 5.56} 
-mendelejew Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.71], 't1': 5.47} 
-mendelejew Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.83], 't1': 5.24} Knacken
-mendelejew fertig models/gemini-3.8-flash-tts Bodi
-curie Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 6.93], 't1': 9.15} 
-curie Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.01, 7.15], 't1': 7.74} 
-curie Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.11], 't1': 6.42} 
-curie Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.42], 't1': 5.17} 
-curie Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.01], 't1': 8.16} Knacken
-curie fertig models/gemini-3.8-flash-tts Bodi
-rente Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.25], 't1': 6.92} 
-rente Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.34], 't1': 8.72} 
-rente Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.1, 6.08], 't1': 8.71} 
-rente Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.55], 't1': 6.49} 
-rente Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.81], 't1': 9.58} Knacken
-rente fertig models/gemini-3.8-flash-tts Bodi
-steuer Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.17, 5.73], 't1': 6.59} 
-steuer Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.87], 't1': 9.03} 
-steuer Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.37], 't1': 5.23} 
-steuer Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.75, 5.58], 't1': 7.49} 
-steuer Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 7.32, 10.2], 't1': 14.76} Knacken
-steuer fertig models/gemini-3.8-flash-tts Bodi
-einlagensich Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 1.55, 2.73], 't1': 2.99} 
-einlagensich Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 6.59], 't1': 9.74} 
-einlagensich Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.62], 't1': 5.81} 
-einlagensich Szene 3 geschnitten {'src': 's3.mp3', 'at': [0], 't1': 3.7} 
-einlagensich Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.92, 7.9], 't1': 9.77} Knacken
-einlagensich fertig models/gemini-3.8-flash-tts Bodi
-geldschoepf Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.85, 4.39], 't1': 7.37} 
-geldschoepf Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.1], 't1': 7.45} 
-geldschoepf Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.33], 't1': 5.61} 
-geldschoepf Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.26], 't1': 7.47} 
-geldschoepf Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.63, 4.89], 't1': 7.59} Knacken
-geldschoepf fertig models/gemini-3.8-flash-tts Bodi
-marathonl Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.36, 8.23], 't1': 12.52} 
-marathonl Szene 1 geschnitten {'src': 's1.mp3', 'at': [0], 't1': 6.21} 
-marathonl Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.95], 't1': 10.58} 
-marathonl Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.12], 't1': 7.99} 
-marathonl Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.13], 't1': 9.27} Knacken
-marathonl fertig models/gemini-3.8-flash-tts Bodi
-elfmeter Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.27], 't1': 6.99} 
-elfmeter Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.31], 't1': 5.16} 
-elfmeter Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.92], 't1': 7.81} 
-elfmeter Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.0], 't1': 6.36} 
-elfmeter Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.54], 't1': 5.3} Knacken
-elfmeter fertig models/gemini-3.8-flash-tts Bodi
-olymp1896 Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.77], 't1': 7.67} 
-olymp1896 Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.7], 't1': 7.43} 
-olymp1896 Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.18, 5.08], 't1': 7.98} 
-olymp1896 Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.33], 't1': 6.57} 
-olymp1896 Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.1], 't1': 6.98} Knacken
-olymp1896 fertig models/gemini-3.8-flash-tts Bodi
-HTTP 429 models/gemini-3.8-flash-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-3.8-flash-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m46.359949454s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
-        "violations": [
-          {
-            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
-            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
-            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
-            "quotaDimensions": {
-              "model": "gemini-3.8-flash-tts",
-              "location": "global"
-            },
-            "quotaValue": "10
-wechsle Modell -> keins mehr
-wunderbern kein Erfolg mit models/gemini-3.8-flash-tts Bodi
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m46.262462297s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-wunderbern kein Erfolg mit models/gemini-2.5-pro-preview-tts Leda
-wunderbern NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m46.157985723s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-hansebund kein Erfolg mit models/gemini-2.5-pro-preview-tts Puck
-hansebund NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m46.052406536s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-mauerfall kein Erfolg mit models/gemini-2.5-pro-preview-tts Aoede
-mauerfall NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.947495724s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-knochen kein Erfolg mit models/gemini-2.5-pro-preview-tts Kore
-knochen NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.840893982s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-rotezellen kein Erfolg mit models/gemini-2.5-pro-preview-tts Charon
-rotezellen NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.734560116s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-gaensehaut kein Erfolg mit models/gemini-2.5-pro-preview-tts Leda
-gaensehaut NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.629472481s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-doppelhelix kein Erfolg mit models/gemini-2.5-pro-preview-tts Puck
-doppelhelix NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.52578483s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.c
-wechsle Modell -> keins mehr
-zeitumst kein Erfolg mit models/gemini-2.5-pro-preview-tts Aoede
-zeitumst NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.440436251s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-schaltjahr kein Erfolg mit models/gemini-2.5-pro-preview-tts Kore
-schaltjahr NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.335516944s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-einwegpfand kein Erfolg mit models/gemini-2.5-pro-preview-tts Charon
-einwegpfand NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.218514976s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-leitungswasser kein Erfolg mit models/gemini-2.5-pro-preview-tts Leda
-leitungswasser NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.114920398s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-treibhaus kein Erfolg mit models/gemini-2.5-pro-preview-tts Puck
-treibhaus NICHT vertont (Kontingent?)
-HTTP 429 models/gemini-2.5-pro-preview-tts {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-pro-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-pro-tts, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 14h18m45.017726714s.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.Help",
-        "links": [
-          {
-            "description": "Learn more about Gemini API quotas",
-            "url": "https://aistudio.google.com/docs/rate-limits"
-          }
-        ]
-      },
-      {
-        "@type": "type.googleapis.
-wechsle Modell -> keins mehr
-gravwellen kein Erfolg mit models/gemini-2.5-pro-preview-tts Aoede
-gravwellen NICHT vertont (Kontingent?)
-FERTIG 30 von 43
+wunderbern Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.0, 7.01], 't1': 10.31} 
+wunderbern Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.39], 't1': 5.64} 
+wunderbern Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.03], 't1': 7.13} 
+wunderbern Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.81], 't1': 9.64} 
+wunderbern Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.79, 8.89], 't1': 11.18} 
+wunderbern fertig models/gemini-2.5-flash-preview-tts Leda
+hansebund Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.13, 7.97], 't1': 11.75} 
+hansebund Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.69], 't1': 7.29} 
+hansebund Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.5, 7.07], 't1': 10.23} 
+hansebund Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.17, 7.16], 't1': 11.4} 
+hansebund Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.56, 7.07], 't1': 9.95} Knacken
+hansebund fertig models/gemini-3.8-flash-lite-tts Bodi
+mauerfall Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 6.47], 't1': 9.84} 
+mauerfall Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.81, 4.84], 't1': 7.15} 
+mauerfall Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 5.47], 't1': 7.86} 
+mauerfall Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 6.02, 7.03], 't1': 7.87} 
+mauerfall Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.53], 't1': 6.48} 
+mauerfall fertig models/gemini-2.5-flash-preview-tts Aoede
+knochen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.52], 't1': 5.8} 
+knochen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.38, 4.76], 't1': 5.82} 
+knochen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.34], 't1': 5.39} 
+knochen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.65], 't1': 6.12} 
+knochen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.21, 5.8], 't1': 9.03} Knacken
+knochen fertig models/gemini-3.8-flash-lite-tts Bodi
+rotezellen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.92], 't1': 7.48} 
+rotezellen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.25], 't1': 3.94} 
+rotezellen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.24], 't1': 7.97} 
+rotezellen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.53], 't1': 7.0} 
+rotezellen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.62], 't1': 8.79} 
+rotezellen fertig models/gemini-2.5-flash-preview-tts Charon
+gaensehaut Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.39], 't1': 4.14} 
+gaensehaut Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 1.72], 't1': 6.98} 
+gaensehaut Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.1], 't1': 6.69} 
+gaensehaut Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.27], 't1': 8.99} 
+gaensehaut Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.98], 't1': 7.69} Knacken
+gaensehaut fertig models/gemini-3.8-flash-lite-tts Bodi
+doppelhelix Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.26], 't1': 4.88} 
+doppelhelix Szene 1 geschnitten {'src': 's1.mp3', 'at': [0], 't1': 2.76} 
+doppelhelix Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.67], 't1': 4.8} 
+doppelhelix Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.31, 4.72], 't1': 6.19} 
+doppelhelix Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.53, 6.25], 't1': 8.2} 
+doppelhelix fertig models/gemini-2.5-flash-preview-tts Puck
+zeitumst Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.93], 't1': 6.7} 
+zeitumst Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.43], 't1': 6.79} 
+zeitumst Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.94], 't1': 7.03} 
+zeitumst Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.15], 't1': 7.43} 
+zeitumst Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.12, 6.32], 't1': 8.87} Knacken
+zeitumst fertig models/gemini-3.8-flash-lite-tts Bodi
+schaltjahr Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.73], 't1': 6.2} 
+schaltjahr Szene 1 geschnitten {'src': 's1.mp3', 'at': [0], 't1': 4.72} 
+schaltjahr Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.92], 't1': 5.17} 
+schaltjahr Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.73], 't1': 6.77} 
+schaltjahr Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.4, 3.73], 't1': 8.55} 
+schaltjahr fertig models/gemini-2.5-flash-preview-tts Kore
+einwegpfand Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.31], 't1': 7.68} 
+einwegpfand Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.29], 't1': 8.02} 
+einwegpfand Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 1.39], 't1': 5.79} 
+einwegpfand Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.72], 't1': 6.37} 
+einwegpfand Szene 4 geschnitten {'src': 's4.mp3', 'at': [0], 't1': 5.83} Knacken
+einwegpfand fertig models/gemini-3.8-flash-lite-tts Bodi
+leitungswasser Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.32], 't1': 6.4} 
+leitungswasser Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.22], 't1': 5.3} 
+leitungswasser Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.32, 5.31], 't1': 7.55} 
+leitungswasser Szene 3 geschnitten {'src': 's3.mp3', 'at': [0], 't1': 3.82} 
+leitungswasser Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.61, 5.68], 't1': 7.74} 
+leitungswasser fertig models/gemini-2.5-flash-preview-tts Leda
+treibhaus Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.66], 't1': 11.46} 
+treibhaus Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.45, 6.69], 't1': 8.54} 
+treibhaus Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 6.37], 't1': 7.88} 
+treibhaus Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.04], 't1': 4.27} 
+treibhaus Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.42], 't1': 6.04} Knacken
+treibhaus fertig models/gemini-3.8-flash-lite-tts Bodi
+gravwellen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.97, 8.57], 't1': 11.83} 
+gravwellen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.34], 't1': 6.96} 
+gravwellen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 0.68], 't1': 5.9} 
+gravwellen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.84, 6.24], 't1': 8.89} 
+gravwellen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.17], 't1': 6.96} 
+gravwellen fertig models/gemini-2.5-flash-preview-tts Aoede
+apollo11 Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.56, 7.45], 't1': 10.47} 
+apollo11 Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.72, 7.77], 't1': 11.75} 
+apollo11 Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 0.98, 6.46], 't1': 8.02} 
+apollo11 Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.39, 5.84], 't1': 8.0} 
+apollo11 Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.16, 9.26], 't1': 10.73} 
+apollo11 fertig models/gemini-2.5-flash-preview-tts Charon
+vulkan Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.18, 8.37], 't1': 9.5} 
+vulkan Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.32, 6.44], 't1': 8.88} 
+vulkan Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.94, 4.42], 't1': 7.34} 
+vulkan Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.66, 5.23], 't1': 10.13} 
+vulkan Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.83, 5.3], 't1': 8.67} 
+vulkan fertig models/gemini-2.5-flash-preview-tts Charon
+FERTIG 15 von 15
