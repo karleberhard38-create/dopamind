@@ -70,5 +70,49 @@
    "t": "Umweltbundesamt: Treibhauseffekt",
    "u": "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/treibhaus-v0.mp3",
+   "at": [
+    0,
+    3.62
+   ],
+   "t1": 7.5
+  },
+  {
+   "src": "audio/treibhaus-v1.mp3",
+   "at": [
+    0,
+    4.5,
+    6.35
+   ],
+   "t1": 9.15
+  },
+  {
+   "src": "audio/treibhaus-v2.mp3",
+   "at": [
+    0,
+    3.93
+   ],
+   "t1": 9.3
+  },
+  {
+   "src": "audio/treibhaus-v3.mp3",
+   "at": [
+    0,
+    2.6
+   ],
+   "t1": 6.46
+  },
+  {
+   "src": "audio/treibhaus-v4.mp3",
+   "at": [
+    0,
+    2.42
+   ],
+   "t1": 6.04
+  }
+ ],
+ "voiceName": "Bodi"
 }

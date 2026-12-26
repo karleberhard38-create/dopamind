@@ -70,5 +70,49 @@
    "t": "Umweltbundesamt: Trinkwasser",
    "u": "https://www.umweltbundesamt.de/themen/trinkwasser-das-beste-lebensmittel"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/leitungswasser-v0.mp3",
+   "at": [
+    0,
+    4.32
+   ],
+   "t1": 6.4
+  },
+  {
+   "src": "audio/leitungswasser-v1.mp3",
+   "at": [
+    0,
+    2.22
+   ],
+   "t1": 5.3
+  },
+  {
+   "src": "audio/leitungswasser-v2.mp3",
+   "at": [
+    0,
+    2.32,
+    5.31
+   ],
+   "t1": 7.55
+  },
+  {
+   "src": "audio/leitungswasser-v3.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.82
+  },
+  {
+   "src": "audio/leitungswasser-v4.mp3",
+   "at": [
+    0,
+    3.61,
+    5.68
+   ],
+   "t1": 7.74
+  }
+ ],
+ "voiceName": "Leda"
 }

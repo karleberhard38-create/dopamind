@@ -71,5 +71,50 @@
    "t": "Case Western Reserve University",
    "u": "https://case.edu/news/anatomys-darin-croft-explains-why-adults-have-nearly-100-fewer-bones-when-they-are-born"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/knochen-v0.mp3",
+   "at": [
+    0,
+    3.52
+   ],
+   "t1": 5.8
+  },
+  {
+   "src": "audio/knochen-v1.mp3",
+   "at": [
+    0,
+    2.38,
+    4.76
+   ],
+   "t1": 5.82
+  },
+  {
+   "src": "audio/knochen-v2.mp3",
+   "at": [
+    0,
+    2.34
+   ],
+   "t1": 5.39
+  },
+  {
+   "src": "audio/knochen-v3.mp3",
+   "at": [
+    0,
+    4.65
+   ],
+   "t1": 6.12
+  },
+  {
+   "src": "audio/knochen-v4.mp3",
+   "at": [
+    0,
+    3.21,
+    5.8
+   ],
+   "t1": 9.03
+  }
+ ],
+ "voiceName": "Bodi"
 }

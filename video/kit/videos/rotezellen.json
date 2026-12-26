@@ -69,5 +69,48 @@
    "t": "MSD Manual: Bildung der roten Blutkörperchen",
    "u": "https://www.msdmanuals.com/de/profi/hämatologie-und-onkologie/untersuchung-des-anämischen-patienten/bildung-der-roten-blutkörperchen"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/rotezellen-v0.mp3",
+   "at": [
+    0,
+    5.92
+   ],
+   "t1": 7.48
+  },
+  {
+   "src": "audio/rotezellen-v1.mp3",
+   "at": [
+    0,
+    2.25
+   ],
+   "t1": 3.94
+  },
+  {
+   "src": "audio/rotezellen-v2.mp3",
+   "at": [
+    0,
+    3.24
+   ],
+   "t1": 7.97
+  },
+  {
+   "src": "audio/rotezellen-v3.mp3",
+   "at": [
+    0,
+    4.53
+   ],
+   "t1": 7.0
+  },
+  {
+   "src": "audio/rotezellen-v4.mp3",
+   "at": [
+    0,
+    5.62
+   ],
+   "t1": 8.79
+  }
+ ],
+ "voiceName": "Charon"
 }

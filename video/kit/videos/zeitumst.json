@@ -70,5 +70,49 @@
    "t": "BMWE: Fragen zur Zeitumstellung",
    "u": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/FAQ/zeitumstellung/faq-zeitumstellung.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/zeitumst-v0.mp3",
+   "at": [
+    0,
+    3.93
+   ],
+   "t1": 6.7
+  },
+  {
+   "src": "audio/zeitumst-v1.mp3",
+   "at": [
+    0,
+    4.43
+   ],
+   "t1": 6.79
+  },
+  {
+   "src": "audio/zeitumst-v2.mp3",
+   "at": [
+    0,
+    4.94
+   ],
+   "t1": 7.03
+  },
+  {
+   "src": "audio/zeitumst-v3.mp3",
+   "at": [
+    0,
+    5.15
+   ],
+   "t1": 7.43
+  },
+  {
+   "src": "audio/zeitumst-v4.mp3",
+   "at": [
+    0,
+    3.12,
+    6.32
+   ],
+   "t1": 8.87
+  }
+ ],
+ "voiceName": "Bodi"
 }

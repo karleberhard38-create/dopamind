@@ -68,5 +68,47 @@
    "t": "Verbraucherzentrale: Einwegpfand",
    "u": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/fragen-und-antworten-alles-zum-einwegpfand-und-dosenpfand-11505"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/einwegpfand-v0.mp3",
+   "at": [
+    0,
+    4.31
+   ],
+   "t1": 7.68
+  },
+  {
+   "src": "audio/einwegpfand-v1.mp3",
+   "at": [
+    0,
+    5.29
+   ],
+   "t1": 8.02
+  },
+  {
+   "src": "audio/einwegpfand-v2.mp3",
+   "at": [
+    0,
+    1.39
+   ],
+   "t1": 5.79
+  },
+  {
+   "src": "audio/einwegpfand-v3.mp3",
+   "at": [
+    0,
+    2.72
+   ],
+   "t1": 6.37
+  },
+  {
+   "src": "audio/einwegpfand-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 5.83
+  }
+ ],
+ "voiceName": "Bodi"
 }

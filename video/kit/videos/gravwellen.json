@@ -75,5 +75,50 @@
    "t": "DLR: LISA",
    "u": "https://www.dlr.de/de/ar/themen-missionen/weltraumforschung/erkundung-des-weltraums/entstehung-des-universums/lisa"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/gravwellen-v0.mp3",
+   "at": [
+    0,
+    2.97,
+    8.57
+   ],
+   "t1": 11.83
+  },
+  {
+   "src": "audio/gravwellen-v1.mp3",
+   "at": [
+    0,
+    3.34
+   ],
+   "t1": 6.96
+  },
+  {
+   "src": "audio/gravwellen-v2.mp3",
+   "at": [
+    0,
+    0.68
+   ],
+   "t1": 5.9
+  },
+  {
+   "src": "audio/gravwellen-v3.mp3",
+   "at": [
+    0,
+    3.84,
+    6.24
+   ],
+   "t1": 8.89
+  },
+  {
+   "src": "audio/gravwellen-v4.mp3",
+   "at": [
+    0,
+    4.17
+   ],
+   "t1": 6.96
+  }
+ ],
+ "voiceName": "Aoede"
 }

@@ -70,5 +70,49 @@
    "t": "DPMA: Rosalind Franklin",
    "u": "https://dpma.de/dpma/veroeffentlichungen/patentefrauen/rosalindfranklin/index.html"
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/doppelhelix-v0.mp3",
+   "at": [
+    0,
+    3.26
+   ],
+   "t1": 4.88
+  },
+  {
+   "src": "audio/doppelhelix-v1.mp3",
+   "at": [
+    0
+   ],
+   "t1": 2.76
+  },
+  {
+   "src": "audio/doppelhelix-v2.mp3",
+   "at": [
+    0,
+    3.67
+   ],
+   "t1": 4.8
+  },
+  {
+   "src": "audio/doppelhelix-v3.mp3",
+   "at": [
+    0,
+    2.31,
+    4.72
+   ],
+   "t1": 6.19
+  },
+  {
+   "src": "audio/doppelhelix-v4.mp3",
+   "at": [
+    0,
+    3.53,
+    6.25
+   ],
+   "t1": 8.2
+  }
+ ],
+ "voiceName": "Puck"
 }
