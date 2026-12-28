@@ -1,0 +1,116 @@
+{
+ "title": "Was steckt wirklich im Kamelhöcker?",
+ "k": "Tiere",
+ "pal": [
+  "#1e140a",
+  "#3a2814",
+  "#5a3e20"
+ ],
+ "quiz": [
+  "Wozu dient der Kamelhöcker hauptsächlich?",
+  "Er speichert Fett als Energiereserve",
+  "Er speichert Wasser für die Wüste",
+  "Er schützt die Wirbelsäule vor Schlägen"
+ ],
+ "sources": [
+  {
+   "t": "Planet Wissen: Kamele",
+   "u": "https://www.planet-wissen.de/natur/wildtiere/kamele/pwieueberlebenskuenstlerinderwueste100.html"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "camel",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Viele denken, im Höcker ist *Wasser*.",
+    "Falsch. Darin steckt *Fett*."
+   ]
+  },
+  {
+   "block": "camel",
+   "p": {
+    "mode": "fat"
+   },
+   "lines": [
+    "Das Fett ist eine *Energiereserve* für magere Zeiten.",
+    "Und weil es nur oben liegt, kann der restliche Körper *Wärme besser abgeben*."
+   ]
+  },
+  {
+   "block": "camel",
+   "p": {
+    "mode": "drink"
+   },
+   "lines": [
+    "Das Wasser ist im Blut und im Gewebe.",
+    "Findet ein Kamel Wasser, trinkt es in wenigen Minuten *über 100 Liter*."
+   ]
+  },
+  {
+   "block": "camel",
+   "p": {
+    "mode": "cells"
+   },
+   "lines": [
+    "Das schafft kaum ein anderes Tier.",
+    "Kamele haben *ovale* rote Blutkörperchen, die so viel Wasser aushalten."
+   ]
+  },
+  {
+   "block": "camel",
+   "p": {
+    "mode": "temp"
+   },
+   "lines": [
+    "Und tagsüber lässt das Kamel seinen Körper heißer werden.",
+    "So muss es weniger *schwitzen* und spart Wasser."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/kamel-v0.mp3",
+   "at": [
+    0,
+    2.42
+   ],
+   "t1": 4.2
+  },
+  {
+   "src": "audio/kamel-v1.mp3",
+   "at": [
+    0,
+    3.76
+   ],
+   "t1": 7.85
+  },
+  {
+   "src": "audio/kamel-v2.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 7.8
+  },
+  {
+   "src": "audio/kamel-v3.mp3",
+   "at": [
+    0,
+    2.47
+   ],
+   "t1": 6.53
+  },
+  {
+   "src": "audio/kamel-v4.mp3",
+   "at": [
+    0,
+    3.71
+   ],
+   "t1": 6.0
+  }
+ ],
+ "voiceName": "Bodi"
+}

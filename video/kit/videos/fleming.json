@@ -1,0 +1,116 @@
+{
+ "title": "Wie Schimmel die Medizin veränderte",
+ "k": "Geschichte",
+ "pal": [
+  "#0e1a14",
+  "#1a3024",
+  "#284a38"
+ ],
+ "quiz": [
+  "Was bemerkte Fleming auf der Schale?",
+  "Rund um den Schimmel wuchsen keine Bakterien",
+  "Der Schimmel färbte die Bakterien blau",
+  "Die Bakterien fraßen den Schimmel auf"
+ ],
+ "sources": [
+  {
+   "t": "Nobelpreis 1945 Medizin",
+   "u": "https://www.nobelprize.org/prizes/medicine/1945/summary/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "fleming",
+   "p": {
+    "mode": "lab"
+   },
+   "lines": [
+    "London, 1928. *Alexander Fleming* kommt aus dem Urlaub zurück.",
+    "Er hatte Bakterienschalen herumstehen lassen."
+   ]
+  },
+  {
+   "block": "fleming",
+   "p": {
+    "mode": "mold"
+   },
+   "lines": [
+    "Auf einer Schale wächst ein *Schimmelpilz*.",
+    "Und rund um den Pilz sind die Bakterien *verschwunden*."
+   ]
+  },
+  {
+   "block": "fleming",
+   "p": {
+    "mode": "why"
+   },
+   "lines": [
+    "Der Pilz gibt einen Stoff ab, der Bakterien tötet.",
+    "Fleming nennt ihn *Penicillin*."
+   ]
+  },
+  {
+   "block": "fleming",
+   "p": {
+    "mode": "war"
+   },
+   "lines": [
+    "Erst über zehn Jahre später gelingt es anderen Forschern, es in großer Menge herzustellen.",
+    "Im Zweiten Weltkrieg rettet es viele *Verwundete*."
+   ]
+  },
+  {
+   "block": "fleming",
+   "p": {
+    "mode": "nobel"
+   },
+   "lines": [
+    "1945 gibt es den *Nobelpreis*.",
+    "Für Fleming, Howard Florey und Ernst Chain."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/fleming-v0.mp3",
+   "at": [
+    0,
+    5.96
+   ],
+   "t1": 8.32
+  },
+  {
+   "src": "audio/fleming-v1.mp3",
+   "at": [
+    0,
+    3.32
+   ],
+   "t1": 6.11
+  },
+  {
+   "src": "audio/fleming-v2.mp3",
+   "at": [
+    0,
+    4.04
+   ],
+   "t1": 5.7
+  },
+  {
+   "src": "audio/fleming-v3.mp3",
+   "at": [
+    0,
+    6.11
+   ],
+   "t1": 9.28
+  },
+  {
+   "src": "audio/fleming-v4.mp3",
+   "at": [
+    0,
+    3.83
+   ],
+   "t1": 6.63
+  }
+ ],
+ "voiceName": "Leda"
+}

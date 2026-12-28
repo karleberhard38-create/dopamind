@@ -1,0 +1,116 @@
+{
+ "title": "Warum zählt man im Tennis 15, 30, 40?",
+ "k": "Sport",
+ "pal": [
+  "#0a1e14",
+  "#14382a",
+  "#1e5a3c"
+ ],
+ "quiz": [
+  "Was gilt beim Einstand im Tennis?",
+  "Man braucht zwei Punkte Vorsprung",
+  "Der nächste Punkt entscheidet sofort",
+  "Der Aufschläger gewinnt automatisch"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Tennis-Zählweise",
+   "u": "https://de.wikipedia.org/wiki/Tennis#Z%C3%A4hlweise"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "tennis",
+   "p": {
+    "mode": "count"
+   },
+   "lines": [
+    "Null, *15, 30, 40*, Spiel.",
+    "Kein anderer Sport zählt so seltsam."
+   ]
+  },
+  {
+   "block": "tennis",
+   "p": {
+    "mode": "clock"
+   },
+   "lines": [
+    "Eine beliebte Erklärung: eine *Uhr* mit Viertelstunden.",
+    "15, 30, 45 Minuten, und bei 60 ist das Spiel gewonnen."
+   ]
+  },
+  {
+   "block": "tennis",
+   "p": {
+    "mode": "forty"
+   },
+   "lines": [
+    "Aus 45 wurde vermutlich *40*, weil es kürzer ist.",
+    "Ganz sicher weiß das aber niemand."
+   ]
+  },
+  {
+   "block": "tennis",
+   "p": {
+    "mode": "deuce"
+   },
+   "lines": [
+    "Beim Einstand braucht man *zwei Punkte* Vorsprung.",
+    "Das englische Wort Deuce kommt wohl vom französischen *à deux*."
+   ]
+  },
+  {
+   "block": "tennis",
+   "p": {
+    "mode": "love"
+   },
+   "lines": [
+    "Und Null heißt auf Englisch *Love*.",
+    "Eine Theorie: vom französischen *l’œuf*, das Ei, weil eine Null wie ein Ei aussieht."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/tennispunkte-v0.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 5.92
+  },
+  {
+   "src": "audio/tennispunkte-v1.mp3",
+   "at": [
+    0,
+    3.03
+   ],
+   "t1": 7.77
+  },
+  {
+   "src": "audio/tennispunkte-v2.mp3",
+   "at": [
+    0,
+    3.7
+   ],
+   "t1": 5.19
+  },
+  {
+   "src": "audio/tennispunkte-v3.mp3",
+   "at": [
+    0,
+    3.72
+   ],
+   "t1": 6.94
+  },
+  {
+   "src": "audio/tennispunkte-v4.mp3",
+   "at": [
+    0,
+    3.1
+   ],
+   "t1": 8.08
+  }
+ ],
+ "voiceName": "Bodi"
+}

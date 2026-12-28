@@ -1,0 +1,116 @@
+{
+ "title": "Warum fällt die ISS nicht runter?",
+ "k": "Weltall",
+ "pal": [
+  "#05081a",
+  "#0c1430",
+  "#16204a"
+ ],
+ "quiz": [
+  "Warum schweben Astronauten in der ISS?",
+  "Sie fallen zusammen mit der Station um die Erde",
+  "Weil es dort oben keine Schwerkraft gibt",
+  "Weil die Station sich um sich selbst dreht"
+ ],
+ "sources": [
+  {
+   "t": "ESA: Internationale Raumstation",
+   "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "iss",
+   "p": {
+    "mode": "height"
+   },
+   "lines": [
+    "Die Raumstation ISS fliegt rund *400 Kilometer* über uns.",
+    "Dort ist die Schwerkraft fast so stark wie am Boden."
+   ]
+  },
+  {
+   "block": "iss",
+   "p": {
+    "mode": "fall"
+   },
+   "lines": [
+    "Die ISS *fällt* also ständig.",
+    "Aber sie ist so schnell, dass sie immer an der Erde *vorbeifällt*."
+   ]
+  },
+  {
+   "block": "iss",
+   "p": {
+    "mode": "speed"
+   },
+   "lines": [
+    "Dafür braucht sie rund *28.000 Kilometer* pro Stunde.",
+    "Einmal um die Erde dauert etwa *90 Minuten*."
+   ]
+  },
+  {
+   "block": "iss",
+   "p": {
+    "mode": "float"
+   },
+   "lines": [
+    "Darum schweben die Astronauten.",
+    "Sie fallen mit der Station *gemeinsam*, nicht weil keine Schwerkraft da ist."
+   ]
+  },
+  {
+   "block": "iss",
+   "p": {
+    "mode": "boost"
+   },
+   "lines": [
+    "Ganz oben gibt es noch ein bisschen Luft, die bremst.",
+    "Darum muss die ISS regelmäßig mit Triebwerken *angehoben* werden."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/iss-v0.mp3",
+   "at": [
+    0,
+    4.57
+   ],
+   "t1": 7.21
+  },
+  {
+   "src": "audio/iss-v1.mp3",
+   "at": [
+    0,
+    2.46
+   ],
+   "t1": 5.62
+  },
+  {
+   "src": "audio/iss-v2.mp3",
+   "at": [
+    0,
+    4.69
+   ],
+   "t1": 7.28
+  },
+  {
+   "src": "audio/iss-v3.mp3",
+   "at": [
+    0,
+    2.44
+   ],
+   "t1": 6.4
+  },
+  {
+   "src": "audio/iss-v4.mp3",
+   "at": [
+    0,
+    3.63
+   ],
+   "t1": 7.41
+  }
+ ],
+ "voiceName": "Aoede"
+}
