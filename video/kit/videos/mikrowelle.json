@@ -1,0 +1,75 @@
+{
+ "title": "Wie macht die Mikrowelle Essen warm?",
+ "k": "Alltag",
+ "pal": [
+  "#141024",
+  "#2a2050",
+  "#3d2f6e"
+ ],
+ "quiz": [
+  "Was erwärmt die Mikrowelle vor allem?",
+  "Wassermoleküle, die von den Wellen hin und her gedreht werden",
+  "Die Luft im Garraum, die dann das Essen erhitzt",
+  "Das Metall der Wände, das die Hitze abstrahlt"
+ ],
+ "sources": [
+  {
+   "t": "IEEE Spectrum: A history of the microwave oven",
+   "u": "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "micro",
+   "p": {
+    "mode": "pocket"
+   },
+   "lines": [
+    "Um 1945 steht ein Ingenieur vor einem Radargerät.",
+    "Plötzlich ist der *Schokoriegel* in seiner Tasche geschmolzen."
+   ]
+  },
+  {
+   "block": "micro",
+   "p": {
+    "mode": "waves"
+   },
+   "lines": [
+    "Das Gerät sendet *Mikrowellen* aus.",
+    "In der Mikrowelle schwingen sie rund *2,4 Milliarden Mal* pro Sekunde."
+   ]
+  },
+  {
+   "block": "micro",
+   "p": {
+    "mode": "water"
+   },
+   "lines": [
+    "Wassermoleküle haben ein Plus- und ein Minus-Ende.",
+    "Die Wellen zerren sie ständig *hin und her*.",
+    "Diese Bewegung wird zu *Wärme*."
+   ]
+  },
+  {
+   "block": "micro",
+   "p": {
+    "mode": "depth"
+   },
+   "lines": [
+    "Die Wellen dringen nur ein paar *Zentimeter* tief ein.",
+    "Das Innere wird von außen nach innen mit erwärmt.",
+    "Darum soll man zwischendurch *umrühren*."
+   ]
+  },
+  {
+   "block": "micro",
+   "p": {
+    "mode": "first"
+   },
+   "lines": [
+    "Die erste Mikrowelle war fast *zwei Meter* hoch.",
+    "Sie wog rund *340 Kilo*."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "title": "Folgen Sonnenblumen wirklich der Sonne?",
+ "k": "Natur",
+ "pal": [
+  "#0d1a2e",
+  "#1a3050",
+  "#2a4a70"
+ ],
+ "quiz": [
+  "Warum schauen erwachsene Sonnenblumen nach Osten?",
+  "Die Morgensonne wärmt sie und lockt mehr Insekten an",
+  "Weil sie dort am meisten Regen abbekommen",
+  "Weil sie sich nachts an den Mond hängen"
+ ],
+ "sources": [
+  {
+   "t": "UC Davis: Sunflowers Move by the Clock",
+   "u": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "sunfl",
+   "p": {
+    "mode": "young"
+   },
+   "lines": [
+    "Junge Sonnenblumen tun das wirklich.",
+    "Morgens schauen sie nach *Osten*, abends nach *Westen*."
+   ]
+  },
+  {
+   "block": "sunfl",
+   "p": {
+    "mode": "night"
+   },
+   "lines": [
+    "Und nachts drehen sie sich *zurück* nach Osten.",
+    "Gesteuert von einer *inneren Uhr*."
+   ]
+  },
+  {
+   "block": "sunfl",
+   "p": {
+    "mode": "grow"
+   },
+   "lines": [
+    "Der Trick: Tagsüber wächst die *Ostseite* des Stängels schneller, nachts die Westseite."
+   ]
+  },
+  {
+   "block": "sunfl",
+   "p": {
+    "mode": "old"
+   },
+   "lines": [
+    "Erwachsene Blüten hören damit auf.",
+    "Sie bleiben fest nach *Osten* ausgerichtet."
+   ]
+  },
+  {
+   "block": "sunfl",
+   "p": {
+    "mode": "bees"
+   },
+   "lines": [
+    "Der Grund: Die Morgensonne wärmt sie früh auf.",
+    "Warme Blüten bekamen im Versuch *fünfmal so viel* Besuch von Insekten."
+   ]
+  }
+ ]
+}

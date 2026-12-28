@@ -1,0 +1,74 @@
+{
+ "title": "Warum werden Blätter im Herbst bunt?",
+ "k": "Natur",
+ "pal": [
+  "#1e1208",
+  "#3a2410",
+  "#5a3a18"
+ ],
+ "quiz": [
+  "Woher kommt das Gelb im Herbstlaub?",
+  "Es war schon im Blatt und wird sichtbar, wenn das Grün verschwindet",
+  "Der Frost färbt die Blätter gelb",
+  "Der Baum malt die Blätter mit neuem Farbstoff gelb an"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Laubfärbung",
+   "u": "https://de.wikipedia.org/wiki/Laubf%C3%A4rbung"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "leaf",
+   "p": {
+    "mode": "green"
+   },
+   "lines": [
+    "Im Sommer ist ein Blatt voller *Chlorophyll*.",
+    "Der grüne Farbstoff fängt Sonnenlicht für die Fotosynthese."
+   ]
+  },
+  {
+   "block": "leaf",
+   "p": {
+    "mode": "hidden"
+   },
+   "lines": [
+    "Darunter stecken schon das ganze Jahr *Gelb und Orange*.",
+    "Man sieht sie nur nicht, weil das Grün sie überdeckt."
+   ]
+  },
+  {
+   "block": "leaf",
+   "p": {
+    "mode": "save"
+   },
+   "lines": [
+    "Im Herbst baut der Baum das Chlorophyll *ab*.",
+    "Wertvolle Stoffe wie Stickstoff holt er zurück in Stamm und Wurzeln."
+   ]
+  },
+  {
+   "block": "leaf",
+   "p": {
+    "mode": "red"
+   },
+   "lines": [
+    "Das Rot entsteht dagegen *neu*.",
+    "Manche Bäume bilden dafür im Herbst extra Farbstoffe."
+   ]
+  },
+  {
+   "block": "leaf",
+   "p": {
+    "mode": "fall"
+   },
+   "lines": [
+    "Danach wirft der Baum die Blätter ab.",
+    "Im Winter kommt er an das gefrorene Wasser im Boden kaum heran.",
+    "Ohne Blätter *verdunstet* er viel weniger."
+   ]
+  }
+ ]
+}

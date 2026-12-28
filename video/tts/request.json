@@ -2,74 +2,8 @@
  "voice": "Bodi",
  "videos": [
   {
-   "id": "wunderbern",
-   "script": "video/kit/videos/wunderbern.json",
-   "tries": [
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Leda"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Leda"
-    ]
-   ]
-  },
-  {
-   "id": "hansebund",
-   "script": "video/kit/videos/hansebund.json",
-   "tries": [
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Puck"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Puck"
-    ]
-   ]
-  },
-  {
-   "id": "mauerfall",
-   "script": "video/kit/videos/mauerfall.json",
-   "tries": [
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Aoede"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Aoede"
-    ]
-   ]
-  },
-  {
-   "id": "knochen",
-   "script": "video/kit/videos/knochen.json",
+   "id": "mikrowelle",
+   "script": "video/kit/videos/mikrowelle.json",
    "tries": [
     [
      "models/gemini-3.8-flash-lite-tts",
@@ -90,8 +24,8 @@
    ]
   },
   {
-   "id": "rotezellen",
-   "script": "video/kit/videos/rotezellen.json",
+   "id": "kuehlschrank",
+   "script": "video/kit/videos/kuehlschrank.json",
    "tries": [
     [
      "models/gemini-2.5-flash-preview-tts",
@@ -112,8 +46,8 @@
    ]
   },
   {
-   "id": "gaensehaut",
-   "script": "video/kit/videos/gaensehaut.json",
+   "id": "muskelkater",
+   "script": "video/kit/videos/muskelkater.json",
    "tries": [
     [
      "models/gemini-3.8-flash-lite-tts",
@@ -134,8 +68,8 @@
    ]
   },
   {
-   "id": "doppelhelix",
-   "script": "video/kit/videos/doppelhelix.json",
+   "id": "blinderfleck",
+   "script": "video/kit/videos/blinderfleck.json",
    "tries": [
     [
      "models/gemini-2.5-flash-preview-tts",
@@ -156,8 +90,8 @@
    ]
   },
   {
-   "id": "zeitumst",
-   "script": "video/kit/videos/zeitumst.json",
+   "id": "kamel",
+   "script": "video/kit/videos/kamel.json",
    "tries": [
     [
      "models/gemini-3.8-flash-lite-tts",
@@ -178,8 +112,8 @@
    ]
   },
   {
-   "id": "schaltjahr",
-   "script": "video/kit/videos/schaltjahr.json",
+   "id": "herbstlaub",
+   "script": "video/kit/videos/herbstlaub.json",
    "tries": [
     [
      "models/gemini-2.5-flash-preview-tts",
@@ -200,8 +134,8 @@
    ]
   },
   {
-   "id": "einwegpfand",
-   "script": "video/kit/videos/einwegpfand.json",
+   "id": "sonnenblume",
+   "script": "video/kit/videos/sonnenblume.json",
    "tries": [
     [
      "models/gemini-3.8-flash-lite-tts",
@@ -222,8 +156,8 @@
    ]
   },
   {
-   "id": "leitungswasser",
-   "script": "video/kit/videos/leitungswasser.json",
+   "id": "fleming",
+   "script": "video/kit/videos/fleming.json",
    "tries": [
     [
      "models/gemini-2.5-flash-preview-tts",
@@ -244,8 +178,8 @@
    ]
   },
   {
-   "id": "treibhaus",
-   "script": "video/kit/videos/treibhaus.json",
+   "id": "tennispunkte",
+   "script": "video/kit/videos/tennispunkte.json",
    "tries": [
     [
      "models/gemini-3.8-flash-lite-tts",
@@ -266,8 +200,8 @@
    ]
   },
   {
-   "id": "gravwellen",
-   "script": "video/kit/videos/gravwellen.json",
+   "id": "iss",
+   "script": "video/kit/videos/iss.json",
    "tries": [
     [
      "models/gemini-2.5-flash-preview-tts",
@@ -284,55 +218,9 @@
     [
      "models/gemini-2.5-pro-preview-tts",
      "Aoede"
-    ]
-   ]
-  },
-  {
-   "id": "apollo11",
-   "script": "video/kit/videos/apollo11.json",
-   "force": true,
-   "tries": [
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Charon"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Charon"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ]
-   ]
-  },
-  {
-   "id": "vulkan",
-   "script": "video/kit/videos/vulkan.json",
-   "force": true,
-   "tries": [
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Charon"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Charon"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
     ]
    ]
   }
  ],
- "run": "2026-12-26"
+ "run": "2026-12-28"
 }

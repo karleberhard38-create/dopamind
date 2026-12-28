@@ -1,0 +1,73 @@
+{
+ "title": "Was ist eigentlich Muskelkater?",
+ "k": "Körper",
+ "pal": [
+  "#1a0f14",
+  "#3a1a24",
+  "#5a2a34"
+ ],
+ "quiz": [
+  "Woher kommt Muskelkater nach heutigem Wissen?",
+  "Von winzigen Rissen in den Muskelfasern",
+  "Von Milchsäure, die sich im Muskel staut",
+  "Von zu wenig Wasser im Muskel"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Muskelkater",
+   "u": "https://de.wikipedia.org/wiki/Muskelkater"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "sore",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Lange hieß es: Muskelkater kommt von *Milchsäure*.",
+    "Das gilt heute als widerlegt."
+   ]
+  },
+  {
+   "block": "sore",
+   "p": {
+    "mode": "tears"
+   },
+   "lines": [
+    "Schuld sind winzige *Risse* in den Muskelfasern.",
+    "Der Körper repariert sie mit einer kleinen *Entzündung*."
+   ]
+  },
+  {
+   "block": "sore",
+   "p": {
+    "mode": "delay"
+   },
+   "lines": [
+    "Darum kommt der Schmerz erst später.",
+    "Meist nach einem halben Tag, am stärksten nach *ein bis drei Tagen*."
+   ]
+  },
+  {
+   "block": "sore",
+   "p": {
+    "mode": "down"
+   },
+   "lines": [
+    "Besonders fies: *Bergab* laufen oder langsames Absetzen.",
+    "Dabei bremst der Muskel, während er gedehnt wird."
+   ]
+  },
+  {
+   "block": "sore",
+   "p": {
+    "mode": "adapt"
+   },
+   "lines": [
+    "Die gute Nachricht: Der Muskel *lernt dazu*.",
+    "Beim nächsten Mal fällt der Kater meist viel schwächer aus."
+   ]
+  }
+ ]
+}

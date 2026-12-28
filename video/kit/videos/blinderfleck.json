@@ -1,0 +1,73 @@
+{
+ "title": "Warum siehst du dein Loch im Auge nicht?",
+ "k": "Körper",
+ "pal": [
+  "#0d0f1e",
+  "#1a1f3a",
+  "#2a3156"
+ ],
+ "quiz": [
+  "Warum fällt dir der blinde Fleck im Alltag nicht auf?",
+  "Das Gehirn füllt die Lücke und das andere Auge deckt sie ab",
+  "Weil er nur im Dunkeln auftritt",
+  "Weil er bei Erwachsenen zuwächst"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Blinder Fleck",
+   "u": "https://de.wikipedia.org/wiki/Blinder_Fleck_(Auge)"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "blind",
+   "p": {
+    "mode": "eye"
+   },
+   "lines": [
+    "Hinten im Auge liegt die *Netzhaut* mit Millionen Sehzellen."
+   ]
+  },
+  {
+   "block": "blind",
+   "p": {
+    "mode": "hole"
+   },
+   "lines": [
+    "An einer Stelle verlässt der *Sehnerv* das Auge.",
+    "Dort gibt es keine Sehzellen, also einen *blinden Fleck*."
+   ]
+  },
+  {
+   "block": "blind",
+   "p": {
+    "mode": "test"
+   },
+   "lines": [
+    "Halte das linke Auge zu und schau auf das Kreuz.",
+    "Bewegst du dich näher, *verschwindet* der Punkt daneben."
+   ]
+  },
+  {
+   "block": "blind",
+   "p": {
+    "mode": "fill"
+   },
+   "lines": [
+    "Im Alltag merkst du davon nichts.",
+    "Das *Gehirn* füllt die Lücke mit dem, was drumherum ist.",
+    "Und das zweite Auge sieht die Stelle ja."
+   ]
+  },
+  {
+   "block": "blind",
+   "p": {
+    "mode": "who"
+   },
+   "lines": [
+    "Entdeckt hat das der Franzose *Edme Mariotte*.",
+    "Um 1660 beschrieb er ihn als Erster."
+   ]
+  }
+ ]
+}

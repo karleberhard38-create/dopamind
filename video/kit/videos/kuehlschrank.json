@@ -1,0 +1,75 @@
+{
+ "title": "Wie macht ein Kühlschrank kalt?",
+ "k": "Alltag",
+ "pal": [
+  "#0a1a24",
+  "#123040",
+  "#1d4a5e"
+ ],
+ "quiz": [
+  "Was macht ein Kühlschrank eigentlich?",
+  "Er befördert Wärme von innen nach außen",
+  "Er erzeugt Kälte und bläst sie hinein",
+  "Er saugt die warme Luft ab und ersetzt sie"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Kühlschrank",
+   "u": "https://de.wikipedia.org/wiki/K%C3%BChlschrank"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "fridge",
+   "p": {
+    "mode": "hand"
+   },
+   "lines": [
+    "Ein Kühlschrank macht eigentlich keine Kälte.",
+    "Er *pumpt Wärme* aus dem Inneren nach draußen."
+   ]
+  },
+  {
+   "block": "fridge",
+   "p": {
+    "mode": "sweat"
+   },
+   "lines": [
+    "Kennst du das Frösteln nach dem Schwimmen?",
+    "Wasser, das *verdunstet*, nimmt Wärme mit.",
+    "Genau dieser Trick steckt im Kühlschrank."
+   ]
+  },
+  {
+   "block": "fridge",
+   "p": {
+    "mode": "loop"
+   },
+   "lines": [
+    "Ein Kältemittel kreist durch Rohre.",
+    "Innen *verdampft* es und schluckt dabei Wärme."
+   ]
+  },
+  {
+   "block": "fridge",
+   "p": {
+    "mode": "compress"
+   },
+   "lines": [
+    "Der *Kompressor* presst den Dampf zusammen.",
+    "Dadurch wird er heiß.",
+    "Hinten am Gitter gibt er die Wärme an die Küche ab."
+   ]
+  },
+  {
+   "block": "fridge",
+   "p": {
+    "mode": "back"
+   },
+   "lines": [
+    "Darum ist die Rückseite eines Kühlschranks *warm*.",
+    "Und eine offene Tür kühlt die Küche nicht, sie heizt sie sogar."
+   ]
+  }
+ ]
+}
