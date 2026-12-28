@@ -71,5 +71,50 @@
     "Sie wog rund *340 Kilo*."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/mikrowelle-v0.mp3",
+   "at": [
+    0,
+    4.57
+   ],
+   "t1": 7.37
+  },
+  {
+   "src": "audio/mikrowelle-v1.mp3",
+   "at": [
+    0,
+    2.84
+   ],
+   "t1": 7.06
+  },
+  {
+   "src": "audio/mikrowelle-v2.mp3",
+   "at": [
+    0,
+    3.41,
+    5.9
+   ],
+   "t1": 7.55
+  },
+  {
+   "src": "audio/mikrowelle-v3.mp3",
+   "at": [
+    0,
+    3.37,
+    6.47
+   ],
+   "t1": 7.93
+  },
+  {
+   "src": "audio/mikrowelle-v4.mp3",
+   "at": [
+    0,
+    3.41
+   ],
+   "t1": 5.54
+  }
+ ],
+ "voiceName": "Bodi"
 }

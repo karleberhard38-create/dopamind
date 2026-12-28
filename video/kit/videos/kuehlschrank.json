@@ -71,5 +71,50 @@
     "Und eine offene Tür kühlt die Küche nicht, sie heizt sie sogar."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/kuehlschrank-v0.mp3",
+   "at": [
+    0,
+    3.08
+   ],
+   "t1": 5.42
+  },
+  {
+   "src": "audio/kuehlschrank-v1.mp3",
+   "at": [
+    0,
+    2.68,
+    5.08
+   ],
+   "t1": 6.97
+  },
+  {
+   "src": "audio/kuehlschrank-v2.mp3",
+   "at": [
+    0,
+    2.65
+   ],
+   "t1": 4.86
+  },
+  {
+   "src": "audio/kuehlschrank-v3.mp3",
+   "at": [
+    0,
+    2.57,
+    4.15
+   ],
+   "t1": 6.59
+  },
+  {
+   "src": "audio/kuehlschrank-v4.mp3",
+   "at": [
+    0,
+    3.02
+   ],
+   "t1": 6.21
+  }
+ ],
+ "voiceName": "Charon"
 }

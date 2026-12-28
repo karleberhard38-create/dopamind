@@ -69,5 +69,48 @@
     "So muss es weniger *schwitzen* und spart Wasser."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/kamel-v0.mp3",
+   "at": [
+    0,
+    2.42
+   ],
+   "t1": 4.2
+  },
+  {
+   "src": "audio/kamel-v1.mp3",
+   "at": [
+    0,
+    3.76
+   ],
+   "t1": 7.85
+  },
+  {
+   "src": "audio/kamel-v2.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 7.8
+  },
+  {
+   "src": "audio/kamel-v3.mp3",
+   "at": [
+    0,
+    2.47
+   ],
+   "t1": 6.53
+  },
+  {
+   "src": "audio/kamel-v4.mp3",
+   "at": [
+    0,
+    3.71
+   ],
+   "t1": 6.0
+  }
+ ],
+ "voiceName": "Bodi"
 }
