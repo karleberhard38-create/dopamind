@@ -1,93 +1,58 @@
 TTS-Modelle: ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-2.5-pro-preview-tts']
 Reihenfolge ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview'] Bodi
-wunderbern Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.0, 7.01], 't1': 10.31} 
-wunderbern Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.39], 't1': 5.64} 
-wunderbern Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.03], 't1': 7.13} 
-wunderbern Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.81], 't1': 9.64} 
-wunderbern Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.79, 8.89], 't1': 11.18} 
-wunderbern fertig models/gemini-2.5-flash-preview-tts Leda
-hansebund Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.13, 7.97], 't1': 11.75} 
-hansebund Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.69], 't1': 7.29} 
-hansebund Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.5, 7.07], 't1': 10.23} 
-hansebund Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.17, 7.16], 't1': 11.4} 
-hansebund Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.56, 7.07], 't1': 9.95} Knacken
-hansebund fertig models/gemini-3.8-flash-lite-tts Bodi
-mauerfall Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 6.47], 't1': 9.84} 
-mauerfall Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.81, 4.84], 't1': 7.15} 
-mauerfall Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 5.47], 't1': 7.86} 
-mauerfall Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 6.02, 7.03], 't1': 7.87} 
-mauerfall Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.53], 't1': 6.48} 
-mauerfall fertig models/gemini-2.5-flash-preview-tts Aoede
-knochen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.52], 't1': 5.8} 
-knochen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.38, 4.76], 't1': 5.82} 
-knochen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.34], 't1': 5.39} 
-knochen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.65], 't1': 6.12} 
-knochen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.21, 5.8], 't1': 9.03} Knacken
-knochen fertig models/gemini-3.8-flash-lite-tts Bodi
-rotezellen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.92], 't1': 7.48} 
-rotezellen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.25], 't1': 3.94} 
-rotezellen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.24], 't1': 7.97} 
-rotezellen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.53], 't1': 7.0} 
-rotezellen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.62], 't1': 8.79} 
-rotezellen fertig models/gemini-2.5-flash-preview-tts Charon
-gaensehaut Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.39], 't1': 4.14} 
-gaensehaut Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 1.72], 't1': 6.98} 
-gaensehaut Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.1], 't1': 6.69} 
-gaensehaut Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.27], 't1': 8.99} 
-gaensehaut Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.98], 't1': 7.69} Knacken
-gaensehaut fertig models/gemini-3.8-flash-lite-tts Bodi
-doppelhelix Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.26], 't1': 4.88} 
-doppelhelix Szene 1 geschnitten {'src': 's1.mp3', 'at': [0], 't1': 2.76} 
-doppelhelix Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.67], 't1': 4.8} 
-doppelhelix Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.31, 4.72], 't1': 6.19} 
-doppelhelix Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.53, 6.25], 't1': 8.2} 
-doppelhelix fertig models/gemini-2.5-flash-preview-tts Puck
-zeitumst Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.93], 't1': 6.7} 
-zeitumst Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.43], 't1': 6.79} 
-zeitumst Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.94], 't1': 7.03} 
-zeitumst Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.15], 't1': 7.43} 
-zeitumst Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.12, 6.32], 't1': 8.87} Knacken
-zeitumst fertig models/gemini-3.8-flash-lite-tts Bodi
-schaltjahr Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.73], 't1': 6.2} 
-schaltjahr Szene 1 geschnitten {'src': 's1.mp3', 'at': [0], 't1': 4.72} 
-schaltjahr Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.92], 't1': 5.17} 
-schaltjahr Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.73], 't1': 6.77} 
-schaltjahr Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.4, 3.73], 't1': 8.55} 
-schaltjahr fertig models/gemini-2.5-flash-preview-tts Kore
-einwegpfand Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.31], 't1': 7.68} 
-einwegpfand Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.29], 't1': 8.02} 
-einwegpfand Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 1.39], 't1': 5.79} 
-einwegpfand Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.72], 't1': 6.37} 
-einwegpfand Szene 4 geschnitten {'src': 's4.mp3', 'at': [0], 't1': 5.83} Knacken
-einwegpfand fertig models/gemini-3.8-flash-lite-tts Bodi
-leitungswasser Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.32], 't1': 6.4} 
-leitungswasser Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.22], 't1': 5.3} 
-leitungswasser Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.32, 5.31], 't1': 7.55} 
-leitungswasser Szene 3 geschnitten {'src': 's3.mp3', 'at': [0], 't1': 3.82} 
-leitungswasser Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.61, 5.68], 't1': 7.74} 
-leitungswasser fertig models/gemini-2.5-flash-preview-tts Leda
-treibhaus Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.66], 't1': 11.46} 
-treibhaus Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.45, 6.69], 't1': 8.54} 
-treibhaus Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 6.37], 't1': 7.88} 
-treibhaus Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.04], 't1': 4.27} 
-treibhaus Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.42], 't1': 6.04} Knacken
-treibhaus fertig models/gemini-3.8-flash-lite-tts Bodi
-gravwellen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.97, 8.57], 't1': 11.83} 
-gravwellen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.34], 't1': 6.96} 
-gravwellen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 0.68], 't1': 5.9} 
-gravwellen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.84, 6.24], 't1': 8.89} 
-gravwellen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.17], 't1': 6.96} 
-gravwellen fertig models/gemini-2.5-flash-preview-tts Aoede
-apollo11 Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.56, 7.45], 't1': 10.47} 
-apollo11 Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.72, 7.77], 't1': 11.75} 
-apollo11 Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 0.98, 6.46], 't1': 8.02} 
-apollo11 Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.39, 5.84], 't1': 8.0} 
-apollo11 Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.16, 9.26], 't1': 10.73} 
-apollo11 fertig models/gemini-2.5-flash-preview-tts Charon
-vulkan Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.18, 8.37], 't1': 9.5} 
-vulkan Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.32, 6.44], 't1': 8.88} 
-vulkan Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.94, 4.42], 't1': 7.34} 
-vulkan Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.66, 5.23], 't1': 10.13} 
-vulkan Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.83, 5.3], 't1': 8.67} 
-vulkan fertig models/gemini-2.5-flash-preview-tts Charon
-FERTIG 15 von 15
+mikrowelle Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.57], 't1': 7.37} 
+mikrowelle Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.84], 't1': 7.06} 
+mikrowelle Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.41, 5.9], 't1': 7.55} 
+mikrowelle Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.37, 6.47], 't1': 7.93} 
+mikrowelle Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.41], 't1': 5.54} Knacken
+mikrowelle fertig models/gemini-3.8-flash-lite-tts Bodi
+kuehlschrank Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.08], 't1': 5.42} 
+kuehlschrank Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.68, 5.08], 't1': 6.97} 
+kuehlschrank Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.65], 't1': 4.86} 
+kuehlschrank Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.57, 4.15], 't1': 6.59} 
+kuehlschrank Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.02], 't1': 6.21} 
+kuehlschrank fertig models/gemini-2.5-flash-preview-tts Charon
+muskelkater Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 1.85], 't1': 3.1} 
+muskelkater Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.68], 't1': 7.99} 
+muskelkater Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.14], 't1': 5.77} 
+muskelkater Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.06], 't1': 8.63} 
+muskelkater Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 1.61], 't1': 4.34} Knacken
+muskelkater fertig models/gemini-3.8-flash-lite-tts Bodi
+blinderfleck Szene 0 geschnitten {'src': 's0.mp3', 'at': [0], 't1': 3.74} 
+blinderfleck Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.12], 't1': 6.25} 
+blinderfleck Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.82], 't1': 6.33} 
+blinderfleck Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.37, 5.16], 't1': 7.41} 
+blinderfleck Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.51], 't1': 6.13} 
+blinderfleck fertig models/gemini-2.5-flash-preview-tts Puck
+kamel Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.42], 't1': 4.2} 
+kamel Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.76], 't1': 7.85} 
+kamel Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.45], 't1': 7.8} 
+kamel Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.47], 't1': 6.53} 
+kamel Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.71], 't1': 6.0} Knacken
+kamel fertig models/gemini-3.8-flash-lite-tts Bodi
+herbstlaub Schnitt-Fehler ValueError('max() iterable argument is empty')
+sonnenblume Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 1.98], 't1': 4.46} 
+sonnenblume Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.9], 't1': 5.36} 
+sonnenblume Szene 2 geschnitten {'src': 's2.mp3', 'at': [0], 't1': 4.1} Knacken
+sonnenblume Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.42], 't1': 4.55} 
+sonnenblume Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.03], 't1': 7.47} Knacken
+sonnenblume fertig models/gemini-3.8-flash-lite-tts Bodi
+fleming Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.96], 't1': 8.32} 
+fleming Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.32], 't1': 6.11} 
+fleming Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.04], 't1': 5.7} 
+fleming Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 6.11], 't1': 9.28} 
+fleming Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.83], 't1': 6.63} 
+fleming fertig models/gemini-2.5-flash-preview-tts Leda
+tennispunkte Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.45], 't1': 5.92} 
+tennispunkte Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.03], 't1': 7.77} 
+tennispunkte Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.7], 't1': 5.19} Knacken
+tennispunkte Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.72], 't1': 6.94} 
+tennispunkte Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.1], 't1': 8.08} 
+tennispunkte fertig models/gemini-3.8-flash-lite-tts Bodi
+iss Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.57], 't1': 7.21} 
+iss Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.46], 't1': 5.62} 
+iss Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.69], 't1': 7.28} 
+iss Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.44], 't1': 6.4} 
+iss Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.63], 't1': 7.41} 
+iss fertig models/gemini-2.5-flash-preview-tts Aoede
+FERTIG 9 von 10
