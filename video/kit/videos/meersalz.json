@@ -69,5 +69,48 @@
     "Darum kann man dort auf dem Wasser liegen wie auf einer Luftmatratze."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/meersalz-v0.mp3",
+   "at": [
+    0,
+    2.37
+   ],
+   "t1": 4.9
+  },
+  {
+   "src": "audio/meersalz-v1.mp3",
+   "at": [
+    0,
+    3.51
+   ],
+   "t1": 6.91
+  },
+  {
+   "src": "audio/meersalz-v2.mp3",
+   "at": [
+    0,
+    3.04
+   ],
+   "t1": 5.97
+  },
+  {
+   "src": "audio/meersalz-v3.mp3",
+   "at": [
+    0,
+    3.28
+   ],
+   "t1": 7.72
+  },
+  {
+   "src": "audio/meersalz-v4.mp3",
+   "at": [
+    0,
+    3.7
+   ],
+   "t1": 6.78
+  }
+ ],
+ "voiceName": "Bodi"
 }

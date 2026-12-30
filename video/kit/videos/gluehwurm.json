@@ -69,5 +69,48 @@
     "So erkennen sie Partner der eigenen Art, wie an einem Lichtcode."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/gluehwurm-v0.mp3",
+   "at": [
+    0,
+    6.1
+   ],
+   "t1": 9.04
+  },
+  {
+   "src": "audio/gluehwurm-v1.mp3",
+   "at": [
+    0,
+    4.69
+   ],
+   "t1": 7.09
+  },
+  {
+   "src": "audio/gluehwurm-v2.mp3",
+   "at": [
+    0,
+    3.01
+   ],
+   "t1": 7.28
+  },
+  {
+   "src": "audio/gluehwurm-v3.mp3",
+   "at": [
+    0,
+    4.05
+   ],
+   "t1": 6.99
+  },
+  {
+   "src": "audio/gluehwurm-v4.mp3",
+   "at": [
+    0,
+    3.71
+   ],
+   "t1": 7.55
+  }
+ ],
+ "voiceName": "Leda"
 }

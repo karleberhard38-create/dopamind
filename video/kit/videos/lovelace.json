@@ -69,5 +69,48 @@
     "Gebaut wurde die Maschine nie. Eine Programmiersprache trägt heute ihren Namen: *Ada*."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/lovelace-v0.mp3",
+   "at": [
+    0,
+    5.71
+   ],
+   "t1": 7.59
+  },
+  {
+   "src": "audio/lovelace-v1.mp3",
+   "at": [
+    0,
+    2.41
+   ],
+   "t1": 6.08
+  },
+  {
+   "src": "audio/lovelace-v2.mp3",
+   "at": [
+    0,
+    4.98
+   ],
+   "t1": 8.12
+  },
+  {
+   "src": "audio/lovelace-v3.mp3",
+   "at": [
+    0,
+    3.8
+   ],
+   "t1": 6.14
+  },
+  {
+   "src": "audio/lovelace-v4.mp3",
+   "at": [
+    0,
+    6.33
+   ],
+   "t1": 11.22
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -69,5 +69,48 @@
     "Darum rollt es vor dem Start so lange über die Startbahn."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/flugzeug-v0.mp3",
+   "at": [
+    0,
+    4.18
+   ],
+   "t1": 6.52
+  },
+  {
+   "src": "audio/flugzeug-v1.mp3",
+   "at": [
+    0,
+    3.89
+   ],
+   "t1": 6.81
+  },
+  {
+   "src": "audio/flugzeug-v2.mp3",
+   "at": [
+    0,
+    5.22
+   ],
+   "t1": 7.83
+  },
+  {
+   "src": "audio/flugzeug-v3.mp3",
+   "at": [
+    0,
+    5.24
+   ],
+   "t1": 7.3
+  },
+  {
+   "src": "audio/flugzeug-v4.mp3",
+   "at": [
+    0,
+    3.61
+   ],
+   "t1": 6.37
+  }
+ ],
+ "voiceName": "Charon"
 }

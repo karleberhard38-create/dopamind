@@ -69,5 +69,48 @@
     "Frag auch: Was ist die *beste Alternative*, die ich dafür aufgebe?"
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/opportunitaet-v0.mp3",
+   "at": [
+    0,
+    3.96
+   ],
+   "t1": 5.79
+  },
+  {
+   "src": "audio/opportunitaet-v1.mp3",
+   "at": [
+    0,
+    4.36
+   ],
+   "t1": 6.24
+  },
+  {
+   "src": "audio/opportunitaet-v2.mp3",
+   "at": [
+    0,
+    4.55
+   ],
+   "t1": 6.06
+  },
+  {
+   "src": "audio/opportunitaet-v3.mp3",
+   "at": [
+    0,
+    2.0
+   ],
+   "t1": 6.64
+  },
+  {
+   "src": "audio/opportunitaet-v4.mp3",
+   "at": [
+    0,
+    3.48
+   ],
+   "t1": 7.01
+  }
+ ],
+ "voiceName": "Puck"
 }

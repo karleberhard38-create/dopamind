@@ -68,5 +68,47 @@
     "Eine Markierung am Rumpf zeigt, wie tief es *höchstens* eintauchen darf."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/schiff-v0.mp3",
+   "at": [
+    0,
+    3.52
+   ],
+   "t1": 6.9
+  },
+  {
+   "src": "audio/schiff-v1.mp3",
+   "at": [
+    0,
+    3.09
+   ],
+   "t1": 8.15
+  },
+  {
+   "src": "audio/schiff-v2.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.83
+  },
+  {
+   "src": "audio/schiff-v3.mp3",
+   "at": [
+    0,
+    4.7
+   ],
+   "t1": 8.22
+  },
+  {
+   "src": "audio/schiff-v4.mp3",
+   "at": [
+    0,
+    3.59
+   ],
+   "t1": 7.32
+  }
+ ],
+ "voiceName": "Kore"
 }
