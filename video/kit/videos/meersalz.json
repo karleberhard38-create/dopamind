@@ -1,0 +1,73 @@
+{
+ "title": "Warum ist das Meer salzig?",
+ "k": "Erde",
+ "pal": [
+  "#061a2a",
+  "#0c2e48",
+  "#144466"
+ ],
+ "quiz": [
+  "Warum wird das Meer salzig, obwohl Flüsse süß schmecken?",
+  "Flüsse bringen Spuren von Salz, und beim Verdunsten bleibt es im Meer zurück",
+  "Salz fällt mit dem Regen direkt ins Meer",
+  "Fische geben Salz ans Wasser ab"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Meerwasser",
+   "u": "https://de.wikipedia.org/wiki/Meerwasser"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "salt",
+   "p": {
+    "mode": "taste"
+   },
+   "lines": [
+    "Flüsse schmecken nicht salzig.",
+    "Aber genau sie bringen das Salz ins Meer."
+   ]
+  },
+  {
+   "block": "salt",
+   "p": {
+    "mode": "rock"
+   },
+   "lines": [
+    "Regen löst winzige Mengen *Salz* aus Gestein.",
+    "Flüsse tragen es mit, Jahr für Jahr, seit Jahrmillionen."
+   ]
+  },
+  {
+   "block": "salt",
+   "p": {
+    "mode": "evap"
+   },
+   "lines": [
+    "Im Meer verdunstet das Wasser in der Sonne.",
+    "Das *Salz* verdunstet aber nicht mit. Es bleibt zurück."
+   ]
+  },
+  {
+   "block": "salt",
+   "p": {
+    "mode": "amount"
+   },
+   "lines": [
+    "So hat sich im Meer *viel Salz* angesammelt.",
+    "Im Schnitt rund *35 Gramm* pro Liter, etwa zwei Esslöffel."
+   ]
+  },
+  {
+   "block": "salt",
+   "p": {
+    "mode": "dead"
+   },
+   "lines": [
+    "Im Toten Meer ist es fast *zehnmal* so viel.",
+    "Darum kann man dort auf dem Wasser liegen wie auf einer Luftmatratze."
+   ]
+  }
+ ]
+}

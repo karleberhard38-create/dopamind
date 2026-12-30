@@ -2,8 +2,118 @@
  "voice": "Bodi",
  "videos": [
   {
-   "id": "herbstlaub",
-   "script": "video/kit/videos/herbstlaub.json",
+   "id": "meersalz",
+   "script": "video/kit/videos/meersalz.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "flugzeug",
+   "script": "video/kit/videos/flugzeug.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Charon"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Charon"
+    ]
+   ]
+  },
+  {
+   "id": "gewitter",
+   "script": "video/kit/videos/gewitter.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Leda"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Leda"
+    ]
+   ]
+  },
+  {
+   "id": "opportunitaet",
+   "script": "video/kit/videos/opportunitaet.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Puck"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Puck"
+    ]
+   ]
+  },
+  {
+   "id": "angebot",
+   "script": "video/kit/videos/angebot.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Aoede"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Aoede"
+    ]
+   ]
+  },
+  {
+   "id": "schiff",
+   "script": "video/kit/videos/schiff.json",
    "tries": [
     [
      "models/gemini-2.5-flash-preview-tts",
@@ -12,9 +122,197 @@
     [
      "models/gemini-3.8-flash-lite-tts",
      "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "elefant",
+   "script": "video/kit/videos/elefant.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Charon"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Charon"
+    ]
+   ]
+  },
+  {
+   "id": "gluehwurm",
+   "script": "video/kit/videos/gluehwurm.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Leda"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Leda"
+    ]
+   ]
+  },
+  {
+   "id": "lovelace",
+   "script": "video/kit/videos/lovelace.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Puck"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Puck"
+    ]
+   ]
+  },
+  {
+   "id": "golfball",
+   "script": "video/kit/videos/golfball.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Aoede"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Aoede"
+    ]
+   ]
+  },
+  {
+   "id": "hansebund",
+   "script": "video/kit/videos/hansebund.json",
+   "force": true,
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "zeitumst",
+   "script": "video/kit/videos/zeitumst.json",
+   "force": true,
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "kuckuckei",
+   "script": "video/kit/videos/kuckuckei.json",
+   "force": true,
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "schwarzloch",
+   "script": "video/kit/videos/schwarzloch.json",
+   "force": true,
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Puck"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Puck"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
     ]
    ]
   }
  ],
- "run": "2026-12-28b"
+ "run": "2026-12-30"
 }
