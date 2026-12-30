@@ -69,5 +69,48 @@
     "Aber gemalt wird der Fußball fast immer noch so."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/fussball-v0.mp3",
+   "at": [
+    0,
+    4.77
+   ],
+   "t1": 6.31
+  },
+  {
+   "src": "audio/fussball-v1.mp3",
+   "at": [
+    0,
+    4.97
+   ],
+   "t1": 7.86
+  },
+  {
+   "src": "audio/fussball-v2.mp3",
+   "at": [
+    0,
+    3.12
+   ],
+   "t1": 6.06
+  },
+  {
+   "src": "audio/fussball-v3.mp3",
+   "at": [
+    0,
+    5.72
+   ],
+   "t1": 9.81
+  },
+  {
+   "src": "audio/fussball-v4.mp3",
+   "at": [
+    0,
+    4.99
+   ],
+   "t1": 7.68
+  }
+ ],
+ "voiceName": "Bodi"
 }

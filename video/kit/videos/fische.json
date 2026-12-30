@@ -69,5 +69,48 @@
     "Darum kann ein Fisch an der Luft *nicht* atmen, obwohl dort mehr Sauerstoff ist."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/fische-v0.mp3",
+   "at": [
+    0,
+    3.62
+   ],
+   "t1": 5.73
+  },
+  {
+   "src": "audio/fische-v1.mp3",
+   "at": [
+    0,
+    3.29
+   ],
+   "t1": 6.13
+  },
+  {
+   "src": "audio/fische-v2.mp3",
+   "at": [
+    0,
+    3.09
+   ],
+   "t1": 6.13
+  },
+  {
+   "src": "audio/fische-v3.mp3",
+   "at": [
+    0,
+    3.91
+   ],
+   "t1": 6.07
+  },
+  {
+   "src": "audio/fische-v4.mp3",
+   "at": [
+    0,
+    3.16
+   ],
+   "t1": 6.9
+  }
+ ],
+ "voiceName": "Bodi"
 }

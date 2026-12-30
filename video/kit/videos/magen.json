@@ -69,5 +69,48 @@
     "Es knurrt auch, wenn du satt bist, nur leiser."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/magen-v0.mp3",
+   "at": [
+    0,
+    3.71
+   ],
+   "t1": 6.58
+  },
+  {
+   "src": "audio/magen-v1.mp3",
+   "at": [
+    0,
+    3.21
+   ],
+   "t1": 5.87
+  },
+  {
+   "src": "audio/magen-v2.mp3",
+   "at": [
+    0,
+    3.17
+   ],
+   "t1": 5.21
+  },
+  {
+   "src": "audio/magen-v3.mp3",
+   "at": [
+    0,
+    6.27
+   ],
+   "t1": 9.25
+  },
+  {
+   "src": "audio/magen-v4.mp3",
+   "at": [
+    0,
+    3.61
+   ],
+   "t1": 6.29
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -73,5 +73,48 @@
     "Seeleute nutzen den Kompass schon seit fast *tausend Jahren*."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/kompass-v0.mp3",
+   "at": [
+    0,
+    3.05
+   ],
+   "t1": 4.45
+  },
+  {
+   "src": "audio/kompass-v1.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 7.62
+  },
+  {
+   "src": "audio/kompass-v2.mp3",
+   "at": [
+    0,
+    3.51
+   ],
+   "t1": 5.95
+  },
+  {
+   "src": "audio/kompass-v3.mp3",
+   "at": [
+    0,
+    5.08
+   ],
+   "t1": 7.37
+  },
+  {
+   "src": "audio/kompass-v4.mp3",
+   "at": [
+    0,
+    3.05
+   ],
+   "t1": 5.69
+  }
+ ],
+ "voiceName": "Bodi"
 }

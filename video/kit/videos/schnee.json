@@ -67,5 +67,46 @@
     "Weil jede Flocke ihren eigenen Weg nimmt, gleicht praktisch *keine* der anderen."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/schnee-v0.mp3",
+   "at": [
+    0,
+    4.0
+   ],
+   "t1": 7.57
+  },
+  {
+   "src": "audio/schnee-v1.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.81
+  },
+  {
+   "src": "audio/schnee-v2.mp3",
+   "at": [
+    0,
+    5.32
+   ],
+   "t1": 7.5
+  },
+  {
+   "src": "audio/schnee-v3.mp3",
+   "at": [
+    0,
+    3.46
+   ],
+   "t1": 7.22
+  },
+  {
+   "src": "audio/schnee-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 4.78
+  }
+ ],
+ "voiceName": "Charon"
 }

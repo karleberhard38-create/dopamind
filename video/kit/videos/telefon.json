@@ -69,5 +69,48 @@
     "*1876* meldete Alexander Graham Bell in den USA sein Telefon zum Patent an."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/telefon-v0.mp3",
+   "at": [
+    0,
+    3.48
+   ],
+   "t1": 6.84
+  },
+  {
+   "src": "audio/telefon-v1.mp3",
+   "at": [
+    0,
+    4.36
+   ],
+   "t1": 7.33
+  },
+  {
+   "src": "audio/telefon-v2.mp3",
+   "at": [
+    0,
+    4.25
+   ],
+   "t1": 5.73
+  },
+  {
+   "src": "audio/telefon-v3.mp3",
+   "at": [
+    0,
+    4.79
+   ],
+   "t1": 7.2
+  },
+  {
+   "src": "audio/telefon-v4.mp3",
+   "at": [
+    0,
+    2.24
+   ],
+   "t1": 10.63
+  }
+ ],
+ "voiceName": "Bodi"
 }

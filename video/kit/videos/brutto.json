@@ -69,5 +69,48 @@
     "Merke: Bei Jobangeboten wird fast immer *Brutto* genannt."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/brutto-v0.mp3",
+   "at": [
+    0,
+    5.25
+   ],
+   "t1": 9.12
+  },
+  {
+   "src": "audio/brutto-v1.mp3",
+   "at": [
+    0,
+    2.23
+   ],
+   "t1": 7.04
+  },
+  {
+   "src": "audio/brutto-v2.mp3",
+   "at": [
+    0,
+    3.54
+   ],
+   "t1": 6.97
+  },
+  {
+   "src": "audio/brutto-v3.mp3",
+   "at": [
+    0,
+    3.79
+   ],
+   "t1": 6.94
+  },
+  {
+   "src": "audio/brutto-v4.mp3",
+   "at": [
+    0,
+    4.89
+   ],
+   "t1": 8.32
+  }
+ ],
+ "voiceName": "Bodi"
 }
