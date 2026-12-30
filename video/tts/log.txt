@@ -1,9 +1,121 @@
 TTS-Modelle: ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-2.5-pro-preview-tts']
 Reihenfolge ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview'] Bodi
-gewitter Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.36], 't1': 10.66} 
-gewitter Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.08], 't1': 9.19} 
-gewitter Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.02], 't1': 7.03} 
-gewitter Szene 3 geschnitten {'src': 's3.mp3', 'at': [0], 't1': 4.05} 
-gewitter Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.06], 't1': 9.39} 
-gewitter fertig models/gemini-2.5-flash-preview-tts Kore
-FERTIG 1 von 1
+regenbogen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.25], 't1': 7.47} 
+regenbogen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 0.86], 't1': 8.86} 
+regenbogen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.25], 't1': 7.68} 
+regenbogen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.32], 't1': 8.91} 
+regenbogen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.38], 't1': 7.82} 
+regenbogen fertig models/gemini-2.5-flash-preview-tts Kore
+mondphasen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.45], 't1': 6.25} 
+mondphasen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.35], 't1': 6.38} 
+mondphasen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.34], 't1': 7.55} 
+mondphasen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.59], 't1': 9.76} 
+mondphasen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.61], 't1': 6.47} Knacken
+mondphasen fertig models/gemini-3.8-flash-lite-tts Bodi
+zwiebel Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.24], 't1': 5.59} Knacken
+zwiebel Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.48], 't1': 5.57} 
+zwiebel Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.01], 't1': 5.16} 
+zwiebel Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.25], 't1': 5.19} 
+zwiebel Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.79], 't1': 6.95} 
+zwiebel fertig models/gemini-2.5-flash-preview-tts Leda
+schwitzen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.71], 't1': 6.44} 
+schwitzen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.36], 't1': 5.48} 
+schwitzen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.55], 't1': 7.3} 
+schwitzen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.19], 't1': 5.33} 
+schwitzen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.5], 't1': 6.81} Knacken
+schwitzen fertig models/gemini-3.8-flash-lite-tts Bodi
+seife Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.55], 't1': 5.59} 
+seife Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.08], 't1': 5.89} Knacken
+seife Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 2.55], 't1': 4.54} 
+seife Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.09], 't1': 5.26} 
+seife Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.76], 't1': 6.85} 
+seife fertig models/gemini-2.5-flash-preview-tts Aoede
+streusalz Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.49], 't1': 5.94} 
+streusalz Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.57], 't1': 7.85} 
+streusalz Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.74], 't1': 7.16} 
+streusalz Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.68], 't1': 6.77} 
+streusalz Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.03], 't1': 10.43} Knacken
+streusalz fertig models/gemini-3.8-flash-lite-tts Bodi
+pinguin Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.72], 't1': 7.39} 
+pinguin Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.63], 't1': 7.85} 
+pinguin Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.89], 't1': 6.51} 
+pinguin Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 6.32], 't1': 7.93} 
+pinguin Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.32], 't1': 6.95} 
+pinguin fertig models/gemini-2.5-flash-preview-tts Charon
+HTTP 429 models/gemini-3.8-flash-lite-tts {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-3.8-flash-lite-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h29m55.344905334s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-3.8-flash-lite-tts",
+              "location": "global"
+            },
+            "quotaV
+wechsle Modell -> keins mehr
+wright kein Erfolg mit models/gemini-3.8-flash-lite-tts Bodi
+wright Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.18], 't1': 6.63} 
+wright Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 0.63], 't1': 9.1} 
+wright Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 6.14], 't1': 9.11} 
+wright Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.75], 't1': 8.41} 
+wright Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 0.74], 't1': 7.39} 
+wright fertig models/gemini-2.5-flash-preview-tts Leda
+HTTP 429 models/gemini-2.5-flash-preview-tts {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-2.5-flash-tts, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h28m47.861744738s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "description": "Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.5-flash-tts"
+            },
+            "quotaValue": "10
+wechsle Modell -> keins mehr
+abseits kein Erfolg mit models/gemini-2.5-flash-preview-tts Puck
+abseits Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.54], 't1': 6.12} 
+abseits Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 6.69], 't1': 8.56} 
+abseits Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 0.84], 't1': 5.52} 
+abseits Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.27], 't1': 5.68} 
+abseits Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.17], 't1': 8.32} Knacken
+abseits fertig models/gemini-3.8-flash-tts Bodi
+streuung Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.85], 't1': 6.57} 
+streuung Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.99], 't1': 6.57} 
+streuung Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 5.35], 't1': 8.4} 
+streuung Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 1.78], 't1': 7.89} 
+streuung Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.46], 't1': 9.06} Knacken
+streuung fertig models/gemini-3.8-flash-tts Bodi
+FERTIG 10 von 10
