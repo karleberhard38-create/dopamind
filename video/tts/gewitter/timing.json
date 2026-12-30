@@ -1,45 +1,45 @@
 {
- "model": "models/gemini-3.8-flash-lite-tts",
- "voice": "Bodi",
+ "model": "models/gemini-2.5-flash-preview-tts",
+ "voice": "Kore",
  "scenes": [
   {
    "src": "s0.mp3",
    "at": [
     0,
-    7.64
+    5.36
    ],
-   "t1": 9.14
+   "t1": 10.66
   },
   {
    "src": "s1.mp3",
    "at": [
     0,
-    2.78
+    5.08
    ],
-   "t1": 5.67
+   "t1": 9.19
   },
   {
    "src": "s2.mp3",
    "at": [
     0,
-    5.36
+    4.02
    ],
-   "t1": 7.77
+   "t1": 7.03
   },
   {
    "src": "s3.mp3",
    "at": [
     0
    ],
-   "t1": 4.12
+   "t1": 4.05
   },
   {
    "src": "s4.mp3",
    "at": [
     0,
-    4.19
+    5.06
    ],
-   "t1": 8.04
+   "t1": 9.39
   }
  ]
 }
