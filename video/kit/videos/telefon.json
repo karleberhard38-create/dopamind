@@ -1,0 +1,116 @@
+{
+ "title": "Das Pferd frisst keinen Gurkensalat",
+ "k": "Geschichte",
+ "pal": [
+  "#1a1408",
+  "#30260f",
+  "#4a3a18"
+ ],
+ "quiz": [
+  "Warum wählte Philipp Reis einen so unsinnigen Satz?",
+  "Damit niemand glaubt, der Satz sei vorher abgesprochen",
+  "Weil er Pferde und Salat mochte",
+  "Weil das Gerät nur kurze Wörter übertragen konnte"
+ ],
+ "sources": [
+  {
+   "t": "LeMO (DHM): Oktober 1861, die Erfindung des Telefons",
+   "u": "https://www.dhm.de/lemo/rueckblick/lemo-rueckblick-oktober-2011-1861-die-erfindung-des-telefons-vor-150-jahren"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "phone",
+   "p": {
+    "mode": "teacher"
+   },
+   "lines": [
+    "Philipp *Reis* war Lehrer in Friedrichsdorf, nahe Frankfurt.",
+    "Er wollte Töne mit Strom in die Ferne schicken."
+   ]
+  },
+  {
+   "block": "phone",
+   "p": {
+    "mode": "device"
+   },
+   "lines": [
+    "Er baute ein Gerät mit einer *Membran*, die beim Sprechen schwingt.",
+    "Die Schwingungen steuerten einen elektrischen Strom."
+   ]
+  },
+  {
+   "block": "phone",
+   "p": {
+    "mode": "show"
+   },
+   "lines": [
+    "Im Oktober *1861* zeigte er es in Frankfurt.",
+    "Er nannte es *Telephon*."
+   ]
+  },
+  {
+   "block": "phone",
+   "p": {
+    "mode": "salad"
+   },
+   "lines": [
+    "Damit niemand an Absprache glaubt, sprach er einen unsinnigen Satz:",
+    "*Das Pferd frisst keinen Gurkensalat.*"
+   ]
+  },
+  {
+   "block": "phone",
+   "p": {
+    "mode": "bell"
+   },
+   "lines": [
+    "Reis starb jung, sein Gerät setzte sich nicht durch.",
+    "*1876* meldete Alexander Graham Bell in den USA sein Telefon zum Patent an."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/telefon-v0.mp3",
+   "at": [
+    0,
+    3.48
+   ],
+   "t1": 6.84
+  },
+  {
+   "src": "audio/telefon-v1.mp3",
+   "at": [
+    0,
+    4.36
+   ],
+   "t1": 7.33
+  },
+  {
+   "src": "audio/telefon-v2.mp3",
+   "at": [
+    0,
+    4.25
+   ],
+   "t1": 5.73
+  },
+  {
+   "src": "audio/telefon-v3.mp3",
+   "at": [
+    0,
+    4.79
+   ],
+   "t1": 7.2
+  },
+  {
+   "src": "audio/telefon-v4.mp3",
+   "at": [
+    0,
+    2.24
+   ],
+   "t1": 10.63
+  }
+ ],
+ "voiceName": "Bodi"
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Warum zeigt der Kompass nach Norden?",
+ "k": "Technik",
+ "pal": [
+  "#0a1630",
+  "#132a54",
+  "#1d3e78"
+ ],
+ "quiz": [
+  "Warum zeigt eine Kompassnadel nach Norden?",
+  "Sie richtet sich nach dem Magnetfeld der Erde aus",
+  "Sie wird vom Nordstern angezogen",
+  "Weil der Wind meist von Norden weht"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Kompass",
+   "u": "https://de.wikipedia.org/wiki/Kompass"
+  },
+  {
+   "t": "Wikipedia: Erdmagnetfeld",
+   "u": "https://de.wikipedia.org/wiki/Erdmagnetfeld"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "compass",
+   "p": {
+    "mode": "needle"
+   },
+   "lines": [
+    "Die Nadel im Kompass ist ein kleiner *Magnet*.",
+    "Sie kann sich frei drehen."
+   ]
+  },
+  {
+   "block": "compass",
+   "p": {
+    "mode": "earth"
+   },
+   "lines": [
+    "Und die Erde selbst ist wie ein riesiger *Magnet*.",
+    "Ihr Magnetfeld entsteht tief im Inneren, im flüssigen Eisenkern."
+   ]
+  },
+  {
+   "block": "compass",
+   "p": {
+    "mode": "align"
+   },
+   "lines": [
+    "Die Nadel richtet sich nach diesem Feld aus.",
+    "Ihr eines Ende zeigt darum immer Richtung *Norden*."
+   ]
+  },
+  {
+   "block": "compass",
+   "p": {
+    "mode": "pole"
+   },
+   "lines": [
+    "Aber Achtung: Der *magnetische* Nordpol liegt nicht genau am geografischen.",
+    "Und er wandert sogar, jedes Jahr ein Stück."
+   ]
+  },
+  {
+   "block": "compass",
+   "p": {
+    "mode": "use"
+   },
+   "lines": [
+    "Für Wanderungen ist der Unterschied meist klein.",
+    "Seeleute nutzen den Kompass schon seit fast *tausend Jahren*."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/kompass-v0.mp3",
+   "at": [
+    0,
+    3.05
+   ],
+   "t1": 4.45
+  },
+  {
+   "src": "audio/kompass-v1.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 7.62
+  },
+  {
+   "src": "audio/kompass-v2.mp3",
+   "at": [
+    0,
+    3.51
+   ],
+   "t1": 5.95
+  },
+  {
+   "src": "audio/kompass-v3.mp3",
+   "at": [
+    0,
+    5.08
+   ],
+   "t1": 7.37
+  },
+  {
+   "src": "audio/kompass-v4.mp3",
+   "at": [
+    0,
+    3.05
+   ],
+   "t1": 5.69
+  }
+ ],
+ "voiceName": "Bodi"
+}
