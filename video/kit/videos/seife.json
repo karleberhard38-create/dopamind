@@ -1,0 +1,77 @@
+{
+ "title": "Wie macht Seife die Hände sauber?",
+ "k": "Alltag",
+ "pal": [
+  "#06181e",
+  "#0c2c36",
+  "#14404e"
+ ],
+ "quiz": [
+  "Warum hilft Seife gegen fettigen Schmutz?",
+  "Ihre Teilchen verbinden sich mit Fett und mit Wasser",
+  "Sie macht das Wasser heißer",
+  "Sie löst den Schmutz in Luft auf"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Seife",
+   "u": "https://de.wikipedia.org/wiki/Seife"
+  },
+  {
+   "t": "infektionsschutz.de: Händewaschen",
+   "u": "https://www.infektionsschutz.de/haendewaschen"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "soap",
+   "p": {
+    "mode": "water"
+   },
+   "lines": [
+    "Viel Schmutz auf den Händen ist *fettig*.",
+    "Und Fett lässt sich mit Wasser allein kaum abwaschen."
+   ]
+  },
+  {
+   "block": "soap",
+   "p": {
+    "mode": "mol"
+   },
+   "lines": [
+    "Seife besteht aus besonderen Teilchen.",
+    "Ein Ende mag *Wasser*, das andere Ende mag *Fett*."
+   ]
+  },
+  {
+   "block": "soap",
+   "p": {
+    "mode": "grab"
+   },
+   "lines": [
+    "Die Fett-Enden bohren sich in den Schmutz.",
+    "Die Wasser-Enden zeigen nach außen."
+   ]
+  },
+  {
+   "block": "soap",
+   "p": {
+    "mode": "ball"
+   },
+   "lines": [
+    "So wird der Schmutz in *winzige Kügelchen* verpackt.",
+    "Die kann das Wasser einfach wegspülen."
+   ]
+  },
+  {
+   "block": "soap",
+   "p": {
+    "mode": "time"
+   },
+   "lines": [
+    "Wichtig ist die Zeit: *20 bis 30 Sekunden* einseifen.",
+    "Auch zwischen den Fingern und an den Daumen."
+   ]
+  }
+ ]
+}

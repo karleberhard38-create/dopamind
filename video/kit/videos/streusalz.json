@@ -1,0 +1,77 @@
+{
+ "title": "Warum taut Salz das Eis?",
+ "k": "Alltag",
+ "pal": [
+  "#0a1622",
+  "#14283a",
+  "#1e3a52"
+ ],
+ "quiz": [
+  "Warum schmilzt Eis, wenn man Salz streut?",
+  "Salzwasser gefriert erst bei tieferen Temperaturen",
+  "Salz wird beim Auflösen heiß",
+  "Salz macht das Eis schwerer"
+ ],
+ "sources": [
+  {
+   "t": "Quarks: Darum ist Streusalz schlecht für die Umwelt",
+   "u": "https://www.quarks.de/?p=9242"
+  },
+  {
+   "t": "Wikipedia: Gefrierpunktserniedrigung",
+   "u": "https://de.wikipedia.org/wiki/Gefrierpunktserniedrigung"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "ice",
+   "p": {
+    "mode": "freeze"
+   },
+   "lines": [
+    "Reines Wasser gefriert bei *null Grad*.",
+    "Dann ordnen sich seine Teilchen zu festem *Eis*."
+   ]
+  },
+  {
+   "block": "ice",
+   "p": {
+    "mode": "salt"
+   },
+   "lines": [
+    "Streut man Salz darauf, löst es sich im Wasser auf.",
+    "Die Salzteilchen stören die Wasserteilchen beim *Ordnen*."
+   ]
+  },
+  {
+   "block": "ice",
+   "p": {
+    "mode": "lower"
+   },
+   "lines": [
+    "Salzwasser gefriert darum erst bei *tieferen* Temperaturen.",
+    "Man sagt: Der Gefrierpunkt wird gesenkt."
+   ]
+  },
+  {
+   "block": "ice",
+   "p": {
+    "mode": "limit"
+   },
+   "lines": [
+    "Normales Streusalz wirkt etwa bis *minus zehn Grad*.",
+    "Ist es kälter, hilft es kaum noch."
+   ]
+  },
+  {
+   "block": "ice",
+   "p": {
+    "mode": "nature"
+   },
+   "lines": [
+    "Aber Salz schadet Bäumen, Böden und Hundepfoten.",
+    "Darum ist es in vielen Städten für Privatleute *verboten*. Sand oder Splitt helfen auch."
+   ]
+  }
+ ]
+}

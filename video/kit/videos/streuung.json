@@ -1,0 +1,73 @@
+{
+ "title": "Warum nicht alle Eier in einen Korb?",
+ "k": "Geld",
+ "pal": [
+  "#0f1a14",
+  "#1a3024",
+  "#264634"
+ ],
+ "quiz": [
+  "Warum ist Streuung beim Anlegen sinnvoll?",
+  "Verluste einzelner Firmen fallen weniger ins Gewicht",
+  "Man bekommt garantiert mehr Zinsen",
+  "Dann kann man gar kein Geld mehr verlieren"
+ ],
+ "sources": [
+  {
+   "t": "SIX: Wie Diversifikation das Portfoliorisiko senkt",
+   "u": "https://www.six-group.com/de/investing/education/investment-knowledge/articles/how-diversification-helps-reduce-portfolio-risk.html"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "eggs",
+   "p": {
+    "mode": "basket"
+   },
+   "lines": [
+    "Trägst du alle Eier in *einem* Korb und stolperst, sind alle kaputt.",
+    "Mit Geld ist es genauso."
+   ]
+  },
+  {
+   "block": "eggs",
+   "p": {
+    "mode": "one"
+   },
+   "lines": [
+    "Steckst du alles in *eine* Firma und sie hat Probleme, ist viel weg.",
+    "Das ist ein *Klumpenrisiko*."
+   ]
+  },
+  {
+   "block": "eggs",
+   "p": {
+    "mode": "two"
+   },
+   "lines": [
+    "Stell dir zwei Firmen vor: Eine verkauft *Eis*, eine *Regenschirme*.",
+    "Im Sommer läuft das Eis, im Regen die Schirme."
+   ]
+  },
+  {
+   "block": "eggs",
+   "p": {
+    "mode": "mix"
+   },
+   "lines": [
+    "Besitzt du beide, gleichen sich gute und schlechte Zeiten oft aus.",
+    "Das nennt man *Streuung* oder Diversifikation."
+   ]
+  },
+  {
+   "block": "eggs",
+   "p": {
+    "mode": "etf"
+   },
+   "lines": [
+    "Ein breiter *ETF* steckt dein Geld auf einen Schlag in hunderte Firmen.",
+    "Risiko verschwindet nie ganz, aber es wird *kleiner*."
+   ]
+  }
+ ]
+}

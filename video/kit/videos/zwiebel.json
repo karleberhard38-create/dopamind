@@ -1,0 +1,73 @@
+{
+ "title": "Warum weinen wir beim Zwiebelschneiden?",
+ "k": "Körper",
+ "pal": [
+  "#1a1020",
+  "#2c1a36",
+  "#40264e"
+ ],
+ "quiz": [
+  "Warum tränen die Augen beim Zwiebelschneiden?",
+  "Beim Schneiden entsteht ein Gas, das die Augen reizt",
+  "Der Saft der Zwiebel spritzt direkt ins Auge",
+  "Der Geruch macht traurig"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Küchenzwiebel",
+   "u": "https://de.wikipedia.org/wiki/K%C3%BCchenzwiebel"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "onion",
+   "p": {
+    "mode": "cut"
+   },
+   "lines": [
+    "Solange die Zwiebel ganz ist, passiert nichts.",
+    "Erst beim Schneiden werden ihre *Zellen* zerstört."
+   ]
+  },
+  {
+   "block": "onion",
+   "p": {
+    "mode": "mix"
+   },
+   "lines": [
+    "Dann treffen Stoffe aufeinander, die sonst getrennt sind.",
+    "Dabei entsteht ein reizendes *Gas*."
+   ]
+  },
+  {
+   "block": "onion",
+   "p": {
+    "mode": "eye"
+   },
+   "lines": [
+    "Das Gas steigt auf und erreicht deine *Augen*.",
+    "Dort reizt es die Nerven, und es brennt."
+   ]
+  },
+  {
+   "block": "onion",
+   "p": {
+    "mode": "tears"
+   },
+   "lines": [
+    "Dein Körper reagiert sofort: Er bildet *Tränen*.",
+    "Sie sollen den Reizstoff wegspülen."
+   ]
+  },
+  {
+   "block": "onion",
+   "p": {
+    "mode": "tips"
+   },
+   "lines": [
+    "Ein Trick: Kühle die Zwiebel vorher im Kühlschrank.",
+    "Und nimm ein *scharfes* Messer, das zerdrückt weniger Zellen."
+   ]
+  }
+ ]
+}

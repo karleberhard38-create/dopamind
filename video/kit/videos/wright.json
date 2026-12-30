@@ -1,0 +1,73 @@
+{
+ "title": "Der erste Motorflug der Welt",
+ "k": "Geschichte",
+ "pal": [
+  "#1a1408",
+  "#30260f",
+  "#4a3a18"
+ ],
+ "quiz": [
+  "Wie lange dauerte der erste Motorflug der Brüder Wright?",
+  "12 Sekunden",
+  "12 Minuten",
+  "2 Stunden"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Brüder Wright",
+   "u": "https://de.wikipedia.org/wiki/Br%C3%BCder_Wright"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "wright",
+   "p": {
+    "mode": "bros"
+   },
+   "lines": [
+    "Orville und Wilbur *Wright* hatten in den USA eine Fahrradwerkstatt.",
+    "Ihr Traum: ein Flugzeug mit Motor."
+   ]
+  },
+  {
+   "block": "wright",
+   "p": {
+    "mode": "test"
+   },
+   "lines": [
+    "Jahrelang testeten sie *Gleitflieger* und bauten sogar einen eigenen Windkanal.",
+    "Ihre wichtigste Idee: das Flugzeug in der Luft *steuern* können."
+   ]
+  },
+  {
+   "block": "wright",
+   "p": {
+    "mode": "day"
+   },
+   "lines": [
+    "Am *17. Dezember 1903* war es so weit, bei Kitty Hawk am Strand.",
+    "Orville lag auf dem Flügel, Wilbur lief nebenher."
+   ]
+  },
+  {
+   "block": "wright",
+   "p": {
+    "mode": "flight"
+   },
+   "lines": [
+    "Der erste Flug dauerte nur *12 Sekunden*.",
+    "Er reichte etwa *37 Meter* weit. Kürzer als die Flügel eines heutigen Jumbojets."
+   ]
+  },
+  {
+   "block": "wright",
+   "p": {
+    "mode": "later"
+   },
+   "lines": [
+    "Am selben Tag schaffte Wilbur schon 59 Sekunden.",
+    "Nur 66 Jahre später landeten Menschen auf dem *Mond*."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "title": "Warum sieht der Mond mal rund, mal schmal aus?",
+ "k": "Weltall",
+ "pal": [
+  "#05070f",
+  "#0e1224",
+  "#181e3a"
+ ],
+ "quiz": [
+  "Warum sehen wir bei Neumond den Mond nicht?",
+  "Er zeigt uns seine unbeleuchtete Seite",
+  "Der Schatten der Erde verdeckt ihn",
+  "Er ist dann am weitesten weg"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Mondphase",
+   "u": "https://de.wikipedia.org/wiki/Mondphase"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "moon",
+   "p": {
+    "mode": "light"
+   },
+   "lines": [
+    "Der Mond leuchtet nicht selbst.",
+    "Er wird von der *Sonne* angestrahlt, wie ein Ball von einer Lampe."
+   ]
+  },
+  {
+   "block": "moon",
+   "p": {
+    "mode": "half"
+   },
+   "lines": [
+    "Dabei ist immer *genau eine Hälfte* des Mondes hell.",
+    "Die Seite, die gerade zur Sonne zeigt."
+   ]
+  },
+  {
+   "block": "moon",
+   "p": {
+    "mode": "orbit"
+   },
+   "lines": [
+    "Der Mond kreist um die Erde.",
+    "Je nachdem, wo er steht, sehen wir *mehr* oder *weniger* von seiner hellen Seite."
+   ]
+  },
+  {
+   "block": "moon",
+   "p": {
+    "mode": "cycle"
+   },
+   "lines": [
+    "Steht er zwischen Erde und Sonne, sehen wir nur die dunkle Seite: *Neumond*.",
+    "Steht er gegenüber, sehen wir die ganze helle Seite: *Vollmond*."
+   ]
+  },
+  {
+   "block": "moon",
+   "p": {
+    "mode": "month"
+   },
+   "lines": [
+    "Ein ganzer Durchlauf dauert gut *29 Tage*.",
+    "Daher kommt auch unser Wort *Monat*."
+   ]
+  }
+ ]
+}

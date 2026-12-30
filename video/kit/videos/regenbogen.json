@@ -1,0 +1,73 @@
+{
+ "title": "Wie entsteht ein Regenbogen?",
+ "k": "Erde",
+ "pal": [
+  "#0a1a2e",
+  "#16304e",
+  "#22466e"
+ ],
+ "quiz": [
+  "Wo muss die Sonne stehen, damit du einen Regenbogen siehst?",
+  "Hinter dir",
+  "Vor dir, direkt über dem Regen",
+  "Genau über deinem Kopf"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Regenbogen",
+   "u": "https://de.wikipedia.org/wiki/Regenbogen"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "rain",
+   "p": {
+    "mode": "need"
+   },
+   "lines": [
+    "Für einen Regenbogen brauchst du zwei Dinge: *Sonne* und *Regentropfen*.",
+    "Und die Sonne muss hinter dir stehen."
+   ]
+  },
+  {
+   "block": "rain",
+   "p": {
+    "mode": "bend"
+   },
+   "lines": [
+    "Sonnenlicht wirkt weiß, besteht aber aus *allen Farben*.",
+    "Fällt es in einen Tropfen, wird es beim Eintreten *gebrochen*, also abgeknickt."
+   ]
+  },
+  {
+   "block": "rain",
+   "p": {
+    "mode": "split"
+   },
+   "lines": [
+    "Jede Farbe knickt ein bisschen anders ab.",
+    "Im Tropfen wird das Licht gespiegelt und kommt *aufgefächert* wieder heraus."
+   ]
+  },
+  {
+   "block": "rain",
+   "p": {
+    "mode": "angle"
+   },
+   "lines": [
+    "Zu dir kommt es in einem Winkel von etwa *42 Grad*.",
+    "Darum ist ein Regenbogen immer ein *Kreisbogen* um den Punkt gegenüber der Sonne."
+   ]
+  },
+  {
+   "block": "rain",
+   "p": {
+    "mode": "order"
+   },
+   "lines": [
+    "Rot ist immer *außen*, Violett *innen*.",
+    "Und jeder Mensch sieht seinen ganz eigenen Regenbogen, aus anderen Tropfen."
+   ]
+  }
+ ]
+}
