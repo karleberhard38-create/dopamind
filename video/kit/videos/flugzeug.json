@@ -1,0 +1,116 @@
+{
+ "title": "Warum fliegt ein Flugzeug?",
+ "k": "Technik",
+ "pal": [
+  "#0a1630",
+  "#132a54",
+  "#1d3e78"
+ ],
+ "quiz": [
+  "Was erzeugt beim Flugzeug den Auftrieb?",
+  "Die Flügel lenken Luft nach unten, dadurch werden sie nach oben gedrückt",
+  "Die Triebwerke schieben das Flugzeug nach oben",
+  "Warme Luft im Rumpf macht das Flugzeug leichter"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Dynamischer Auftrieb",
+   "u": "https://de.wikipedia.org/wiki/Dynamischer_Auftrieb"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "plane",
+   "p": {
+    "mode": "heavy"
+   },
+   "lines": [
+    "Ein großes Passagierflugzeug wiegt mehrere hundert Tonnen.",
+    "Was hält es oben? Die *Tragflächen*."
+   ]
+  },
+  {
+   "block": "plane",
+   "p": {
+    "mode": "angle"
+   },
+   "lines": [
+    "Der Flügel ist leicht *schräg* gestellt und gewölbt.",
+    "Er lenkt die Luft, die an ihm vorbeiströmt, nach *unten*."
+   ]
+  },
+  {
+   "block": "plane",
+   "p": {
+    "mode": "push"
+   },
+   "lines": [
+    "Drückt der Flügel Luft nach unten, drückt die Luft den Flügel nach *oben*.",
+    "Wie deine Hand, wenn du sie aus dem fahrenden Auto hältst."
+   ]
+  },
+  {
+   "block": "plane",
+   "p": {
+    "mode": "pressure"
+   },
+   "lines": [
+    "Dabei entsteht über dem Flügel ein *Unterdruck*, darunter ein Überdruck.",
+    "Beides zusammen ergibt den *Auftrieb*."
+   ]
+  },
+  {
+   "block": "plane",
+   "p": {
+    "mode": "speed"
+   },
+   "lines": [
+    "Damit das reicht, braucht das Flugzeug *Tempo*.",
+    "Darum rollt es vor dem Start so lange über die Startbahn."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/flugzeug-v0.mp3",
+   "at": [
+    0,
+    4.18
+   ],
+   "t1": 6.52
+  },
+  {
+   "src": "audio/flugzeug-v1.mp3",
+   "at": [
+    0,
+    3.89
+   ],
+   "t1": 6.81
+  },
+  {
+   "src": "audio/flugzeug-v2.mp3",
+   "at": [
+    0,
+    5.22
+   ],
+   "t1": 7.83
+  },
+  {
+   "src": "audio/flugzeug-v3.mp3",
+   "at": [
+    0,
+    5.24
+   ],
+   "t1": 7.3
+  },
+  {
+   "src": "audio/flugzeug-v4.mp3",
+   "at": [
+    0,
+    3.61
+   ],
+   "t1": 6.37
+  }
+ ],
+ "voiceName": "Charon"
+}

@@ -1,0 +1,116 @@
+{
+ "title": "Wie Elefanten mit den Füßen hören",
+ "k": "Tiere",
+ "pal": [
+  "#1a140a",
+  "#30260f",
+  "#4a3a18"
+ ],
+ "quiz": [
+  "Wie können Elefanten Artgenossen wahrnehmen, die sie nicht hören?",
+  "Sie spüren Schwingungen im Boden mit Füßen und Rüssel",
+  "Sie riechen sie über viele Kilometer",
+  "Sie sehen sie mit besonders scharfen Augen"
+ ],
+ "sources": [
+  {
+   "t": "Physics World: Elephants turn to seismic communication",
+   "u": "https://physicsworld.com/a/elephants-turn-to-seismic-communication/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "eleph",
+   "p": {
+    "mode": "rumble"
+   },
+   "lines": [
+    "Elefanten verständigen sich mit tiefem *Grollen*.",
+    "Vieles davon ist so tief, dass wir Menschen es gar nicht hören."
+   ]
+  },
+  {
+   "block": "eleph",
+   "p": {
+    "mode": "ground"
+   },
+   "lines": [
+    "Das Grollen reist nicht nur durch die Luft.",
+    "Es läuft auch als feine *Erschütterung* durch den Boden."
+   ]
+  },
+  {
+   "block": "eleph",
+   "p": {
+    "mode": "feet"
+   },
+   "lines": [
+    "In ihren Füßen und im Rüssel haben Elefanten empfindliche *Tastkörperchen*.",
+    "Damit spüren sie die Schwingungen."
+   ]
+  },
+  {
+   "block": "eleph",
+   "p": {
+    "mode": "freeze"
+   },
+   "lines": [
+    "Forschende sahen, wie Herden plötzlich *erstarren*.",
+    "Sie verlagern ihr Gewicht nach vorn und drücken die Füße in den Boden."
+   ]
+  },
+  {
+   "block": "eleph",
+   "p": {
+    "mode": "far"
+   },
+   "lines": [
+    "Gemessen wurden solche Bodenwellen über *mehr als zwei Kilometer*.",
+    "Vielleicht reichen sie noch viel weiter."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/elefant-v0.mp3",
+   "at": [
+    0,
+    3.32
+   ],
+   "t1": 6.22
+  },
+  {
+   "src": "audio/elefant-v1.mp3",
+   "at": [
+    0,
+    2.83
+   ],
+   "t1": 5.38
+  },
+  {
+   "src": "audio/elefant-v2.mp3",
+   "at": [
+    0,
+    4.27
+   ],
+   "t1": 5.79
+  },
+  {
+   "src": "audio/elefant-v3.mp3",
+   "at": [
+    0,
+    2.85
+   ],
+   "t1": 6.53
+  },
+  {
+   "src": "audio/elefant-v4.mp3",
+   "at": [
+    0,
+    3.99
+   ],
+   "t1": 5.57
+  }
+ ],
+ "voiceName": "Bodi"
+}

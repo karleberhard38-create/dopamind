@@ -1,0 +1,116 @@
+{
+ "title": "Was kostet dich eine Entscheidung wirklich?",
+ "k": "Geld",
+ "pal": [
+  "#14102a",
+  "#241c48",
+  "#34286a"
+ ],
+ "quiz": [
+  "Was sind Opportunitätskosten?",
+  "Der Wert der besten Alternative, auf die du verzichtest",
+  "Die Gebühren, die beim Bezahlen anfallen",
+  "Die Steuer, die auf einen Kauf aufgeschlagen wird"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Opportunitätskosten",
+   "u": "https://de.wikipedia.org/wiki/Opportunit%C3%A4tskosten"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "opp",
+   "p": {
+    "mode": "choice"
+   },
+   "lines": [
+    "Du hast *50 Euro* und einen freien Samstag.",
+    "Konzert oder neue Schuhe?"
+   ]
+  },
+  {
+   "block": "opp",
+   "p": {
+    "mode": "loss"
+   },
+   "lines": [
+    "Wählst du das Konzert, kosten dich nicht nur die 50 Euro.",
+    "Du verzichtest auch auf die *Schuhe*."
+   ]
+  },
+  {
+   "block": "opp",
+   "p": {
+    "mode": "name"
+   },
+   "lines": [
+    "Das, worauf du verzichtest, nennt man *Opportunitätskosten*.",
+    "Sie stehen auf keinem Kassenbon."
+   ]
+  },
+  {
+   "block": "opp",
+   "p": {
+    "mode": "time"
+   },
+   "lines": [
+    "Das gilt auch für *Zeit*.",
+    "Wer abends jobbt statt lernt, bekommt Geld, gibt aber Lernzeit dafür her."
+   ]
+  },
+  {
+   "block": "opp",
+   "p": {
+    "mode": "rule"
+   },
+   "lines": [
+    "Merke: Frag nicht nur, was etwas kostet.",
+    "Frag auch: Was ist die *beste Alternative*, die ich dafür aufgebe?"
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/opportunitaet-v0.mp3",
+   "at": [
+    0,
+    3.96
+   ],
+   "t1": 5.79
+  },
+  {
+   "src": "audio/opportunitaet-v1.mp3",
+   "at": [
+    0,
+    4.36
+   ],
+   "t1": 6.24
+  },
+  {
+   "src": "audio/opportunitaet-v2.mp3",
+   "at": [
+    0,
+    4.55
+   ],
+   "t1": 6.06
+  },
+  {
+   "src": "audio/opportunitaet-v3.mp3",
+   "at": [
+    0,
+    2.0
+   ],
+   "t1": 6.64
+  },
+  {
+   "src": "audio/opportunitaet-v4.mp3",
+   "at": [
+    0,
+    3.48
+   ],
+   "t1": 7.01
+  }
+ ],
+ "voiceName": "Puck"
+}

@@ -1,0 +1,114 @@
+{
+ "title": "Wie weit ist das Gewitter weg?",
+ "k": "Erde",
+ "pal": [
+  "#0d0f1e",
+  "#1c1f38",
+  "#2c3054"
+ ],
+ "quiz": [
+  "Zwischen Blitz und Donner vergehen 6 Sekunden. Wie weit ist das Gewitter etwa weg?",
+  "Rund 2 Kilometer",
+  "Rund 6 Kilometer",
+  "Rund 200 Meter"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Donner",
+   "u": "https://de.wikipedia.org/wiki/Donner"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "storm",
+   "p": {
+    "mode": "flash"
+   },
+   "lines": [
+    "Ein Blitz *erhitzt* die Luft in einem Augenblick auf rund 30.000 Grad.",
+    "Sie dehnt sich explosionsartig aus. Das hören wir als *Donner*."
+   ]
+  },
+  {
+   "block": "storm",
+   "p": {
+    "mode": "speeds"
+   },
+   "lines": [
+    "Licht ist fast unvorstellbar schnell. Den Blitz siehst du sofort.",
+    "Schall ist viel langsamer: rund *340 Meter* pro Sekunde."
+   ]
+  },
+  {
+   "block": "storm",
+   "p": {
+    "mode": "count"
+   },
+   "lines": [
+    "Zähl also die Sekunden zwischen Blitz und Donner.",
+    "*Drei Sekunden* sind ungefähr ein Kilometer."
+   ]
+  },
+  {
+   "block": "storm",
+   "p": {
+    "mode": "example"
+   },
+   "lines": [
+    "Neun Sekunden heißt: Das Gewitter ist rund *drei Kilometer* weg."
+   ]
+  },
+  {
+   "block": "storm",
+   "p": {
+    "mode": "safe"
+   },
+   "lines": [
+    "Aber Achtung: Blitze können über *zehn Kilometer* weit einschlagen.",
+    "Hörst du Donner, such dir Schutz, zum Beispiel in einem Haus oder Auto."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/gewitter-v0.mp3",
+   "at": [
+    0,
+    5.36
+   ],
+   "t1": 10.66
+  },
+  {
+   "src": "audio/gewitter-v1.mp3",
+   "at": [
+    0,
+    5.08
+   ],
+   "t1": 9.19
+  },
+  {
+   "src": "audio/gewitter-v2.mp3",
+   "at": [
+    0,
+    4.02
+   ],
+   "t1": 7.03
+  },
+  {
+   "src": "audio/gewitter-v3.mp3",
+   "at": [
+    0
+   ],
+   "t1": 4.05
+  },
+  {
+   "src": "audio/gewitter-v4.mp3",
+   "at": [
+    0,
+    5.06
+   ],
+   "t1": 9.39
+  }
+ ],
+ "voiceName": "Kore"
+}

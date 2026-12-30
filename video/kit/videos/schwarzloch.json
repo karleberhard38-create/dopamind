@@ -47,7 +47,7 @@
    "lines": [
     "Dabei kamen etwa *vier Petabyte* Daten zusammen.",
     "Per Post verschickt waren sie schneller als übers Internet.",
-    "Ausgewertet wurde in *Bonn*, mit einem Supercomputer."
+    "Ausgewertet wurde unter anderem in *Bonn*, mit Supercomputern."
    ]
   },
   {
@@ -79,45 +79,45 @@
    "src": "audio/schwarzloch-v0.mp3",
    "at": [
     0,
-    6.08,
-    12.15
+    5.91,
+    11.89
    ],
-   "t1": 15.83
+   "t1": 15.82
   },
   {
    "src": "audio/schwarzloch-v1.mp3",
    "at": [
     0,
-    2.95,
-    6.33
+    3.59,
+    6.8
    ],
-   "t1": 10.18
+   "t1": 10.97
   },
   {
    "src": "audio/schwarzloch-v2.mp3",
    "at": [
     0,
-    3.46
+    3.34
    ],
-   "t1": 6.64
+   "t1": 6.55
   },
   {
    "src": "audio/schwarzloch-v3.mp3",
    "at": [
     0,
-    3.63,
-    6.79
+    3.66,
+    7.19
    ],
-   "t1": 9.58
+   "t1": 10.52
   },
   {
    "src": "audio/schwarzloch-v4.mp3",
    "at": [
     0,
-    2.03,
-    4.45
+    2.11,
+    4.88
    ],
-   "t1": 9.81
+   "t1": 10.56
   }
  ],
  "voiceName": "Puck"

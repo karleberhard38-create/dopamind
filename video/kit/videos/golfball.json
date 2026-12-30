@@ -1,0 +1,116 @@
+{
+ "title": "Warum haben Golfbälle Dellen?",
+ "k": "Sport",
+ "pal": [
+  "#0a1e14",
+  "#14382a",
+  "#1e5a3c"
+ ],
+ "quiz": [
+  "Warum fliegt ein Golfball mit Dellen weiter?",
+  "Die Luft bleibt länger am Ball, der bremsende Sog dahinter wird kleiner",
+  "Die Dellen machen den Ball leichter",
+  "Die Dellen speichern Luft wie kleine Ballons"
+ ],
+ "sources": [
+  {
+   "t": "Scientific American: How do dimples in golf balls affect their flight?",
+   "u": "https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "golf",
+   "p": {
+    "mode": "old"
+   },
+   "lines": [
+    "Golfer merkten früher etwas Seltsames.",
+    "Alte, *zerkratzte* Bälle flogen weiter als neue, glatte."
+   ]
+  },
+  {
+   "block": "golf",
+   "p": {
+    "mode": "wake"
+   },
+   "lines": [
+    "Fliegt ein glatter Ball, reißt die Luft hinten früh ab.",
+    "Dahinter entsteht ein großer *Sog*, der den Ball bremst."
+   ]
+  },
+  {
+   "block": "golf",
+   "p": {
+    "mode": "dimple"
+   },
+   "lines": [
+    "Die *Dellen* wirbeln die Luft direkt an der Oberfläche auf.",
+    "Dadurch bleibt sie länger am Ball haften."
+   ]
+  },
+  {
+   "block": "golf",
+   "p": {
+    "mode": "small"
+   },
+   "lines": [
+    "Der Sog dahinter wird *kleiner*, der Ball wird weniger gebremst.",
+    "Etwas mehr Reibung, aber viel weniger Bremswirkung."
+   ]
+  },
+  {
+   "block": "golf",
+   "p": {
+    "mode": "far"
+   },
+   "lines": [
+    "Ein glatter Ball flöge nur etwa *halb so weit*.",
+    "Darum haben Golfbälle meist 300 bis 500 Dellen."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/golfball-v0.mp3",
+   "at": [
+    0,
+    3.08
+   ],
+   "t1": 6.2
+  },
+  {
+   "src": "audio/golfball-v1.mp3",
+   "at": [
+    0,
+    4.0
+   ],
+   "t1": 6.74
+  },
+  {
+   "src": "audio/golfball-v2.mp3",
+   "at": [
+    0,
+    3.3
+   ],
+   "t1": 5.11
+  },
+  {
+   "src": "audio/golfball-v3.mp3",
+   "at": [
+    0,
+    3.76
+   ],
+   "t1": 6.34
+  },
+  {
+   "src": "audio/golfball-v4.mp3",
+   "at": [
+    0,
+    2.26
+   ],
+   "t1": 5.9
+  }
+ ],
+ "voiceName": "Aoede"
+}

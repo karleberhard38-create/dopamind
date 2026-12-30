@@ -1,0 +1,114 @@
+{
+ "title": "Warum schwimmt ein Schiff aus Stahl?",
+ "k": "Technik",
+ "pal": [
+  "#061a2a",
+  "#0c2e48",
+  "#144466"
+ ],
+ "quiz": [
+  "Warum schwimmt ein Schiff aus Stahl, ein Stahlklotz aber nicht?",
+  "Der hohle Rumpf verdrängt so viel Wasser, wie das Schiff wiegt",
+  "Stahl wird im Salzwasser leichter",
+  "Die Schiffsschraube hält es an der Oberfläche"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Archimedisches Prinzip",
+   "u": "https://de.wikipedia.org/wiki/Archimedisches_Prinzip"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "ship",
+   "p": {
+    "mode": "sink"
+   },
+   "lines": [
+    "Ein Stahlklotz geht im Wasser sofort unter.",
+    "Ein Riesenschiff aus Stahl aber *schwimmt*. Wie geht das?"
+   ]
+  },
+  {
+   "block": "ship",
+   "p": {
+    "mode": "push"
+   },
+   "lines": [
+    "Alles, was ins Wasser taucht, *verdrängt* Wasser.",
+    "Und das Wasser drückt mit genau so viel Kraft *zurück*, wie das verdrängte Wasser wiegt."
+   ]
+  },
+  {
+   "block": "ship",
+   "p": {
+    "mode": "arch"
+   },
+   "lines": [
+    "Das hat schon *Archimedes* vor über 2.000 Jahren beschrieben."
+   ]
+  },
+  {
+   "block": "ship",
+   "p": {
+    "mode": "hollow"
+   },
+   "lines": [
+    "Der Trick des Schiffs: Es ist *hohl* und innen voller Luft.",
+    "So verdrängt es sehr viel Wasser, ohne selbst so schwer zu sein."
+   ]
+  },
+  {
+   "block": "ship",
+   "p": {
+    "mode": "line"
+   },
+   "lines": [
+    "Je mehr man lädt, desto tiefer sinkt es ein.",
+    "Eine Markierung am Rumpf zeigt, wie tief es *höchstens* eintauchen darf."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/schiff-v0.mp3",
+   "at": [
+    0,
+    3.52
+   ],
+   "t1": 6.9
+  },
+  {
+   "src": "audio/schiff-v1.mp3",
+   "at": [
+    0,
+    3.09
+   ],
+   "t1": 8.15
+  },
+  {
+   "src": "audio/schiff-v2.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.83
+  },
+  {
+   "src": "audio/schiff-v3.mp3",
+   "at": [
+    0,
+    4.7
+   ],
+   "t1": 8.22
+  },
+  {
+   "src": "audio/schiff-v4.mp3",
+   "at": [
+    0,
+    3.59
+   ],
+   "t1": 7.32
+  }
+ ],
+ "voiceName": "Kore"
+}

@@ -1,0 +1,116 @@
+{
+ "title": "Die erste Programmiererin der Welt",
+ "k": "Geschichte",
+ "pal": [
+  "#140e22",
+  "#241a3c",
+  "#362858"
+ ],
+ "quiz": [
+  "Wofür ist Ada Lovelace berühmt?",
+  "Sie schrieb eine der ersten Anleitungen für eine Rechenmaschine",
+  "Sie baute den ersten funktionierenden Computer",
+  "Sie erfand die Glühbirne"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Ada Lovelace",
+   "u": "https://de.wikipedia.org/wiki/Ada_Lovelace"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "ada",
+   "p": {
+    "mode": "who"
+   },
+   "lines": [
+    "London, 19. Jahrhundert. *Ada Lovelace*, Tochter des Dichters Lord Byron.",
+    "Ihre Mutter lässt sie Mathematik lernen."
+   ]
+  },
+  {
+   "block": "ada",
+   "p": {
+    "mode": "engine"
+   },
+   "lines": [
+    "Ada lernt *Charles Babbage* kennen.",
+    "Er plant eine mechanische Rechenmaschine, die *Analytical Engine*."
+   ]
+  },
+  {
+   "block": "ada",
+   "p": {
+    "mode": "notes"
+   },
+   "lines": [
+    "1843 übersetzt Ada einen Artikel über die Maschine.",
+    "Ihre eigenen *Anmerkungen* werden dreimal so lang wie der Text."
+   ]
+  },
+  {
+   "block": "ada",
+   "p": {
+    "mode": "program"
+   },
+   "lines": [
+    "Darin steht eine Schritt-für-Schritt-Anleitung für die Maschine.",
+    "Sie gilt als eines der ersten *Computerprogramme*."
+   ]
+  },
+  {
+   "block": "ada",
+   "p": {
+    "mode": "vision"
+   },
+   "lines": [
+    "Ada ahnte sogar: Solche Maschinen könnten mehr als rechnen, etwa *Musik* verarbeiten.",
+    "Gebaut wurde die Maschine nie. Eine Programmiersprache trägt heute ihren Namen: *Ada*."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/lovelace-v0.mp3",
+   "at": [
+    0,
+    5.71
+   ],
+   "t1": 7.59
+  },
+  {
+   "src": "audio/lovelace-v1.mp3",
+   "at": [
+    0,
+    2.41
+   ],
+   "t1": 6.08
+  },
+  {
+   "src": "audio/lovelace-v2.mp3",
+   "at": [
+    0,
+    4.98
+   ],
+   "t1": 8.12
+  },
+  {
+   "src": "audio/lovelace-v3.mp3",
+   "at": [
+    0,
+    3.8
+   ],
+   "t1": 6.14
+  },
+  {
+   "src": "audio/lovelace-v4.mp3",
+   "at": [
+    0,
+    6.33
+   ],
+   "t1": 11.22
+  }
+ ],
+ "voiceName": "Bodi"
+}

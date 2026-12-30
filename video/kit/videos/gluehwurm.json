@@ -1,0 +1,116 @@
+{
+ "title": "Warum leuchten Glühwürmchen?",
+ "k": "Tiere",
+ "pal": [
+  "#05100a",
+  "#0a2014",
+  "#123020"
+ ],
+ "quiz": [
+  "Wozu leuchten Glühwürmchen vor allem?",
+  "Um Partner der eigenen Art zu finden",
+  "Um im Dunkeln den Weg zu sehen",
+  "Um sich an kalten Nächten zu wärmen"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Leuchtkäfer",
+   "u": "https://de.wikipedia.org/wiki/Leuchtk%C3%A4fer"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "firefly",
+   "p": {
+    "mode": "night"
+   },
+   "lines": [
+    "Eine warme Sommernacht im Juni. Kleine Lichter schweben über der Wiese.",
+    "Das sind *Leuchtkäfer*, auch Glühwürmchen genannt."
+   ]
+  },
+  {
+   "block": "firefly",
+   "p": {
+    "mode": "chem"
+   },
+   "lines": [
+    "Das Licht entsteht durch eine *chemische Reaktion* im Hinterleib.",
+    "Ein Leuchtstoff reagiert mit *Sauerstoff*."
+   ]
+  },
+  {
+   "block": "firefly",
+   "p": {
+    "mode": "cold"
+   },
+   "lines": [
+    "Dabei wird fast keine Wärme frei.",
+    "Man spricht von *kaltem Licht*, ganz anders als bei einer alten Glühbirne."
+   ]
+  },
+  {
+   "block": "firefly",
+   "p": {
+    "mode": "signal"
+   },
+   "lines": [
+    "Das Leuchten ist eine *Botschaft*: Hier bin ich!",
+    "Damit finden Männchen und Weibchen zueinander."
+   ]
+  },
+  {
+   "block": "firefly",
+   "p": {
+    "mode": "code"
+   },
+   "lines": [
+    "Viele Arten blinken in einem eigenen *Rhythmus*.",
+    "So erkennen sie Partner der eigenen Art, wie an einem Lichtcode."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/gluehwurm-v0.mp3",
+   "at": [
+    0,
+    6.1
+   ],
+   "t1": 9.04
+  },
+  {
+   "src": "audio/gluehwurm-v1.mp3",
+   "at": [
+    0,
+    4.69
+   ],
+   "t1": 7.09
+  },
+  {
+   "src": "audio/gluehwurm-v2.mp3",
+   "at": [
+    0,
+    3.01
+   ],
+   "t1": 7.28
+  },
+  {
+   "src": "audio/gluehwurm-v3.mp3",
+   "at": [
+    0,
+    4.05
+   ],
+   "t1": 6.99
+  },
+  {
+   "src": "audio/gluehwurm-v4.mp3",
+   "at": [
+    0,
+    3.71
+   ],
+   "t1": 7.55
+  }
+ ],
+ "voiceName": "Leda"
+}
