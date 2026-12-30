@@ -1429,7 +1429,7 @@ $('#vl').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('#st').hi
 function start(i){vi=(i+VIDS.length)%VIDS.length;[V,AUD]=window.__ALL[vi];$('#qz').hidden=true;ended=false;
   since++;if(Q&&!Q.ids.includes(VIDS[vi]))Q=null;post({t:'pos',id:VIDS[vi]});stage.style.background=V.pal[0];$('#nv').hidden=!!V.audio;$('#tag').textContent=V.k;$('#ti').textContent=V.title;$('#bars').innerHTML=V.scenes.map(()=>'<i><b></b></i>').join('');scene(0)}
 function scene(s){si=s;sceneT0=performance.now();
-  if(V.audio){const A=V.audio[s];audio.pause();if(!audio.src.endsWith(A.src))audio.src=A.src;audio.muted=muted;try{audio.currentTime=0}catch(e){}if(!paused){const p=audio.play();if(p&&p.catch)p.catch(blocked)}}
+  if(V.audio){const A=V.audio[s];audio.pause();if(!audio.src.endsWith(A.src))audio.src=A.src;audio.muted=muted;try{audio.currentTime=A.s0||0}catch(e){}if(!paused){const p=audio.play();if(p&&p.catch)p.catch(blocked)}}
   line(0)}
 function line(l){const my=++run;li=l;lineT0=performance.now();const sc=V.scenes[si],t=sc.lines[l],cap=t.replace(/\*/g,'');
   const a=null;{let t=0;words=cap.split(/\s+/).filter(Boolean).map(w=>{const d=(.11+.028*w.length)/SPEED;const r=[t,t+d,w];t+=d+(/[.?!:]$/.test(w)?.22:/,$/.test(w)?.1:0)/SPEED;return r})}
