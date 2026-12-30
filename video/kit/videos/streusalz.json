@@ -73,5 +73,48 @@
     "Darum ist es in vielen Städten für Privatleute *verboten*. Sand oder Splitt helfen auch."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/streusalz-v0.mp3",
+   "at": [
+    0,
+    2.49
+   ],
+   "t1": 5.94
+  },
+  {
+   "src": "audio/streusalz-v1.mp3",
+   "at": [
+    0,
+    4.57
+   ],
+   "t1": 7.85
+  },
+  {
+   "src": "audio/streusalz-v2.mp3",
+   "at": [
+    0,
+    4.74
+   ],
+   "t1": 7.16
+  },
+  {
+   "src": "audio/streusalz-v3.mp3",
+   "at": [
+    0,
+    4.68
+   ],
+   "t1": 6.77
+  },
+  {
+   "src": "audio/streusalz-v4.mp3",
+   "at": [
+    0,
+    5.03
+   ],
+   "t1": 10.43
+  }
+ ],
+ "voiceName": "Bodi"
 }

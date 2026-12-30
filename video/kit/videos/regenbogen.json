@@ -69,5 +69,48 @@
     "Und jeder Mensch sieht seinen ganz eigenen Regenbogen, aus anderen Tropfen."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/regenbogen-v0.mp3",
+   "at": [
+    0,
+    5.25
+   ],
+   "t1": 7.47
+  },
+  {
+   "src": "audio/regenbogen-v1.mp3",
+   "at": [
+    0,
+    4.32
+   ],
+   "t1": 8.86
+  },
+  {
+   "src": "audio/regenbogen-v2.mp3",
+   "at": [
+    0,
+    3.25
+   ],
+   "t1": 7.68
+  },
+  {
+   "src": "audio/regenbogen-v3.mp3",
+   "at": [
+    0,
+    4.32
+   ],
+   "t1": 8.91
+  },
+  {
+   "src": "audio/regenbogen-v4.mp3",
+   "at": [
+    0,
+    3.38
+   ],
+   "t1": 7.82
+  }
+ ],
+ "voiceName": "Kore"
 }

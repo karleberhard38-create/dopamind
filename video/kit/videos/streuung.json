@@ -69,5 +69,48 @@
     "Risiko verschwindet nie ganz, aber es wird *kleiner*."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/streuung-v0.mp3",
+   "at": [
+    0,
+    4.85
+   ],
+   "t1": 6.57
+  },
+  {
+   "src": "audio/streuung-v1.mp3",
+   "at": [
+    0,
+    4.99
+   ],
+   "t1": 6.57
+  },
+  {
+   "src": "audio/streuung-v2.mp3",
+   "at": [
+    0,
+    5.35
+   ],
+   "t1": 8.4
+  },
+  {
+   "src": "audio/streuung-v3.mp3",
+   "at": [
+    0,
+    4.8
+   ],
+   "t1": 7.89
+  },
+  {
+   "src": "audio/streuung-v4.mp3",
+   "at": [
+    0,
+    5.46
+   ],
+   "t1": 9.06
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -73,5 +73,48 @@
     "Sie wechseln dabei ab, wer innen im Warmen steht."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/pinguin-v0.mp3",
+   "at": [
+    0,
+    3.72
+   ],
+   "t1": 7.39
+  },
+  {
+   "src": "audio/pinguin-v1.mp3",
+   "at": [
+    0,
+    3.63
+   ],
+   "t1": 7.85
+  },
+  {
+   "src": "audio/pinguin-v2.mp3",
+   "at": [
+    0,
+    4.89
+   ],
+   "t1": 6.51
+  },
+  {
+   "src": "audio/pinguin-v3.mp3",
+   "at": [
+    0,
+    6.32
+   ],
+   "t1": 7.93
+  },
+  {
+   "src": "audio/pinguin-v4.mp3",
+   "at": [
+    0,
+    4.32
+   ],
+   "t1": 6.95
+  }
+ ],
+ "voiceName": "Charon"
 }

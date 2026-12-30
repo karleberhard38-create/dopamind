@@ -69,5 +69,48 @@
     "Und strafbar ist Abseits erst, wenn der Spieler ins Spiel *eingreift*."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/abseits-v0.mp3",
+   "at": [
+    0,
+    3.54
+   ],
+   "t1": 6.12
+  },
+  {
+   "src": "audio/abseits-v1.mp3",
+   "at": [
+    0,
+    6.69
+   ],
+   "t1": 8.56
+  },
+  {
+   "src": "audio/abseits-v2.mp3",
+   "at": [
+    0,
+    3.5
+   ],
+   "t1": 5.52
+  },
+  {
+   "src": "audio/abseits-v3.mp3",
+   "at": [
+    0,
+    3.27
+   ],
+   "t1": 5.68
+  },
+  {
+   "src": "audio/abseits-v4.mp3",
+   "at": [
+    0,
+    4.17
+   ],
+   "t1": 8.32
+  }
+ ],
+ "voiceName": "Bodi"
 }
