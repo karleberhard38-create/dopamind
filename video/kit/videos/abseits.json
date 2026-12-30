@@ -1,0 +1,116 @@
+{
+ "title": "Abseits einfach erklärt",
+ "k": "Sport",
+ "pal": [
+  "#0a1e10",
+  "#14381e",
+  "#1e5a2c"
+ ],
+ "quiz": [
+  "Ein Stürmer steht beim Pass auf gleicher Höhe mit dem vorletzten Verteidiger. Ist das Abseits?",
+  "Nein, gleiche Höhe ist kein Abseits",
+  "Ja, gleiche Höhe ist immer Abseits",
+  "Nur wenn der Torwart im Tor steht"
+ ],
+ "sources": [
+  {
+   "t": "Bundesliga: Abseits im Fußball einfach erklärt",
+   "u": "https://www.bundesliga.com/de/faq/wie-sehen-die-fussball-regeln-aus/abseits-im-fussball-einfach-erklaert-23048"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "offside",
+   "p": {
+    "mode": "why"
+   },
+   "lines": [
+    "Ohne Abseits könnte ein Stürmer einfach *vor dem Tor* warten.",
+    "Die Regel sorgt dafür, dass das Spiel offen bleibt."
+   ]
+  },
+  {
+   "block": "offside",
+   "p": {
+    "mode": "rule"
+   },
+   "lines": [
+    "Abseits steht, wer beim Pass *näher am gegnerischen Tor* ist als Ball und vorletzter Gegner.",
+    "Meist ist der letzte Gegner der Torwart."
+   ]
+  },
+  {
+   "block": "offside",
+   "p": {
+    "mode": "moment"
+   },
+   "lines": [
+    "Entscheidend ist der Moment, in dem der Ball *gespielt* wird.",
+    "Nicht, wo der Stürmer steht, wenn er ihn annimmt."
+   ]
+  },
+  {
+   "block": "offside",
+   "p": {
+    "mode": "half"
+   },
+   "lines": [
+    "In der *eigenen Hälfte* gibt es kein Abseits.",
+    "Und auf gleicher Höhe ist auch *kein* Abseits."
+   ]
+  },
+  {
+   "block": "offside",
+   "p": {
+    "mode": "except"
+   },
+   "lines": [
+    "Bei *Einwurf*, *Eckstoß* und *Abstoß* gilt die Regel nicht.",
+    "Und strafbar ist Abseits erst, wenn der Spieler ins Spiel *eingreift*."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/abseits-v0.mp3",
+   "at": [
+    0,
+    3.54
+   ],
+   "t1": 6.12
+  },
+  {
+   "src": "audio/abseits-v1.mp3",
+   "at": [
+    0,
+    6.69
+   ],
+   "t1": 8.56
+  },
+  {
+   "src": "audio/abseits-v2.mp3",
+   "at": [
+    0,
+    3.5
+   ],
+   "t1": 5.52
+  },
+  {
+   "src": "audio/abseits-v3.mp3",
+   "at": [
+    0,
+    3.27
+   ],
+   "t1": 5.68
+  },
+  {
+   "src": "audio/abseits-v4.mp3",
+   "at": [
+    0,
+    4.17
+   ],
+   "t1": 8.32
+  }
+ ],
+ "voiceName": "Bodi"
+}

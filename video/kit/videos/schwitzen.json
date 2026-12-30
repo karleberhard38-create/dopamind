@@ -1,0 +1,120 @@
+{
+ "title": "Warum schwitzen wir?",
+ "k": "Körper",
+ "pal": [
+  "#1e0e0a",
+  "#361a12",
+  "#50281c"
+ ],
+ "quiz": [
+  "Wodurch kühlt Schweiß den Körper?",
+  "Durch das Verdunsten auf der Haut",
+  "Weil Schweiß kälter ist als Wasser",
+  "Weil er die Haut vor der Sonne abschirmt"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Schweiß",
+   "u": "https://de.wikipedia.org/wiki/Schwei%C3%9F"
+  },
+  {
+   "t": "Wikipedia: Verdunstungskälte",
+   "u": "https://de.wikipedia.org/wiki/Verdunstungsk%C3%A4lte"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "sweat",
+   "p": {
+    "mode": "hot"
+   },
+   "lines": [
+    "Dein Körper fühlt sich bei etwa *37 Grad* am wohlsten.",
+    "Beim Sport oder in der Hitze wird es ihm zu warm."
+   ]
+  },
+  {
+   "block": "sweat",
+   "p": {
+    "mode": "glands"
+   },
+   "lines": [
+    "Dann schalten sich Millionen kleiner *Schweißdrüsen* ein.",
+    "Sie geben Wasser auf die Haut ab."
+   ]
+  },
+  {
+   "block": "sweat",
+   "p": {
+    "mode": "evap"
+   },
+   "lines": [
+    "Der Trick ist nicht der Schweiß selbst, sondern sein *Verdunsten*.",
+    "Dafür braucht er Wärme, und die holt er sich aus deiner Haut."
+   ]
+  },
+  {
+   "block": "sweat",
+   "p": {
+    "mode": "cool"
+   },
+   "lines": [
+    "So *kühlt* dich das Verdunsten ab.",
+    "Wie nach dem Schwimmen, wenn du nass im Wind stehst."
+   ]
+  },
+  {
+   "block": "sweat",
+   "p": {
+    "mode": "humid"
+   },
+   "lines": [
+    "Ist die Luft feucht und schwül, verdunstet Schweiß schlecht.",
+    "Darum fühlt sich Schwüle so viel *heißer* an."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/schwitzen-v0.mp3",
+   "at": [
+    0,
+    3.71
+   ],
+   "t1": 6.44
+  },
+  {
+   "src": "audio/schwitzen-v1.mp3",
+   "at": [
+    0,
+    3.36
+   ],
+   "t1": 5.48
+  },
+  {
+   "src": "audio/schwitzen-v2.mp3",
+   "at": [
+    0,
+    4.55
+   ],
+   "t1": 7.3
+  },
+  {
+   "src": "audio/schwitzen-v3.mp3",
+   "at": [
+    0,
+    3.19
+   ],
+   "t1": 5.33
+  },
+  {
+   "src": "audio/schwitzen-v4.mp3",
+   "at": [
+    0,
+    4.5
+   ],
+   "t1": 6.81
+  }
+ ],
+ "voiceName": "Bodi"
+}

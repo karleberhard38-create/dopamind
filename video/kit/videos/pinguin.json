@@ -1,0 +1,120 @@
+{
+ "title": "Warum frieren Pinguine nicht an den Füßen?",
+ "k": "Tiere",
+ "pal": [
+  "#061424",
+  "#0e2440",
+  "#18365c"
+ ],
+ "quiz": [
+  "Wie verhindern Pinguine, dass sie über die Füße zu viel Wärme verlieren?",
+  "Das Blut gibt seine Wärme schon im Bein wieder ab, die Füße bleiben kalt",
+  "Sie haben dicke Federn an den Füßen",
+  "Sie stehen immer auf einem Bein"
+ ],
+ "sources": [
+  {
+   "t": "Planet Wissen: Wieso können Pinguine barfuß auf dem Eis stehen?",
+   "u": "https://www.planet-wissen.de/natur/voegel/pinguine/barfuss-auf-eis-100.html"
+  },
+  {
+   "t": "Wikipedia: Wundernetz",
+   "u": "https://de.wikipedia.org/wiki/Wundernetz"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "peng",
+   "p": {
+    "mode": "ice"
+   },
+   "lines": [
+    "Kaiserpinguine stehen wochenlang auf dem Eis.",
+    "Bei Kälte bis *minus 50 Grad*, und das barfuß."
+   ]
+  },
+  {
+   "block": "peng",
+   "p": {
+    "mode": "cold"
+   },
+   "lines": [
+    "Ihr Trick: Die Füße dürfen *kalt* sein.",
+    "Kalte Füße geben kaum Wärme ans Eis ab. Und sie frieren nicht fest."
+   ]
+  },
+  {
+   "block": "peng",
+   "p": {
+    "mode": "net"
+   },
+   "lines": [
+    "In den Beinen liegen warme und kalte Adern *dicht nebeneinander*.",
+    "Das nennt man ein *Wundernetz*."
+   ]
+  },
+  {
+   "block": "peng",
+   "p": {
+    "mode": "swap"
+   },
+   "lines": [
+    "Das warme Blut, das nach unten fließt, gibt seine Wärme an das kalte Blut ab, das hochfließt.",
+    "So bleibt die Wärme im *Körper*."
+   ]
+  },
+  {
+   "block": "peng",
+   "p": {
+    "mode": "huddle"
+   },
+   "lines": [
+    "Und wird es richtig kalt, kuscheln sie sich eng zusammen.",
+    "Sie wechseln dabei ab, wer innen im Warmen steht."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/pinguin-v0.mp3",
+   "at": [
+    0,
+    3.72
+   ],
+   "t1": 7.39
+  },
+  {
+   "src": "audio/pinguin-v1.mp3",
+   "at": [
+    0,
+    3.63
+   ],
+   "t1": 7.85
+  },
+  {
+   "src": "audio/pinguin-v2.mp3",
+   "at": [
+    0,
+    4.89
+   ],
+   "t1": 6.51
+  },
+  {
+   "src": "audio/pinguin-v3.mp3",
+   "at": [
+    0,
+    6.32
+   ],
+   "t1": 7.93
+  },
+  {
+   "src": "audio/pinguin-v4.mp3",
+   "at": [
+    0,
+    4.32
+   ],
+   "t1": 6.95
+  }
+ ],
+ "voiceName": "Charon"
+}
