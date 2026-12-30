@@ -1,0 +1,73 @@
+{
+ "title": "Brutto, Netto: Wo bleibt mein Geld?",
+ "k": "Geld",
+ "pal": [
+  "#0f1a14",
+  "#1a3024",
+  "#264634"
+ ],
+ "quiz": [
+  "Was ist der Unterschied zwischen Brutto und Netto?",
+  "Netto ist, was nach Steuern und Sozialabgaben übrig bleibt",
+  "Netto ist das Gehalt plus Bonus",
+  "Brutto ist, was auf dem Konto landet"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Nettolohn",
+   "u": "https://de.wikipedia.org/wiki/Nettolohn"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "pay",
+   "p": {
+    "mode": "two"
+   },
+   "lines": [
+    "Auf jeder Gehaltsabrechnung stehen zwei Zahlen: *Brutto* und *Netto*.",
+    "Brutto ist mehr. Aber ausgezahlt wird Netto."
+   ]
+  },
+  {
+   "block": "pay",
+   "p": {
+    "mode": "tax"
+   },
+   "lines": [
+    "Zuerst geht die *Lohnsteuer* ab.",
+    "Damit zahlt der Staat zum Beispiel Schulen, Straßen und Polizei."
+   ]
+  },
+  {
+   "block": "pay",
+   "p": {
+    "mode": "social"
+   },
+   "lines": [
+    "Dann kommen die *Sozialversicherungen*:",
+    "Rente, Krankenkasse, Pflege und Arbeitslosenversicherung."
+   ]
+  },
+  {
+   "block": "pay",
+   "p": {
+    "mode": "share"
+   },
+   "lines": [
+    "Ungefähr genauso viel zahlt dein *Arbeitgeber* noch obendrauf.",
+    "Er gibt also mehr für dich aus, als auf deinem Brutto steht."
+   ]
+  },
+  {
+   "block": "pay",
+   "p": {
+    "mode": "net"
+   },
+   "lines": [
+    "Was übrig bleibt, landet auf deinem Konto: das *Netto*.",
+    "Merke: Bei Jobangeboten wird fast immer *Brutto* genannt."
+   ]
+  }
+ ]
+}

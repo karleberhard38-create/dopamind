@@ -2,9 +2,13 @@
  "voice": "Bodi",
  "videos": [
   {
-   "id": "regenbogen",
-   "script": "video/kit/videos/regenbogen.json",
+   "id": "eisberg",
+   "script": "video/kit/videos/eisberg.json",
    "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Kore"
@@ -14,23 +18,15 @@
      "Bodi"
     ],
     [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
      "models/gemini-2.5-pro-preview-tts",
      "Kore"
     ]
    ]
   },
   {
-   "id": "mondphasen",
-   "script": "video/kit/videos/mondphasen.json",
+   "id": "schnee",
+   "script": "video/kit/videos/schnee.json",
    "tries": [
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Charon"
@@ -40,15 +36,23 @@
      "Bodi"
     ],
     [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
      "Charon"
     ]
    ]
   },
   {
-   "id": "zwiebel",
-   "script": "video/kit/videos/zwiebel.json",
+   "id": "magen",
+   "script": "video/kit/videos/magen.json",
    "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Leda"
@@ -58,23 +62,15 @@
      "Bodi"
     ],
     [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
      "models/gemini-2.5-pro-preview-tts",
      "Leda"
     ]
    ]
   },
   {
-   "id": "schwitzen",
-   "script": "video/kit/videos/schwitzen.json",
+   "id": "brutto",
+   "script": "video/kit/videos/brutto.json",
    "tries": [
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Puck"
@@ -84,15 +80,23 @@
      "Bodi"
     ],
     [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
      "Puck"
     ]
    ]
   },
   {
-   "id": "seife",
-   "script": "video/kit/videos/seife.json",
+   "id": "euroecht",
+   "script": "video/kit/videos/euroecht.json",
    "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Aoede"
@@ -102,23 +106,15 @@
      "Bodi"
     ],
     [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
      "models/gemini-2.5-pro-preview-tts",
      "Aoede"
     ]
    ]
   },
   {
-   "id": "streusalz",
-   "script": "video/kit/videos/streusalz.json",
+   "id": "zebra",
+   "script": "video/kit/videos/zebra.json",
    "tries": [
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Kore"
@@ -128,15 +124,23 @@
      "Bodi"
     ],
     [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
      "Kore"
     ]
    ]
   },
   {
-   "id": "pinguin",
-   "script": "video/kit/videos/pinguin.json",
+   "id": "fische",
+   "script": "video/kit/videos/fische.json",
    "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Charon"
@@ -146,23 +150,15 @@
      "Bodi"
     ],
     [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
      "models/gemini-2.5-pro-preview-tts",
      "Charon"
     ]
    ]
   },
   {
-   "id": "wright",
-   "script": "video/kit/videos/wright.json",
+   "id": "kompass",
+   "script": "video/kit/videos/kompass.json",
    "tries": [
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Leda"
@@ -172,15 +168,23 @@
      "Bodi"
     ],
     [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
      "Leda"
     ]
    ]
   },
   {
-   "id": "abseits",
-   "script": "video/kit/videos/abseits.json",
+   "id": "telefon",
+   "script": "video/kit/videos/telefon.json",
    "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Puck"
@@ -190,29 +194,25 @@
      "Bodi"
     ],
     [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
      "models/gemini-2.5-pro-preview-tts",
      "Puck"
     ]
    ]
   },
   {
-   "id": "streuung",
-   "script": "video/kit/videos/streuung.json",
+   "id": "fussball",
+   "script": "video/kit/videos/fussball.json",
    "tries": [
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
     [
      "models/gemini-2.5-flash-preview-tts",
      "Aoede"
     ],
     [
      "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
      "Bodi"
     ],
     [
@@ -222,5 +222,5 @@
    ]
   }
  ],
- "run": "2026-12-30c"
+ "run": "2026-12-30d"
 }

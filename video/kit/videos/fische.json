@@ -1,0 +1,73 @@
+{
+ "title": "Wie atmen Fische unter Wasser?",
+ "k": "Tiere",
+ "pal": [
+  "#04182a",
+  "#082c48",
+  "#0e4266"
+ ],
+ "quiz": [
+  "Warum kann ein Fisch an Land nicht atmen?",
+  "Seine Kiemenblättchen fallen an der Luft zusammen",
+  "An Land gibt es weniger Sauerstoff",
+  "Fische brauchen gar keinen Sauerstoff"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Kieme",
+   "u": "https://de.wikipedia.org/wiki/Kieme"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "fish",
+   "p": {
+    "mode": "air"
+   },
+   "lines": [
+    "Wir atmen Luft. Fische atmen auch *Sauerstoff*.",
+    "Aber den, der im Wasser *gelöst* ist."
+   ]
+  },
+  {
+   "block": "fish",
+   "p": {
+    "mode": "little"
+   },
+   "lines": [
+    "Im Wasser steckt viel *weniger* Sauerstoff als in der Luft.",
+    "Fische müssen ihn also sehr gründlich herausholen."
+   ]
+  },
+  {
+   "block": "fish",
+   "p": {
+    "mode": "gills"
+   },
+   "lines": [
+    "Dafür haben sie *Kiemen*, seitlich am Kopf.",
+    "Sie bestehen aus hauchdünnen, gut durchbluteten Blättchen."
+   ]
+  },
+  {
+   "block": "fish",
+   "p": {
+    "mode": "flow"
+   },
+   "lines": [
+    "Der Fisch nimmt Wasser ins *Maul* und drückt es durch die Kiemen.",
+    "Dabei geht der Sauerstoff ins Blut über."
+   ]
+  },
+  {
+   "block": "fish",
+   "p": {
+    "mode": "out"
+   },
+   "lines": [
+    "An Land fallen die feinen Blättchen zusammen.",
+    "Darum kann ein Fisch an der Luft *nicht* atmen, obwohl dort mehr Sauerstoff ist."
+   ]
+  }
+ ]
+}

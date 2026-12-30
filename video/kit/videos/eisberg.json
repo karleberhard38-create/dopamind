@@ -1,0 +1,77 @@
+{
+ "title": "Warum schwimmt Eis?",
+ "k": "Erde",
+ "pal": [
+  "#06182a",
+  "#0c2c48",
+  "#144466"
+ ],
+ "quiz": [
+  "Warum schwimmt Eis auf dem Wasser?",
+  "Gefrorenes Wasser braucht mehr Platz und ist darum leichter",
+  "Im Eis sind Luftblasen, die es tragen",
+  "Kaltes Wasser drückt das Eis nach oben"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Dichteanomalie",
+   "u": "https://de.wikipedia.org/wiki/Dichteanomalie"
+  },
+  {
+   "t": "Wikipedia: Eisberg",
+   "u": "https://de.wikipedia.org/wiki/Eisberg"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "berg",
+   "p": {
+    "mode": "odd"
+   },
+   "lines": [
+    "Fast alle Stoffe werden *dichter*, wenn sie fest werden.",
+    "Wasser macht es umgekehrt."
+   ]
+  },
+  {
+   "block": "berg",
+   "p": {
+    "mode": "grid"
+   },
+   "lines": [
+    "Beim Gefrieren ordnen sich die Wasserteilchen in einem *Gitter* mit viel Platz.",
+    "Eis braucht darum rund *neun Prozent mehr Raum* als flüssiges Wasser."
+   ]
+  },
+  {
+   "block": "berg",
+   "p": {
+    "mode": "float"
+   },
+   "lines": [
+    "Mehr Raum bei gleichem Gewicht heißt: Eis ist *leichter* als Wasser.",
+    "Deshalb schwimmt es oben."
+   ]
+  },
+  {
+   "block": "berg",
+   "p": {
+    "mode": "tip"
+   },
+   "lines": [
+    "Vom Eisberg sieht man aber nur die *Spitze*.",
+    "Rund *neun Zehntel* liegen unter Wasser."
+   ]
+  },
+  {
+   "block": "berg",
+   "p": {
+    "mode": "lake"
+   },
+   "lines": [
+    "Für Fische ist das ein Glück: Seen frieren von *oben* zu.",
+    "Das Eis wirkt wie ein Deckel, darunter bleibt es flüssig."
+   ]
+  }
+ ]
+}

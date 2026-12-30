@@ -1,0 +1,73 @@
+{
+ "title": "Ist dieser Geldschein echt?",
+ "k": "Geld",
+ "pal": [
+  "#14102a",
+  "#241c48",
+  "#34286a"
+ ],
+ "quiz": [
+  "Wie lautet der Prüftest für Euro-Scheine?",
+  "Fühlen, Sehen, Kippen",
+  "Riechen, Falten, Reißen",
+  "Wiegen, Messen, Zählen"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Eurobanknoten",
+   "u": "https://de.wikipedia.org/wiki/Eurobanknoten"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "note",
+   "p": {
+    "mode": "three"
+   },
+   "lines": [
+    "Für echte Euro-Scheine gibt es einen einfachen Test:",
+    "*Fühlen*, *Sehen*, *Kippen*."
+   ]
+  },
+  {
+   "block": "note",
+   "p": {
+    "mode": "feel"
+   },
+   "lines": [
+    "Fühlen: Das Papier ist fest und griffig.",
+    "Manche Stellen, etwa die großen Zahlen, sind *erhaben*. Du spürst sie mit dem Finger."
+   ]
+  },
+  {
+   "block": "note",
+   "p": {
+    "mode": "see"
+   },
+   "lines": [
+    "Sehen: Halte den Schein gegen das Licht.",
+    "Dann erscheint ein *Wasserzeichen* mit einem Porträt und dem Wert."
+   ]
+  },
+  {
+   "block": "note",
+   "p": {
+    "mode": "tilt"
+   },
+   "lines": [
+    "Kippen: Das *Hologramm* glitzert und ändert sein Bild.",
+    "Und die *Zahl* unten links wechselt ihre Farbe."
+   ]
+  },
+  {
+   "block": "note",
+   "p": {
+    "mode": "act"
+   },
+   "lines": [
+    "Kommt dir ein Schein komisch vor, vergleich ihn mit einem anderen.",
+    "Und prüf nie nur *ein* Merkmal, sondern mehrere."
+   ]
+  }
+ ]
+}

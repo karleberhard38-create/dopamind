@@ -1,0 +1,71 @@
+{
+ "title": "Wie entsteht eine Schneeflocke?",
+ "k": "Erde",
+ "pal": [
+  "#0a1424",
+  "#142640",
+  "#1e3a5c"
+ ],
+ "quiz": [
+  "Warum haben Schneeflocken sechs Arme?",
+  "Weil sich Wassermoleküle zu Sechsecken anordnen",
+  "Weil sie sich im Wind sechsmal drehen",
+  "Weil sechs Staubkörnchen zusammenkleben"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Schneekristall",
+   "u": "https://de.wikipedia.org/wiki/Schneekristall"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "snow",
+   "p": {
+    "mode": "cloud"
+   },
+   "lines": [
+    "Hoch oben in kalten Wolken schwebt Wasserdampf.",
+    "Dazu winzige *Staubkörnchen*, kleiner als man sehen kann."
+   ]
+  },
+  {
+   "block": "snow",
+   "p": {
+    "mode": "seed"
+   },
+   "lines": [
+    "An so einem Körnchen *gefriert* der Dampf zu einem Eiskristall."
+   ]
+  },
+  {
+   "block": "snow",
+   "p": {
+    "mode": "six"
+   },
+   "lines": [
+    "Wassermoleküle verbinden sich am liebsten im Winkel, der *Sechsecke* ergibt.",
+    "Darum hat jede Schneeflocke *sechs* Arme."
+   ]
+  },
+  {
+   "block": "snow",
+   "p": {
+    "mode": "grow"
+   },
+   "lines": [
+    "Auf dem Weg nach unten wächst der Kristall weiter.",
+    "Temperatur und Feuchtigkeit ändern sich ständig, und damit seine *Form*."
+   ]
+  },
+  {
+   "block": "snow",
+   "p": {
+    "mode": "unique"
+   },
+   "lines": [
+    "Weil jede Flocke ihren eigenen Weg nimmt, gleicht praktisch *keine* der anderen."
+   ]
+  }
+ ]
+}

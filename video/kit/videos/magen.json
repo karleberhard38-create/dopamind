@@ -1,0 +1,73 @@
+{
+ "title": "Warum knurrt der Magen?",
+ "k": "Körper",
+ "pal": [
+  "#1e0e14",
+  "#361a24",
+  "#502838"
+ ],
+ "quiz": [
+  "Was hörst du, wenn der Magen knurrt?",
+  "Luft und Flüssigkeit, die von Muskelwellen weitergeschoben werden",
+  "Den Magen, der vor Hunger schrumpft",
+  "Das Herz, das schneller schlägt"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia (engl.): Stomach rumble",
+   "u": "https://en.wikipedia.org/wiki/Stomach_rumble"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "gut",
+   "p": {
+    "mode": "tube"
+   },
+   "lines": [
+    "Dein Magen und Darm sind ein langer *Schlauch* aus Muskeln.",
+    "Diese Muskeln drücken den Inhalt in *Wellen* weiter."
+   ]
+  },
+  {
+   "block": "gut",
+   "p": {
+    "mode": "gas"
+   },
+   "lines": [
+    "Dabei werden auch *Luft* und Gase mitgeschoben.",
+    "Wenn sie blubbern und gluckern, hörst du das Knurren."
+   ]
+  },
+  {
+   "block": "gut",
+   "p": {
+    "mode": "empty"
+   },
+   "lines": [
+    "Ist der Magen leer, ist es besonders *laut*.",
+    "Denn dann dämpft kein Essen das Geräusch."
+   ]
+  },
+  {
+   "block": "gut",
+   "p": {
+    "mode": "clean"
+   },
+   "lines": [
+    "Der leere Darm räumt etwa alle *eineinhalb bis zwei Stunden* mit starken Muskelwellen auf.",
+    "Darum knurrt es oft, wenn du länger nichts gegessen hast."
+   ]
+  },
+  {
+   "block": "gut",
+   "p": {
+    "mode": "normal"
+   },
+   "lines": [
+    "Knurren ist also kein Hilfeschrei, sondern ganz *normal*.",
+    "Es knurrt auch, wenn du satt bist, nur leiser."
+   ]
+  }
+ ]
+}

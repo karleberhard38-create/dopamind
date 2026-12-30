@@ -1,0 +1,73 @@
+{
+ "title": "Warum hat der klassische Fußball 32 Felder?",
+ "k": "Sport",
+ "pal": [
+  "#0a1e10",
+  "#14381e",
+  "#1e5a2c"
+ ],
+ "quiz": [
+  "Woraus besteht der klassische Fußball?",
+  "12 Fünfecken und 20 Sechsecken",
+  "32 gleich großen Sechsecken",
+  "16 Quadraten und 16 Dreiecken"
+ ],
+ "sources": [
+  {
+   "t": "Planet Wissen: Fußball und Geometrie",
+   "u": "https://www.planet-wissen.de/natur/forschung/mathematik/pwiewissensfrage120.html"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "ball",
+   "p": {
+    "mode": "old"
+   },
+   "lines": [
+    "Früher bestanden Fußbälle aus länglichen *Lederstreifen*, wie ein Volleyball.",
+    "Richtig rund waren sie nicht."
+   ]
+  },
+  {
+   "block": "ball",
+   "p": {
+    "mode": "shape"
+   },
+   "lines": [
+    "Dann kam eine clevere Form: *12 Fünfecke* und *20 Sechsecke*.",
+    "Zusammen 32 Felder, fast schon eine Kugel."
+   ]
+  },
+  {
+   "block": "ball",
+   "p": {
+    "mode": "why"
+   },
+   "lines": [
+    "Nur mit Sechsecken wird es flach wie ein *Teppich*.",
+    "Erst die Fünfecke biegen die Fläche zur Kugel."
+   ]
+  },
+  {
+   "block": "ball",
+   "p": {
+    "mode": "tv"
+   },
+   "lines": [
+    "Bei der WM *1970* in Mexiko wurde der Ball weltberühmt: der *Telstar*.",
+    "Schwarze Fünfecke, weiße Sechsecke, gut zu sehen im *Schwarzweiß-Fernsehen*."
+   ]
+  },
+  {
+   "block": "ball",
+   "p": {
+    "mode": "today"
+   },
+   "lines": [
+    "Heute haben WM-Bälle oft viel *weniger* Teile, verklebt statt genäht.",
+    "Aber gemalt wird der Fußball fast immer noch so."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Warum haben Zebras Streifen?",
+ "k": "Tiere",
+ "pal": [
+  "#1a140a",
+  "#30260f",
+  "#4a3a18"
+ ],
+ "quiz": [
+  "Wozu dienen die Streifen der Zebras nach heutigem Wissen vor allem?",
+  "Sie halten stechende Fliegen ab",
+  "Sie machen Zebras schneller",
+  "Sie helfen beim Finden von Wasser"
+ ],
+ "sources": [
+  {
+   "t": "UC Davis: How zebra stripes disrupt flies’ flight patterns",
+   "u": "https://www.ucdavis.edu/curiosity/news/how-zebra-stripes-disrupt-flies-flight-patterns"
+  },
+  {
+   "t": "Spektrum: Streifen schützen vor Insekten",
+   "u": "https://www.spektrum.de/news/streifen-schuetzen-vor-insekten/1625520"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "zebra",
+   "p": {
+    "mode": "riddle"
+   },
+   "lines": [
+    "Über die Streifen der Zebras rätselte schon *Darwin*.",
+    "Tarnung? Kühlung? Lange war es unklar."
+   ]
+  },
+  {
+   "block": "zebra",
+   "p": {
+    "mode": "flies"
+   },
+   "lines": [
+    "Wo Zebras leben, gibt es viele *Bremsen* und Stechfliegen.",
+    "Sie übertragen Krankheiten."
+   ]
+  },
+  {
+   "block": "zebra",
+   "p": {
+    "mode": "test"
+   },
+   "lines": [
+    "Forschende stellten Zebras und Pferde auf eine Weide.",
+    "Die Fliegen umkreisten beide, landeten auf Zebras aber *seltener*."
+   ]
+  },
+  {
+   "block": "zebra",
+   "p": {
+    "mode": "coat"
+   },
+   "lines": [
+    "Dann bekamen Pferde einen *gestreiften Mantel*.",
+    "Auch darauf landeten kaum noch Fliegen."
+   ]
+  },
+  {
+   "block": "zebra",
+   "p": {
+    "mode": "why"
+   },
+   "lines": [
+    "Die Streifen bringen die Fliegen beim Landeanflug durcheinander.",
+    "Sie bremsen nicht richtig und *prallen* ab."
+   ]
+  }
+ ]
+}
