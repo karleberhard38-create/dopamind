@@ -73,5 +73,48 @@
     "Und Schiffe messen damit, wie *tief* das Meer ist."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/echo-v0.mp3",
+   "at": [
+    0,
+    2.76
+   ],
+   "t1": 4.89
+  },
+  {
+   "src": "audio/echo-v1.mp3",
+   "at": [
+    0,
+    2.53
+   ],
+   "t1": 7.26
+  },
+  {
+   "src": "audio/echo-v2.mp3",
+   "at": [
+    0,
+    5.45
+   ],
+   "t1": 7.7
+  },
+  {
+   "src": "audio/echo-v3.mp3",
+   "at": [
+    0,
+    5.03
+   ],
+   "t1": 9.22
+  },
+  {
+   "src": "audio/echo-v4.mp3",
+   "at": [
+    0,
+    5.04
+   ],
+   "t1": 7.58
+  }
+ ],
+ "voiceName": "Bodi"
 }

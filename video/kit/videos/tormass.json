@@ -68,5 +68,47 @@
     "Egal ob in der Bundesliga oder bei der WM."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/tormass-v0.mp3",
+   "at": [
+    0
+   ],
+   "t1": 6.56
+  },
+  {
+   "src": "audio/tormass-v1.mp3",
+   "at": [
+    0,
+    3.13
+   ],
+   "t1": 6.67
+  },
+  {
+   "src": "audio/tormass-v2.mp3",
+   "at": [
+    0,
+    4.88
+   ],
+   "t1": 9.32
+  },
+  {
+   "src": "audio/tormass-v3.mp3",
+   "at": [
+    0,
+    5.57
+   ],
+   "t1": 7.97
+  },
+  {
+   "src": "audio/tormass-v4.mp3",
+   "at": [
+    0,
+    3.67
+   ],
+   "t1": 6.17
+  }
+ ],
+ "voiceName": "Leda"
 }

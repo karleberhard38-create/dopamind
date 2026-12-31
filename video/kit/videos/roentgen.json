@@ -72,5 +72,47 @@
     "*1901* bekam er den allerersten Nobelpreis für Physik."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/roentgen-v0.mp3",
+   "at": [
+    0,
+    8.53
+   ],
+   "t1": 12.41
+  },
+  {
+   "src": "audio/roentgen-v1.mp3",
+   "at": [
+    0,
+    5.66
+   ],
+   "t1": 7.0
+  },
+  {
+   "src": "audio/roentgen-v2.mp3",
+   "at": [
+    0,
+    6.76
+   ],
+   "t1": 8.46
+  },
+  {
+   "src": "audio/roentgen-v3.mp3",
+   "at": [
+    0
+   ],
+   "t1": 6.32
+  },
+  {
+   "src": "audio/roentgen-v4.mp3",
+   "at": [
+    0,
+    5.61
+   ],
+   "t1": 9.21
+  }
+ ],
+ "voiceName": "Bodi"
 }

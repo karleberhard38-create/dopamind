@@ -72,5 +72,47 @@
     "Ein Tipp: Ab und zu bewusst blinzeln und in die *Ferne* schauen."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/blinzeln-v0.mp3",
+   "at": [
+    0,
+    4.04
+   ],
+   "t1": 5.21
+  },
+  {
+   "src": "audio/blinzeln-v1.mp3",
+   "at": [
+    0,
+    4.51
+   ],
+   "t1": 6.29
+  },
+  {
+   "src": "audio/blinzeln-v2.mp3",
+   "at": [
+    0,
+    3.0
+   ],
+   "t1": 4.85
+  },
+  {
+   "src": "audio/blinzeln-v3.mp3",
+   "at": [
+    0,
+    2.5
+   ],
+   "t1": 4.74
+  },
+  {
+   "src": "audio/blinzeln-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.55
+  }
+ ],
+ "voiceName": "Charon"
 }

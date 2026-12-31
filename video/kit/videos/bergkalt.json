@@ -68,5 +68,47 @@
     "Darum liegt auf hohen Bergen oft *Schnee*, selbst im Sommer."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/bergkalt-v0.mp3",
+   "at": [
+    0,
+    3.99
+   ],
+   "t1": 5.09
+  },
+  {
+   "src": "audio/bergkalt-v1.mp3",
+   "at": [
+    0,
+    2.6
+   ],
+   "t1": 4.5
+  },
+  {
+   "src": "audio/bergkalt-v2.mp3",
+   "at": [
+    0,
+    3.07
+   ],
+   "t1": 4.24
+  },
+  {
+   "src": "audio/bergkalt-v3.mp3",
+   "at": [
+    0,
+    8.08
+   ],
+   "t1": 11.71
+  },
+  {
+   "src": "audio/bergkalt-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.57
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -72,5 +72,47 @@
     "Für einen Flamingo ist ein Bein also wohl sogar *bequemer* als zwei."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/flamingo-v0.mp3",
+   "at": [
+    0,
+    3.41
+   ],
+   "t1": 4.54
+  },
+  {
+   "src": "audio/flamingo-v1.mp3",
+   "at": [
+    0,
+    2.46
+   ],
+   "t1": 6.66
+  },
+  {
+   "src": "audio/flamingo-v2.mp3",
+   "at": [
+    0,
+    4.78
+   ],
+   "t1": 7.95
+  },
+  {
+   "src": "audio/flamingo-v3.mp3",
+   "at": [
+    0,
+    4.61
+   ],
+   "t1": 8.45
+  },
+  {
+   "src": "audio/flamingo-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.63
+  }
+ ],
+ "voiceName": "Puck"
 }
