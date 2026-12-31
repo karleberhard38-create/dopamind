@@ -1,0 +1,118 @@
+{
+ "title": "Warum blinzeln wir?",
+ "k": "Körper",
+ "pal": [
+  "#141022",
+  "#241c3a",
+  "#342854"
+ ],
+ "quiz": [
+  "Was passiert, wenn wir lange auf einen Bildschirm schauen?",
+  "Wir blinzeln seltener und die Augen trocknen aus",
+  "Wir blinzeln doppelt so oft",
+  "Die Tränen werden salziger"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Lidschlag",
+   "u": "https://de.wikipedia.org/wiki/Lidschlag"
+  },
+  {
+   "t": "TU Darmstadt: Die Strategie des Augenblicks",
+   "u": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/archiv_2/2018/2018quartal1/neuesausdertueinzelansichtbreitespalte_199104.de.jsp"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "blink",
+   "p": {
+    "mode": "count"
+   },
+   "lines": [
+    "Ein Erwachsener blinzelt etwa *zehn- bis fünfzehnmal* pro Minute.",
+    "Meist, ohne es zu merken."
+   ]
+  },
+  {
+   "block": "blink",
+   "p": {
+    "mode": "film"
+   },
+   "lines": [
+    "Bei jedem Lidschlag wischt das Lid einen hauchdünnen *Tränenfilm* über das Auge.",
+    "Er hält die Oberfläche feucht und glatt."
+   ]
+  },
+  {
+   "block": "blink",
+   "p": {
+    "mode": "clean"
+   },
+   "lines": [
+    "Gleichzeitig spült er Staub und kleine Teilchen weg.",
+    "Wie ein *Scheibenwischer* fürs Auge."
+   ]
+  },
+  {
+   "block": "blink",
+   "p": {
+    "mode": "screen"
+   },
+   "lines": [
+    "Am Bildschirm blinzeln wir oft viel *seltener*.",
+    "Dann werden die Augen schnell trocken und müde."
+   ]
+  },
+  {
+   "block": "blink",
+   "p": {
+    "mode": "tip"
+   },
+   "lines": [
+    "Ein Tipp: Ab und zu bewusst blinzeln und in die *Ferne* schauen."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/blinzeln-v0.mp3",
+   "at": [
+    0,
+    4.04
+   ],
+   "t1": 5.21
+  },
+  {
+   "src": "audio/blinzeln-v1.mp3",
+   "at": [
+    0,
+    4.51
+   ],
+   "t1": 6.29
+  },
+  {
+   "src": "audio/blinzeln-v2.mp3",
+   "at": [
+    0,
+    3.0
+   ],
+   "t1": 4.85
+  },
+  {
+   "src": "audio/blinzeln-v3.mp3",
+   "at": [
+    0,
+    2.5
+   ],
+   "t1": 4.74
+  },
+  {
+   "src": "audio/blinzeln-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.55
+  }
+ ],
+ "voiceName": "Charon"
+}
