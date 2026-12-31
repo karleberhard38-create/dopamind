@@ -1,9 +1,63 @@
 TTS-Modelle: ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.1-flash-tts-preview', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-2.5-pro-preview-tts']
 Reihenfolge ['models/gemini-2.5-flash-preview-tts', 'models/gemini-3.8-flash-lite-tts', 'models/gemini-3.8-flash-tts', 'models/gemini-3.1-flash-tts-preview'] Bodi
-brutto Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 5.25], 't1': 9.12} 
-brutto Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.23], 't1': 7.04} 
-brutto Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.54], 't1': 6.97} 
-brutto Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.79], 't1': 6.94} 
-brutto Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.89], 't1': 8.32} Knacken
-brutto fertig models/gemini-3.8-flash-lite-tts Bodi
-FERTIG 1 von 1
+echo Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 2.76], 't1': 4.89} 
+echo Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.53], 't1': 7.26} 
+echo Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 5.45], 't1': 7.7} 
+echo Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.03], 't1': 9.22} 
+echo Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.04], 't1': 7.58} Knacken
+echo fertig models/gemini-3.8-flash-tts Bodi
+blinzeln Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.04], 't1': 5.21} 
+blinzeln Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.51], 't1': 6.29} 
+blinzeln Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.81], 't1': 4.56} 
+blinzeln Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 2.5], 't1': 4.74} 
+blinzeln Szene 4 geschnitten {'src': 's4.mp3', 'at': [0], 't1': 3.55} 
+blinzeln fertig models/gemini-2.5-flash-preview-tts Charon
+mwst Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.24], 't1': 4.1} 
+mwst Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 4.58], 't1': 8.37} 
+mwst Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.4], 't1': 5.93} 
+mwst Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.19], 't1': 5.82} 
+mwst Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.94], 't1': 6.04} Knacken
+mwst fertig models/gemini-3.8-flash-tts Bodi
+flamingo Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.41], 't1': 4.54} 
+flamingo Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.46], 't1': 6.66} 
+flamingo Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.78], 't1': 7.95} 
+flamingo Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.61], 't1': 8.45} 
+flamingo Szene 4 geschnitten {'src': 's4.mp3', 'at': [0], 't1': 3.63} 
+flamingo fertig models/gemini-2.5-flash-preview-tts Puck
+mars Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.22], 't1': 6.46} 
+mars Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.77], 't1': 5.36} 
+mars Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.17], 't1': 7.43} 
+mars Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.59], 't1': 6.5} 
+mars Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 4.42], 't1': 6.8} Knacken
+mars fertig models/gemini-3.8-flash-tts Bodi
+touch Szene 0 geschnitten {'src': 's0.mp3', 'at': [0], 't1': 5.62} 
+touch Szene 1 geschnitten {'src': 's1.mp3', 'at': [0], 't1': 4.87} 
+touch Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 1.55], 't1': 3.15} 
+touch Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 3.82], 't1': 10.99} 
+touch Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.77], 't1': 6.63} 
+touch fertig models/gemini-2.5-flash-preview-tts Kore
+roentgen Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 8.53], 't1': 12.41} 
+roentgen Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 5.66], 't1': 7.0} 
+roentgen Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 6.76], 't1': 8.46} 
+roentgen Szene 3 geschnitten {'src': 's3.mp3', 'at': [0], 't1': 6.32} 
+roentgen Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 5.61], 't1': 9.21} Knacken
+roentgen fertig models/gemini-3.8-flash-tts Bodi
+tormass Szene 0 geschnitten {'src': 's0.mp3', 'at': [0], 't1': 6.56} 
+tormass Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 3.13], 't1': 6.67} 
+tormass Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 4.88], 't1': 9.32} 
+tormass Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 5.57], 't1': 7.97} 
+tormass Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 3.67], 't1': 6.17} 
+tormass fertig models/gemini-2.5-flash-preview-tts Leda
+bergkalt Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 3.99], 't1': 5.09} 
+bergkalt Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.6], 't1': 4.5} 
+bergkalt Szene 2 geschnitten {'src': 's2.mp3', 'at': [0, 3.07], 't1': 4.24} 
+bergkalt Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 8.08], 't1': 11.71} 
+bergkalt Szene 4 geschnitten {'src': 's4.mp3', 'at': [0], 't1': 3.57} Knacken
+bergkalt fertig models/gemini-3.8-flash-tts Bodi
+schnurren Szene 0 geschnitten {'src': 's0.mp3', 'at': [0, 4.27], 't1': 6.77} 
+schnurren Szene 1 geschnitten {'src': 's1.mp3', 'at': [0, 2.35], 't1': 8.26} 
+schnurren Szene 2 geschnitten {'src': 's2.mp3', 'at': [0], 't1': 4.6} 
+schnurren Szene 3 geschnitten {'src': 's3.mp3', 'at': [0, 4.96], 't1': 6.97} 
+schnurren Szene 4 geschnitten {'src': 's4.mp3', 'at': [0, 2.55], 't1': 4.75} 
+schnurren fertig models/gemini-2.5-flash-preview-tts Aoede
+FERTIG 10 von 10
