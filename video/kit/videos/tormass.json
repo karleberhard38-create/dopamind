@@ -1,0 +1,72 @@
+{
+ "title": "Warum ist ein Fußballtor 7,32 Meter breit?",
+ "k": "Sport",
+ "pal": [
+  "#0a1e10",
+  "#14381e",
+  "#1e5a2c"
+ ],
+ "quiz": [
+  "Woher kommen die krummen Maße des Fußballtors?",
+  "Aus englischen Maßen: 8 Yards breit, 8 Fuß hoch",
+  "Aus der Größe eines Torwarts mit ausgestreckten Armen",
+  "Aus einem Losverfahren der FIFA"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Tor (Fußball)",
+   "u": "https://de.wikipedia.org/wiki/Tor_(Fu%C3%9Fball)"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "goal",
+   "p": {
+    "mode": "odd"
+   },
+   "lines": [
+    "7,32 Meter breit und 2,44 Meter hoch. Krumme Zahlen, oder?"
+   ]
+  },
+  {
+   "block": "goal",
+   "p": {
+    "mode": "uk"
+   },
+   "lines": [
+    "Die Regeln des Fußballs stammen aus *England*.",
+    "Dort maß man nicht in Metern, sondern in *Yards* und *Fuß*."
+   ]
+  },
+  {
+   "block": "goal",
+   "p": {
+    "mode": "yards"
+   },
+   "lines": [
+    "Ein Fußballtor ist genau *8 Yards* breit und *8 Fuß* hoch.",
+    "Umgerechnet sind das 7,32 und 2,44 Meter."
+   ]
+  },
+  {
+   "block": "goal",
+   "p": {
+    "mode": "more"
+   },
+   "lines": [
+    "Auch der Elfmeterpunkt hat so seine Zahl: *12 Yards*, also 11 Meter.",
+    "Und der Strafraum ist 18 Yards tief."
+   ]
+  },
+  {
+   "block": "goal",
+   "p": {
+    "mode": "same"
+   },
+   "lines": [
+    "Das Tor ist bis heute weltweit genau gleich groß.",
+    "Egal ob in der Bundesliga oder bei der WM."
+   ]
+  }
+ ]
+}

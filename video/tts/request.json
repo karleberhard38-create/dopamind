@@ -2,11 +2,187 @@
  "voice": "Bodi",
  "videos": [
   {
-   "id": "brutto",
-   "script": "video/kit/videos/brutto.json",
+   "id": "echo",
+   "script": "video/kit/videos/echo.json",
    "tries": [
     [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
      "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "blinzeln",
+   "script": "video/kit/videos/blinzeln.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Charon"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Charon"
+    ]
+   ]
+  },
+  {
+   "id": "mwst",
+   "script": "video/kit/videos/mwst.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Leda"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Leda"
+    ]
+   ]
+  },
+  {
+   "id": "flamingo",
+   "script": "video/kit/videos/flamingo.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Puck"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Puck"
+    ]
+   ]
+  },
+  {
+   "id": "mars",
+   "script": "video/kit/videos/mars.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Aoede"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Aoede"
+    ]
+   ]
+  },
+  {
+   "id": "touch",
+   "script": "video/kit/videos/touch.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "roentgen",
+   "script": "video/kit/videos/roentgen.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Charon"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Charon"
+    ]
+   ]
+  },
+  {
+   "id": "tormass",
+   "script": "video/kit/videos/tormass.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Leda"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Leda"
+    ]
+   ]
+  },
+  {
+   "id": "bergkalt",
+   "script": "video/kit/videos/bergkalt.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
      "Bodi"
     ],
     [
@@ -14,15 +190,37 @@
      "Puck"
     ],
     [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
      "Puck"
+    ]
+   ]
+  },
+  {
+   "id": "schnurren",
+   "script": "video/kit/videos/schnurren.json",
+   "tries": [
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Aoede"
     ],
     [
      "models/gemini-3.8-flash-tts",
      "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Aoede"
     ]
    ]
   }
  ],
- "run": "2026-12-30e"
+ "run": "2026-12-31a"
 }

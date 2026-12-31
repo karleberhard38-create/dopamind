@@ -1,0 +1,76 @@
+{
+ "title": "Warum schnurren Katzen?",
+ "k": "Tiere",
+ "pal": [
+  "#1a1408",
+  "#30260f",
+  "#4a3a18"
+ ],
+ "quiz": [
+  "Was stimmt über das Schnurren?",
+  "Katzen schnurren auch, wenn sie Angst haben",
+  "Katzen schnurren nur beim Ausatmen",
+  "Nur erwachsene Katzen können schnurren"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Schnurren",
+   "u": "https://de.wikipedia.org/wiki/Schnurren"
+  },
+  {
+   "t": "Wikipedia: Kommunikation der Hauskatze",
+   "u": "https://de.wikipedia.org/wiki/Kommunikation_der_Hauskatze"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "purr",
+   "p": {
+    "mode": "sound"
+   },
+   "lines": [
+    "Das gemütliche Brummen einer Katze nennt man *Schnurren*.",
+    "Es klingt beim Ein- und beim Ausatmen."
+   ]
+  },
+  {
+   "block": "purr",
+   "p": {
+    "mode": "how"
+   },
+   "lines": [
+    "Es entsteht im *Kehlkopf*.",
+    "Feine Muskeln ziehen sich rhythmisch zusammen, bei Hauskatzen etwa *25 Mal* pro Sekunde."
+   ]
+  },
+  {
+   "block": "purr",
+   "p": {
+    "mode": "happy"
+   },
+   "lines": [
+    "Oft schnurren Katzen, wenn sie sich *wohlfühlen*, beim Streicheln oder Kuscheln."
+   ]
+  },
+  {
+   "block": "purr",
+   "p": {
+    "mode": "stress"
+   },
+   "lines": [
+    "Aber Achtung: Manche schnurren auch, wenn sie *Angst* haben oder krank sind.",
+    "Vielleicht, um sich selbst zu beruhigen."
+   ]
+  },
+  {
+   "block": "purr",
+   "p": {
+    "mode": "kitten"
+   },
+   "lines": [
+    "Schon *Kätzchen* schnurren beim Trinken.",
+    "So weiß die Mutter: Alles in Ordnung."
+   ]
+  }
+ ]
+}

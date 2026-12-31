@@ -1,0 +1,76 @@
+{
+ "title": "Warum stehen Flamingos auf einem Bein?",
+ "k": "Tiere",
+ "pal": [
+  "#200a14",
+  "#3a1424",
+  "#541e36"
+ ],
+ "quiz": [
+  "Was zeigte die Studie von 2017 über Flamingos?",
+  "Auf einem Bein brauchen sie kaum Muskelkraft",
+  "Sie stehen nur so, wenn es heiß ist",
+  "Auf einem Bein sehen sie besser"
+ ],
+ "sources": [
+  {
+   "t": "Inside Science (AIP): How Flamingos Stand on One Leg",
+   "u": "https://www.aip.org/inside-science/how-flamingos-stand-on-one-leg"
+  },
+  {
+   "t": "Der Standard: Selbst tote Flamingos können auf einem Bein stehen",
+   "u": "https://www.derstandard.at/2000058254134/stabiler-stand-selbst-tote-flamingos-koennen-auf-einem-bein-stehen"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "flam",
+   "p": {
+    "mode": "pose"
+   },
+   "lines": [
+    "Flamingos stehen oft stundenlang auf *einem* Bein.",
+    "Sie schlafen sogar so."
+   ]
+  },
+  {
+   "block": "flam",
+   "p": {
+    "mode": "ideas"
+   },
+   "lines": [
+    "Lange gab es zwei Vermutungen.",
+    "Weniger *Wärme* verlieren im kalten Wasser, oder die Beine abwechselnd *ausruhen*."
+   ]
+  },
+  {
+   "block": "flam",
+   "p": {
+    "mode": "test"
+   },
+   "lines": [
+    "2017 haben Forschende im Zoo Flamingos auf eine *Messplatte* gestellt.",
+    "Auf einem Bein schwankten sie kaum, besonders im Schlaf."
+   ]
+  },
+  {
+   "block": "flam",
+   "p": {
+    "mode": "lock"
+   },
+   "lines": [
+    "Die Überraschung: Das Bein *rastet* in dieser Haltung fast von selbst ein.",
+    "Der Körper liegt genau über dem Fuß, dafür braucht es kaum Muskelkraft."
+   ]
+  },
+  {
+   "block": "flam",
+   "p": {
+    "mode": "easy"
+   },
+   "lines": [
+    "Für einen Flamingo ist ein Bein also wohl sogar *bequemer* als zwei."
+   ]
+  }
+ ]
+}

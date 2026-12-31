@@ -1,0 +1,73 @@
+{
+ "title": "Warum ist der Mars rot?",
+ "k": "Weltall",
+ "pal": [
+  "#1a0a06",
+  "#30140c",
+  "#4a2012"
+ ],
+ "quiz": [
+  "Was macht den Mars rot?",
+  "Eisenoxid, also Rost, im Staub",
+  "Glühende Lava an der Oberfläche",
+  "Das Licht der roten Sonne"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Mars (Planet)",
+   "u": "https://de.wikipedia.org/wiki/Mars_(Planet)"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "mars",
+   "p": {
+    "mode": "red"
+   },
+   "lines": [
+    "Schon mit bloßem Auge leuchtet der Mars am Nachthimmel *rötlich*.",
+    "Darum heißt er auch der *Rote Planet*."
+   ]
+  },
+  {
+   "block": "mars",
+   "p": {
+    "mode": "dust"
+   },
+   "lines": [
+    "Seine Oberfläche ist von feinem *Staub* bedeckt.",
+    "Und darin steckt viel *Eisen*."
+   ]
+  },
+  {
+   "block": "mars",
+   "p": {
+    "mode": "rust"
+   },
+   "lines": [
+    "Eisen, das mit Sauerstoff reagiert, wird zu *Eisenoxid*.",
+    "Wir kennen das von einem alten Fahrrad: *Rost*."
+   ]
+  },
+  {
+   "block": "mars",
+   "p": {
+    "mode": "storm"
+   },
+   "lines": [
+    "Stürme wirbeln den Staub hoch in die dünne Luft.",
+    "Darum wirkt sogar der Himmel dort oft rötlich-braun."
+   ]
+  },
+  {
+   "block": "mars",
+   "p": {
+    "mode": "inside"
+   },
+   "lines": [
+    "Unter der Oberfläche ist das Gestein aber gar nicht überall rot.",
+    "Der Mars ist nur außen *eingerostet*."
+   ]
+  }
+ ]
+}

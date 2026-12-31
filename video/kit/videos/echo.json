@@ -1,0 +1,77 @@
+{
+ "title": "Wie entsteht ein Echo?",
+ "k": "Physik",
+ "pal": [
+  "#0a1a2e",
+  "#16304e",
+  "#22466e"
+ ],
+ "quiz": [
+  "Was passiert bei einem Echo?",
+  "Schall wird von einer Wand zurückgeworfen",
+  "Der Berg erzeugt selbst ein Geräusch",
+  "Der Schall wird unterwegs lauter"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Echo",
+   "u": "https://de.wikipedia.org/wiki/Echo"
+  },
+  {
+   "t": "Wikipedia: Echolot",
+   "u": "https://de.wikipedia.org/wiki/Echolot"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "echo",
+   "p": {
+    "mode": "shout"
+   },
+   "lines": [
+    "Du rufst in den Bergen: Hallo!",
+    "Und kurz danach ruft der Berg zurück."
+   ]
+  },
+  {
+   "block": "echo",
+   "p": {
+    "mode": "wave"
+   },
+   "lines": [
+    "Dein Ruf ist eine *Schallwelle*. Sie breitet sich durch die Luft aus.",
+    "Mit rund *340 Metern pro Sekunde*."
+   ]
+  },
+  {
+   "block": "echo",
+   "p": {
+    "mode": "bounce"
+   },
+   "lines": [
+    "Trifft sie auf eine harte Wand, etwa einen Felsen, wird sie *zurückgeworfen*.",
+    "Wie ein Ball, der von der Wand abprallt."
+   ]
+  },
+  {
+   "block": "echo",
+   "p": {
+    "mode": "gap"
+   },
+   "lines": [
+    "Getrennt hörst du das Echo erst, wenn es spürbar *später* ankommt.",
+    "Faustregel: Die Wand sollte mindestens rund *17 Meter* entfernt sein."
+   ]
+  },
+  {
+   "block": "echo",
+   "p": {
+    "mode": "use"
+   },
+   "lines": [
+    "Fledermäuse und Delfine nutzen Echos, um sich zu orientieren.",
+    "Und Schiffe messen damit, wie *tief* das Meer ist."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "title": "Der Mann, der durch die Hand sah",
+ "k": "Geschichte",
+ "pal": [
+  "#0a0e1a",
+  "#141c30",
+  "#1e2a48"
+ ],
+ "quiz": [
+  "Was tat Röntgen mit seiner Entdeckung?",
+  "Er ließ sie nicht patentieren, damit alle sie nutzen können",
+  "Er verkaufte sie an eine Firma",
+  "Er hielt sie zehn Jahre geheim"
+ ],
+ "sources": [
+  {
+   "t": "DPMA: Röntgen-Strahlen",
+   "u": "https://www.dpma.de/entdecken/meilensteine/erfindungen-die-geschichten-schrieben/roentgen-strahlen"
+  },
+  {
+   "t": "Nobelprize.org: An illuminating accident",
+   "u": "https://www.nobelprize.org/nobel_prizes/physics/laureates/1901/speedread.html"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "xray",
+   "p": {
+    "mode": "lab"
+   },
+   "lines": [
+    "Würzburg, *8. November 1895*. Wilhelm Conrad *Röntgen* experimentiert mit einer Glasröhre.",
+    "Plötzlich leuchtet ein Schirm auf, obwohl die Röhre abgedeckt ist."
+   ]
+  },
+  {
+   "block": "xray",
+   "p": {
+    "mode": "rays"
+   },
+   "lines": [
+    "Eine unsichtbare Strahlung geht *durch* Papier, Holz und sogar Haut.",
+    "Er nennt sie *X-Strahlen*."
+   ]
+  },
+  {
+   "block": "xray",
+   "p": {
+    "mode": "hand"
+   },
+   "lines": [
+    "Kurz vor Weihnachten bittet er seine Frau Bertha, die Hand auf eine Fotoplatte zu legen.",
+    "Auf dem Bild: ihre *Knochen* und ihr *Ring*."
+   ]
+  },
+  {
+   "block": "xray",
+   "p": {
+    "mode": "world"
+   },
+   "lines": [
+    "Die Nachricht geht um die Welt. Ärzte können zum ersten Mal in den Körper sehen, ohne zu schneiden."
+   ]
+  },
+  {
+   "block": "xray",
+   "p": {
+    "mode": "patent"
+   },
+   "lines": [
+    "Röntgen ließ seine Entdeckung *nicht* patentieren. Sie sollte allen gehören.",
+    "*1901* bekam er den allerersten Nobelpreis für Physik."
+   ]
+  }
+ ]
+}

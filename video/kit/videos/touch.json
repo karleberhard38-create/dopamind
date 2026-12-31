@@ -1,0 +1,71 @@
+{
+ "title": "Wie merkt das Handy, wo du tippst?",
+ "k": "Technik",
+ "pal": [
+  "#0a1630",
+  "#132a54",
+  "#1d3e78"
+ ],
+ "quiz": [
+  "Warum klappt das Tippen mit normalen Handschuhen nicht?",
+  "Stoff leitet kaum Strom und verändert das Feld nicht",
+  "Der Bildschirm braucht Körperwärme",
+  "Handschuhe sind zu weich zum Drücken"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Touchscreen",
+   "u": "https://de.wikipedia.org/wiki/Touchscreen"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "touch",
+   "p": {
+    "mode": "glass"
+   },
+   "lines": [
+    "Unter dem Glas deines Handys liegt ein feines, unsichtbares *Gitter* aus Leiterbahnen."
+   ]
+  },
+  {
+   "block": "touch",
+   "p": {
+    "mode": "field"
+   },
+   "lines": [
+    "Durch das Gitter fließt ein winziger Strom. Darüber entsteht ein *elektrisches Feld*."
+   ]
+  },
+  {
+   "block": "touch",
+   "p": {
+    "mode": "finger"
+   },
+   "lines": [
+    "Dein Finger leitet Strom, weil er viel *Wasser* enthält.",
+    "Berührst du das Glas, *verändert* er das Feld an dieser Stelle."
+   ]
+  },
+  {
+   "block": "touch",
+   "p": {
+    "mode": "locate"
+   },
+   "lines": [
+    "Der Chip misst ständig, wo sich etwas ändert.",
+    "So weiß er auf den Millimeter genau, wo du tippst. Sogar mit *mehreren* Fingern."
+   ]
+  },
+  {
+   "block": "touch",
+   "p": {
+    "mode": "glove"
+   },
+   "lines": [
+    "Darum funktionieren normale Handschuhe *nicht*: Stoff leitet kaum.",
+    "Spezielle Touch-Handschuhe haben leitende Fäden."
+   ]
+  }
+ ]
+}

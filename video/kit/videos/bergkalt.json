@@ -1,0 +1,72 @@
+{
+ "title": "Warum ist es auf Bergen kälter?",
+ "k": "Erde",
+ "pal": [
+  "#0a1a2a",
+  "#142e46",
+  "#1e4262"
+ ],
+ "quiz": [
+  "Warum wird es mit der Höhe kälter?",
+  "Aufsteigende Luft dehnt sich aus und kühlt dabei ab",
+  "Die Sonne scheint oben schwächer",
+  "Oben weht immer kalter Wind vom Nordpol"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Troposphäre",
+   "u": "https://de.wikipedia.org/wiki/Troposph%C3%A4re"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "mtn",
+   "p": {
+    "mode": "puzzle"
+   },
+   "lines": [
+    "Auf dem Berg bist du näher an der Sonne. Trotzdem ist es *kälter*.",
+    "Wie passt das zusammen?"
+   ]
+  },
+  {
+   "block": "mtn",
+   "p": {
+    "mode": "sun"
+   },
+   "lines": [
+    "Die Sonne wärmt vor allem den *Boden*.",
+    "Und der Boden wärmt dann die Luft darüber."
+   ]
+  },
+  {
+   "block": "mtn",
+   "p": {
+    "mode": "expand"
+   },
+   "lines": [
+    "Steigt Luft nach oben, wird der Luftdruck geringer und sie *dehnt sich aus*.",
+    "Beim Ausdehnen kühlt sie ab."
+   ]
+  },
+  {
+   "block": "mtn",
+   "p": {
+    "mode": "rate"
+   },
+   "lines": [
+    "Im Durchschnitt wird es pro *100 Meter* Höhe etwa *0,65 Grad* kälter.",
+    "Auf 3.000 Metern sind das rund 20 Grad weniger als am Meer."
+   ]
+  },
+  {
+   "block": "mtn",
+   "p": {
+    "mode": "snow"
+   },
+   "lines": [
+    "Darum liegt auf hohen Bergen oft *Schnee*, selbst im Sommer."
+   ]
+  }
+ ]
+}

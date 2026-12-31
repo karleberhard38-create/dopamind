@@ -1,0 +1,73 @@
+{
+ "title": "Was ist die Mehrwertsteuer?",
+ "k": "Geld",
+ "pal": [
+  "#0f1a14",
+  "#1a3024",
+  "#264634"
+ ],
+ "quiz": [
+  "Wer trägt am Ende die Mehrwertsteuer?",
+  "Die Kundinnen und Kunden, die kaufen",
+  "Der Laden aus seinem Gewinn",
+  "Die Hersteller der Ware"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Umsatzsteuer (Deutschland)",
+   "u": "https://de.wikipedia.org/wiki/Umsatzsteuer_(Deutschland)"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "vat",
+   "p": {
+    "mode": "price"
+   },
+   "lines": [
+    "Auf fast jedem Preis im Laden steckt eine Steuer, die du gar nicht siehst.",
+    "Die *Mehrwertsteuer*."
+   ]
+  },
+  {
+   "block": "vat",
+   "p": {
+    "mode": "rate"
+   },
+   "lines": [
+    "In Deutschland sind es meist *19 Prozent*.",
+    "Kostet etwas ohne Steuer 100 Euro, zahlst du 119 Euro."
+   ]
+  },
+  {
+   "block": "vat",
+   "p": {
+    "mode": "low"
+   },
+   "lines": [
+    "Für manche Dinge gilt der ermäßigte Satz von *7 Prozent*.",
+    "Zum Beispiel für viele Lebensmittel und für Bücher."
+   ]
+  },
+  {
+   "block": "vat",
+   "p": {
+    "mode": "chain"
+   },
+   "lines": [
+    "Der Laden zahlt die Steuer nicht selbst, sondern sammelt sie nur ein.",
+    "Er gibt sie ans *Finanzamt* weiter."
+   ]
+  },
+  {
+   "block": "vat",
+   "p": {
+    "mode": "state"
+   },
+   "lines": [
+    "Die Mehrwertsteuer gehört zu den *größten Einnahmen* des Staates.",
+    "Am Ende zahlt sie immer der, der kauft."
+   ]
+  }
+ ]
+}
