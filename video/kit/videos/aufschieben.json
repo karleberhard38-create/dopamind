@@ -1,0 +1,120 @@
+{
+ "title": "Warum schieben wir Dinge auf?",
+ "k": "Psyche",
+ "pal": [
+  "#1a0a14",
+  "#301424",
+  "#4a1e36"
+ ],
+ "quiz": [
+  "Was steckt laut Forschung oft hinter dem Aufschieben?",
+  "Der Wunsch, ein unangenehmes Gefühl loszuwerden",
+  "Reine Faulheit",
+  "Zu viel freie Zeit"
+ ],
+ "sources": [
+  {
+   "t": "Sirois & Pychyl (2013): Procrastination and Short-Term Mood Regulation",
+   "u": "https://eprints.whiterose.ac.uk/91793"
+  },
+  {
+   "t": "Scientific American: To Stop Procrastinating, Focus on Emotions",
+   "u": "https://www.scientificamerican.com/article/sloth-to-stop-procrastinating-focus-on-emotions/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "procr",
+   "p": {
+    "mode": "lazy"
+   },
+   "lines": [
+    "Aufschieben hat meistens nichts mit *Faulheit* zu tun.",
+    "Forschende sehen darin vor allem ein *Gefühls*-Problem."
+   ]
+  },
+  {
+   "block": "procr",
+   "p": {
+    "mode": "feel"
+   },
+   "lines": [
+    "Eine Aufgabe fühlt sich *unangenehm* an: langweilig, schwer oder beängstigend.",
+    "Also weichen wir aus, zum Handy, zum Aufräumen, zu irgendwas."
+   ]
+  },
+  {
+   "block": "procr",
+   "p": {
+    "mode": "short"
+   },
+   "lines": [
+    "Kurz fühlt sich das *besser* an. Das unangenehme Gefühl ist weg.",
+    "Dafür wird der Stress später umso *größer*."
+   ]
+  },
+  {
+   "block": "procr",
+   "p": {
+    "mode": "future"
+   },
+   "lines": [
+    "Wir hoffen, dass es uns *morgen* leichter fällt.",
+    "Aber das Morgen-Ich hat genau dieselben Gefühle."
+   ]
+  },
+  {
+   "block": "procr",
+   "p": {
+    "mode": "start"
+   },
+   "lines": [
+    "Was hilft: einen winzig kleinen *ersten Schritt* machen.",
+    "Zum Beispiel nur die Datei öffnen. Der Anfang ist oft das Schwerste."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/aufschieben-v0.mp3",
+   "at": [
+    0,
+    2.51
+   ],
+   "t1": 5.46
+  },
+  {
+   "src": "audio/aufschieben-v1.mp3",
+   "at": [
+    0,
+    5.9
+   ],
+   "t1": 10.26
+  },
+  {
+   "src": "audio/aufschieben-v2.mp3",
+   "at": [
+    0,
+    4.88
+   ],
+   "t1": 6.78
+  },
+  {
+   "src": "audio/aufschieben-v3.mp3",
+   "at": [
+    0,
+    2.58
+   ],
+   "t1": 5.5
+  },
+  {
+   "src": "audio/aufschieben-v4.mp3",
+   "at": [
+    0,
+    4.3
+   ],
+   "t1": 7.95
+  }
+ ],
+ "voiceName": "Bodi"
+}

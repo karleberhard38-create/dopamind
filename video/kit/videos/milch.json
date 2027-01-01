@@ -1,0 +1,114 @@
+{
+ "title": "Warum kocht Milch über, Wasser aber nicht?",
+ "k": "Alltag",
+ "pal": [
+  "#101418",
+  "#1c242c",
+  "#283440"
+ ],
+ "quiz": [
+  "Warum kocht Milch über?",
+  "Eine Haut aus Eiweiß hält die Dampfblasen fest",
+  "Milch siedet schon bei 50 Grad",
+  "In Milch ist mehr Luft als in Wasser"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Milch",
+   "u": "https://de.wikipedia.org/wiki/Milch"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "milk",
+   "p": {
+    "mode": "water"
+   },
+   "lines": [
+    "Kochendes Wasser blubbert einfach. Die Blasen platzen an der Oberfläche."
+   ]
+  },
+  {
+   "block": "milk",
+   "p": {
+    "mode": "skin"
+   },
+   "lines": [
+    "Milch enthält *Eiweiß* und *Fett*.",
+    "Beim Erhitzen bildet sich oben eine dünne *Haut*."
+   ]
+  },
+  {
+   "block": "milk",
+   "p": {
+    "mode": "trap"
+   },
+   "lines": [
+    "Die Dampfblasen von unten kommen nicht mehr durch.",
+    "Sie sammeln sich unter der Haut, als *Schaum*."
+   ]
+  },
+  {
+   "block": "milk",
+   "p": {
+    "mode": "rise"
+   },
+   "lines": [
+    "Der Schaum drückt die Haut immer höher, bis alles über den Rand schießt.",
+    "Und zwar in Sekunden."
+   ]
+  },
+  {
+   "block": "milk",
+   "p": {
+    "mode": "tip"
+   },
+   "lines": [
+    "Der Trick: Hitze rechtzeitig *runterdrehen* und *umrühren*.",
+    "Dann kann sich keine dichte Haut bilden."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/milch-v0.mp3",
+   "at": [
+    0
+   ],
+   "t1": 4.52
+  },
+  {
+   "src": "audio/milch-v1.mp3",
+   "at": [
+    0,
+    2.94
+   ],
+   "t1": 5.42
+  },
+  {
+   "src": "audio/milch-v2.mp3",
+   "at": [
+    0,
+    3.2
+   ],
+   "t1": 5.55
+  },
+  {
+   "src": "audio/milch-v3.mp3",
+   "at": [
+    0,
+    4.97
+   ],
+   "t1": 6.07
+  },
+  {
+   "src": "audio/milch-v4.mp3",
+   "at": [
+    0,
+    4.48
+   ],
+   "t1": 6.13
+  }
+ ],
+ "voiceName": "Bodi"
+}

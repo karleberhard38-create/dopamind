@@ -1,0 +1,120 @@
+{
+ "title": "Warum Schlaf beim Lernen hilft",
+ "k": "Psyche",
+ "pal": [
+  "#050d1f",
+  "#0e1c3a",
+  "#162a54"
+ ],
+ "quiz": [
+  "Was passiert mit Gelerntem im Schlaf?",
+  "Es wird abgespielt und langfristig abgespeichert",
+  "Es wird komplett gelöscht",
+  "Nichts, das Gehirn ist dann ausgeschaltet"
+ ],
+ "sources": [
+  {
+   "t": "Max-Planck-Gesellschaft: Lernen im Schlaf?",
+   "u": "https://www.mpg.de/515895/pressemitteilung200611201"
+  },
+  {
+   "t": "Uni Tübingen: Schlaf macht den Hippocampus frei",
+   "u": "https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/pressemitteilungen/newsfullview-pressemitteilungen/article/schlaf-macht-den-hippocampus-frei-fuer-neue-gedaechtnisinhalte"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "sleepm",
+   "p": {
+    "mode": "day"
+   },
+   "lines": [
+    "Was du tagsüber lernst, landet zuerst in einem kleinen Bereich des Gehirns.",
+    "Dem *Hippocampus*, einer Art Zwischenspeicher."
+   ]
+  },
+  {
+   "block": "sleepm",
+   "p": {
+    "mode": "night"
+   },
+   "lines": [
+    "Im Schlaf, vor allem im *Tiefschlaf*, wird das Gelernte noch einmal abgespielt.",
+    "Wie ein Film im Schnelldurchlauf."
+   ]
+  },
+  {
+   "block": "sleepm",
+   "p": {
+    "mode": "move"
+   },
+   "lines": [
+    "Dabei wandert es nach und nach in die *Großhirnrinde*.",
+    "Dort wird es langfristig gespeichert."
+   ]
+  },
+  {
+   "block": "sleepm",
+   "p": {
+    "mode": "free"
+   },
+   "lines": [
+    "Gleichzeitig wird der Zwischenspeicher wieder *frei*.",
+    "Am nächsten Tag ist Platz für Neues."
+   ]
+  },
+  {
+   "block": "sleepm",
+   "p": {
+    "mode": "tip"
+   },
+   "lines": [
+    "Darum ist *Durchmachen* vor einer Prüfung eine schlechte Idee.",
+    "Lernen, dann schlafen, ist klüger."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/schlaflernen-v0.mp3",
+   "at": [
+    0,
+    4.74
+   ],
+   "t1": 7.5
+  },
+  {
+   "src": "audio/schlaflernen-v1.mp3",
+   "at": [
+    0,
+    4.73
+   ],
+   "t1": 6.34
+  },
+  {
+   "src": "audio/schlaflernen-v2.mp3",
+   "at": [
+    0,
+    3.21
+   ],
+   "t1": 5.09
+  },
+  {
+   "src": "audio/schlaflernen-v3.mp3",
+   "at": [
+    0,
+    3.14
+   ],
+   "t1": 4.9
+  },
+  {
+   "src": "audio/schlaflernen-v4.mp3",
+   "at": [
+    0,
+    3.75
+   ],
+   "t1": 5.66
+  }
+ ],
+ "voiceName": "Bodi"
+}

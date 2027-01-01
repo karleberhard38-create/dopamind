@@ -1,0 +1,114 @@
+{
+ "title": "Wie funktioniert ein Handy-Akku?",
+ "k": "Technik",
+ "pal": [
+  "#0a1630",
+  "#132a54",
+  "#1d3e78"
+ ],
+ "quiz": [
+  "Was schadet einem Handy-Akku besonders?",
+  "Hitze",
+  "Kälte im Kühlschrank für eine Minute",
+  "Häufiges Entsperren"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Lithium-Ionen-Akkumulator",
+   "u": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "batt",
+   "p": {
+    "mode": "two"
+   },
+   "lines": [
+    "Im Akku gibt es zwei Seiten, einen *Plus*- und einen *Minuspol*.",
+    "Dazwischen: eine Flüssigkeit, durch die winzige Teilchen wandern können."
+   ]
+  },
+  {
+   "block": "batt",
+   "p": {
+    "mode": "charge"
+   },
+   "lines": [
+    "Beim *Laden* schiebt das Ladegerät *Lithium-Ionen* auf die eine Seite.",
+    "Dort werden sie gespeichert, wie Wasser in einem Stausee."
+   ]
+  },
+  {
+   "block": "batt",
+   "p": {
+    "mode": "use"
+   },
+   "lines": [
+    "Benutzt du dein Handy, wandern sie *zurück*.",
+    "Gleichzeitig fließt Strom durch das Handy."
+   ]
+  },
+  {
+   "block": "batt",
+   "p": {
+    "mode": "age"
+   },
+   "lines": [
+    "Mit jeder Ladung altert der Akku ein kleines bisschen.",
+    "Besonders *Hitze* schadet ihm."
+   ]
+  },
+  {
+   "block": "batt",
+   "p": {
+    "mode": "tip"
+   },
+   "lines": [
+    "Viele Hersteller raten: Das Handy nicht in der prallen Sonne oder auf dem heißen Armaturenbrett liegen lassen."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/akku-v0.mp3",
+   "at": [
+    0,
+    4.42
+   ],
+   "t1": 8.99
+  },
+  {
+   "src": "audio/akku-v1.mp3",
+   "at": [
+    0,
+    5.14
+   ],
+   "t1": 8.2
+  },
+  {
+   "src": "audio/akku-v2.mp3",
+   "at": [
+    0,
+    3.06
+   ],
+   "t1": 5.1
+  },
+  {
+   "src": "audio/akku-v3.mp3",
+   "at": [
+    0,
+    4.3
+   ],
+   "t1": 5.79
+  },
+  {
+   "src": "audio/akku-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 6.03
+  }
+ ],
+ "voiceName": "Bodi"
+}

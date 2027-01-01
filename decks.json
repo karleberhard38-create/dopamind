@@ -13128,5 +13128,3744 @@
    "rounds": 1,
    "method": "Geplante Aufgabe: Quellenseiten gelesen, Aussagen gegen Quellen abgeglichen, unabhängiger Faktencheck durch zweiten Prüfer, Format- und Quizregeln per Programm geprüft."
   }
+ },
+ {
+  "t": "Warum macht Kaffee wach?",
+  "s": "Warum macht Kaffee wach?",
+  "k": "Körper",
+  "cards": [
+   [
+    "🫀",
+    "Den ganzen Tag über sammelt sich in deinem Gehirn ein Stoff namens Adenosin. Je mehr davon da ist, desto müder wirst du."
+   ],
+   [
+    "🫀",
+    "Adenosin dockt an kleine Andockstellen der Nervenzellen an. Wie ein Schlüssel, der in ein Schloss passt."
+   ],
+   [
+    "🫀",
+    "Koffein sieht dem Adenosin sehr ähnlich. Es setzt sich in dieselben Schlösser, schließt aber nicht auf."
+   ],
+   [
+    "🫀",
+    "Die Müdigkeit ist also weiter da, sie wird nur verdeckt. Darum kommt sie später oft mit voller Wucht zurück."
+   ],
+   [
+    "🫀",
+    "Nach etwa vier bis fünf Stunden ist im Schnitt erst die Hälfte des Koffeins abgebaut. Ein Kaffee am späten Nachmittag kann deshalb noch den Schlaf stören."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie macht Koffein wach?",
+    "Es blockiert die Andockstellen für den Müdemacher Adenosin",
+    "Es liefert dem Körper zusätzliche Energie",
+    "Es lässt das Herz Zucker ins Gehirn pumpen",
+    4
+   ]
+  ],
+  "id": "koffein",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "AOK: Koffein – so schnell und lang wirkt es",
+    "url": "https://www.aok.de/pk/magazin/koerper-psyche/herz-und-kreislauf/koffein-so-schnell-und-lang-wirkt-die-psychoaktive-substanz/"
+   },
+   {
+    "publisher": "",
+    "title": "Pharmazeutische Zeitung: Koffein",
+    "url": "https://www.pharmazeutische-zeitung.de/genussmittel-mit-pharmakologischer-wirkung-151867/seite/alle/"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum vergessen wir so schnell?",
+  "s": "Warum vergessen wir so schnell?",
+  "k": "Psyche",
+  "cards": [
+   [
+    "🧠",
+    "Der Forscher Hermann Ebbinghaus hat 1885 an sich selbst getestet, wie schnell wir vergessen. Er lernte dafür sinnlose Silben auswendig."
+   ],
+   [
+    "🧠",
+    "Das Ergebnis: Am Anfang vergessen wir sehr schnell. Nach einem Tag war ein großer Teil schon weg, später ging es langsamer."
+   ],
+   [
+    "🧠",
+    "Das Gehirn sortiert aus, was es für unwichtig hält. Nur was wieder gebraucht wird, darf bleiben."
+   ],
+   [
+    "🧠",
+    "Der Trick: Wiederholen, und zwar mit wachsenden Abständen. Nach einem Tag, nach drei Tagen, nach einer Woche."
+   ],
+   [
+    "🧠",
+    "Jede Wiederholung macht die Kurve flacher. Darum fragt dich Dopamind später noch einmal nach dem, was du gelernt hast."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was hilft am besten gegen schnelles Vergessen?",
+    "Wiederholen mit wachsenden Abständen",
+    "Alles auf einmal sehr lange lernen",
+    "Nach dem Lernen nie mehr daran denken",
+    4
+   ]
+  ],
+  "id": "vergessen",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Spektrum Lexikon der Psychologie: Vergessenskurve",
+    "url": "https://www.spektrum.de/lexikon/psychologie/vergessenskurve/16236"
+   },
+   {
+    "publisher": "",
+    "title": "Replikation der Ebbinghaus-Kurve (PLOS ONE)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie lange dauert eine neue Gewohnheit?",
+  "s": "Wie lange dauert eine neue Gewohnheit?",
+  "k": "Psyche",
+  "cards": [
+   [
+    "🧠",
+    "Oft heißt es: Nach 21 Tagen ist eine neue Gewohnheit fest drin. Diese Zahl stammt aber nicht aus einer Studie."
+   ],
+   [
+    "🧠",
+    "2009 hat ein Team in London das genauer getestet. Die Teilnehmenden übten jeden Tag etwas Neues, zum Beispiel ein Stück Obst zum Mittagessen."
+   ],
+   [
+    "🧠",
+    "Im Schnitt dauerte es 66 Tage, bis es automatisch lief. Aber je nach Person und Gewohnheit zwischen 18 und über 200 Tagen."
+   ],
+   [
+    "🧠",
+    "Am besten klappt es mit einem festen Auslöser. Zum Beispiel: Nach dem Zähneputzen mache ich zehn Kniebeugen."
+   ],
+   [
+    "🧠",
+    "Und wenn du mal einen Tag auslässt? Kein Drama. Das hat in der Studie kaum geschadet. Wichtig ist, danach weiterzumachen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was zeigte die Londoner Studie über Gewohnheiten?",
+    "Im Schnitt dauerte es 66 Tage, aber sehr unterschiedlich",
+    "Nach genau 21 Tagen sitzt jede Gewohnheit",
+    "Ein ausgelassener Tag macht alles wieder kaputt",
+    4
+   ]
+  ],
+  "id": "gewohnheit",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "UCL: How long does it take to form a habit?",
+    "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+   },
+   {
+    "publisher": "",
+    "title": "Scientific American: How Long Does It Really Take to Form a Habit?",
+    "url": "https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Was bedeutet der Lichtschutzfaktor?",
+  "s": "Was bedeutet der Lichtschutzfaktor?",
+  "k": "Gesundheit",
+  "cards": [
+   [
+    "🩺",
+    "Sonnenlicht enthält unsichtbare UV-Strahlung. Zu viel davon verbrennt die Haut: ein Sonnenbrand."
+   ],
+   [
+    "🩺",
+    "Jede Haut hat eine Eigenschutzzeit, je nach Hauttyp etwa 5 bis 30 Minuten. So lange geht es ohne Schutz gut, dann wird sie rot."
+   ],
+   [
+    "🩺",
+    "Der Lichtschutzfaktor verlängert diese Zeit, zumindest in der Theorie. Mit Faktor 30 und 10 Minuten Eigenschutz wären es bis zu 300 Minuten."
+   ],
+   [
+    "🩺",
+    "Aber nur, wenn man genug aufträgt. Die meisten nehmen viel zu wenig. Für den ganzen Körper brauchen Erwachsene etwa vier Esslöffel."
+   ],
+   [
+    "🩺",
+    "Nachcremen hält den Schutz aufrecht, zum Beispiel nach dem Baden. Aber es verlängert die Zeit nicht. Danach hilft nur Schatten."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was bewirkt Nachcremen?",
+    "Es hält den Schutz aufrecht, verlängert die Zeit aber nicht",
+    "Es startet die Schutzzeit wieder ganz von vorn",
+    "Es verdoppelt den Lichtschutzfaktor",
+    4
+   ]
+  ],
+  "id": "sonnencreme",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "BfR & BfS: Sonnencreme und Co.",
+    "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/"
+   },
+   {
+    "publisher": "",
+    "title": "LGL Bayern: Fragen rund um Sonnenschutz",
+    "url": "https://www.lgl.bayern.de/produkte/kosmetika/kosmetische_mittel/et_sonnenschutz_faq.htm"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Was ist eigentlich eine Kalorie?",
+  "s": "Was ist eigentlich eine Kalorie?",
+  "k": "Ernährung",
+  "cards": [
+   [
+    "🥗",
+    "Eine Kalorie ist einfach ein Maß für Energie. So wie Meter ein Maß für Länge ist."
+   ],
+   [
+    "🥗",
+    "Eine Kilokalorie ist die Energie, die man braucht, um einen Liter Wasser um ein Grad zu erwärmen. Auf Packungen steht meist kcal."
+   ],
+   [
+    "🥗",
+    "Ein Gramm Fett liefert etwa 9 kcal. Ein Gramm Kohlenhydrate oder Eiweiß etwa 4 kcal."
+   ],
+   [
+    "🥗",
+    "Dein Körper verbraucht Energie, selbst wenn du nur daliegst. Herz, Atmung, Gehirn, alles braucht ständig Nachschub."
+   ],
+   [
+    "🥗",
+    "Allein das Gehirn braucht etwa ein Fünftel dieser Energie. Denken ist also echte Arbeit."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was liefert pro Gramm am meisten Energie?",
+    "Fett",
+    "Eiweiß",
+    "Kohlenhydrate",
+    4
+   ]
+  ],
+  "id": "kalorien",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Kalorie",
+    "url": "https://de.wikipedia.org/wiki/Kalorie"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Physiologischer Brennwert",
+    "url": "https://de.wikipedia.org/wiki/Physiologischer_Brennwert"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum Schlaf beim Lernen hilft",
+  "s": "Warum Schlaf beim Lernen hilft",
+  "k": "Psyche",
+  "cards": [
+   [
+    "🧠",
+    "Was du tagsüber lernst, landet zuerst in einem kleinen Bereich des Gehirns. Dem Hippocampus, einer Art Zwischenspeicher."
+   ],
+   [
+    "🧠",
+    "Im Schlaf, vor allem im Tiefschlaf, wird das Gelernte noch einmal abgespielt. Wie ein Film im Schnelldurchlauf."
+   ],
+   [
+    "🧠",
+    "Dabei wandert es nach und nach in die Großhirnrinde. Dort wird es langfristig gespeichert."
+   ],
+   [
+    "🧠",
+    "Gleichzeitig wird der Zwischenspeicher wieder frei. Am nächsten Tag ist Platz für Neues."
+   ],
+   [
+    "🧠",
+    "Darum ist Durchmachen vor einer Prüfung eine schlechte Idee. Lernen, dann schlafen, ist klüger."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was passiert mit Gelerntem im Schlaf?",
+    "Es wird abgespielt und langfristig abgespeichert",
+    "Es wird komplett gelöscht",
+    "Nichts, das Gehirn ist dann ausgeschaltet",
+    4
+   ]
+  ],
+  "id": "schlaflernen",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Max-Planck-Gesellschaft: Lernen im Schlaf?",
+    "url": "https://www.mpg.de/515895/pressemitteilung200611201"
+   },
+   {
+    "publisher": "",
+    "title": "Uni Tübingen: Schlaf macht den Hippocampus frei",
+    "url": "https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/pressemitteilungen/newsfullview-pressemitteilungen/article/schlaf-macht-den-hippocampus-frei-fuer-neue-gedaechtnisinhalte"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie funktioniert ein Handy-Akku?",
+  "s": "Wie funktioniert ein Handy-Akku?",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Im Akku gibt es zwei Seiten, einen Plus- und einen Minuspol. Dazwischen: eine Flüssigkeit, durch die winzige Teilchen wandern können."
+   ],
+   [
+    "⚙️",
+    "Beim Laden schiebt das Ladegerät Lithium-Ionen auf die eine Seite. Dort werden sie gespeichert, wie Wasser in einem Stausee."
+   ],
+   [
+    "⚙️",
+    "Benutzt du dein Handy, wandern sie zurück. Gleichzeitig fließt Strom durch das Handy."
+   ],
+   [
+    "⚙️",
+    "Mit jeder Ladung altert der Akku ein kleines bisschen. Besonders Hitze schadet ihm."
+   ],
+   [
+    "⚙️",
+    "Viele Hersteller raten: Das Handy nicht in der prallen Sonne oder auf dem heißen Armaturenbrett liegen lassen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was schadet einem Handy-Akku besonders?",
+    "Hitze",
+    "Kälte im Kühlschrank für eine Minute",
+    "Häufiges Entsperren",
+    4
+   ]
+  ],
+  "id": "akku",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Lithium-Ionen-Akkumulator",
+    "url": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum spart eine LED so viel Strom?",
+  "s": "Warum spart eine LED so viel Strom?",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Eine alte Glühbirne bringt einen dünnen Draht zum Glühen. Dabei wird das meiste zu Wärme, nur ein kleiner Teil zu Licht."
+   ],
+   [
+    "⚙️",
+    "Darum wird eine Glühbirne auch so heiß, dass man sich die Finger verbrennt."
+   ],
+   [
+    "⚙️",
+    "Eine LED ist ein winziger Chip, ein Halbleiter. Strom fließt hindurch, und Elektronen geben ihre Energie direkt als Licht ab."
+   ],
+   [
+    "⚙️",
+    "Dabei geht viel weniger als Wärme verloren. Für gleich viel Licht braucht eine LED oft rund 80 Prozent weniger Strom."
+   ],
+   [
+    "⚙️",
+    "Und sie hält viel länger. Darum sind klassische Glühbirnen in der EU weitgehend aus dem Handel verschwunden."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum braucht eine LED weniger Strom als eine Glühbirne?",
+    "Sie macht aus mehr Strom Licht statt Wärme",
+    "Sie leuchtet nur halb so hell",
+    "Sie speichert Strom vom Vortag",
+    4
+   ]
+  ],
+  "id": "led",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Leuchtdiode",
+    "url": "https://de.wikipedia.org/wiki/Leuchtdiode"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Glühlampe",
+    "url": "https://de.wikipedia.org/wiki/Gl%C3%BChlampe"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Die Geschichte des QR-Codes",
+  "s": "Die Geschichte des QR-Codes",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Japan, Anfang der 90er. In Autofabriken mussten Arbeiter an jedem Bauteil viele Strichcodes scannen. Das dauerte."
+   ],
+   [
+    "⚙️",
+    "Der Ingenieur Masahiro Hara bei der Firma Denso sollte etwas Besseres bauen. 1994 war der QR-Code fertig. QR heißt Quick Response, schnelle Antwort."
+   ],
+   [
+    "⚙️",
+    "Die drei großen Quadrate in den Ecken verraten dem Scanner sofort, wie der Code liegt. Darum klappt es auch schräg."
+   ],
+   [
+    "⚙️",
+    "Ein Teil der Punkte ist Reserve. Selbst wenn ein Stück verschmutzt oder kaputt ist, lässt er sich oft noch lesen."
+   ],
+   [
+    "⚙️",
+    "Die Firma ließ jeden den Code frei nutzen. Darum findest du ihn heute überall, von der Speisekarte bis zum Ticket."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wofür wurde der QR-Code ursprünglich erfunden?",
+    "Um Autoteile in Fabriken schneller zu erfassen",
+    "Für Bahntickets",
+    "Für Speisekarten in Restaurants",
+    4
+   ]
+  ],
+  "id": "qrcode",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Europäisches Patentamt: Masahiro Hara und das QR-Code-Team",
+    "url": "https://epo.org/learning-events/european-inventor/finalists/2014/hara.html"
+   },
+   {
+    "publisher": "",
+    "title": "IEEE Spectrum: How a board game inspired the QR code",
+    "url": "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie kommt das Internet durch die Luft?",
+  "s": "Wie kommt das Internet durch die Luft?",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Der Router bekommt das Internet über ein Kabel ins Haus. Dann schickt er es per Funk weiter."
+   ],
+   [
+    "⚙️",
+    "Er verwandelt die Daten in unsichtbare Funkwellen. Sie schwingen milliardenfach pro Sekunde, meist mit 2,4 oder 5 Gigahertz."
+   ],
+   [
+    "⚙️",
+    "Dein Handy fängt die Wellen auf und übersetzt sie zurück in Nullen und Einsen. Und es funkt auch selbst zurück."
+   ],
+   [
+    "⚙️",
+    "Wände, Decken und besonders Metall schwächen die Wellen. Darum ist das WLAN im Keller oft schlecht."
+   ],
+   [
+    "⚙️",
+    "Übrigens: Eine Mikrowelle arbeitet mit einer ähnlichen Frequenz. Darum kann das WLAN stocken, wenn nebenan Essen warm gemacht wird."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie überträgt WLAN Daten?",
+    "Mit unsichtbaren Funkwellen",
+    "Über Lichtblitze durch die Luft",
+    "Über die Stromleitungen im Haus",
+    4
+   ]
+  ],
+  "id": "wlan",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Wireless Local Area Network",
+    "url": "https://de.wikipedia.org/wiki/Wireless_Local_Area_Network"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum bleibt das Induktionsfeld kühl?",
+  "s": "Warum bleibt das Induktionsfeld kühl?",
+  "k": "Physik",
+  "cards": [
+   [
+    "🔭",
+    "Beim Induktionsherd wird das Essen heiß, die Kochfläche daneben bleibt aber eher kühl. Wie geht das?"
+   ],
+   [
+    "🔭",
+    "Unter dem Glas liegt eine Kupferspule. Durch sie fließt Wechselstrom und erzeugt ein schnell wechselndes Magnetfeld."
+   ],
+   [
+    "🔭",
+    "Das Magnetfeld erzeugt im Topfboden kleine kreisende Ströme, Wirbelströme. Dadurch wird der Topf selbst heiß."
+   ],
+   [
+    "🔭",
+    "Das klappt nur mit Töpfen, die magnetisch sind, etwa aus Eisen. Test: Bleibt ein Magnet am Boden haften, passt der Topf."
+   ],
+   [
+    "🔭",
+    "Warm wird das Glas nur durch den heißen Topf darauf. Nach dem Kochen also trotzdem vorsichtig sein."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wo entsteht beim Induktionsherd die Hitze?",
+    "Im Topfboden selbst",
+    "In einer glühenden Platte unter dem Glas",
+    "In der Luft über dem Herd",
+    4
+   ]
+  ],
+  "id": "induktion",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "AEG: Wie funktioniert ein Induktionskochfeld?",
+    "url": "https://www.aeg.de/kitchen/cooking/hobs/induction-hob/"
+   },
+   {
+    "publisher": "",
+    "title": "EnBW: Induktionsherd erklärt",
+    "url": "https://www.enbw.com/blog/wohnen/energie-sparen/induktionsherd-kochen-mit-dem-turbo-boost/"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum knallt es, wenn ein Jet schneller als der Schall ist?",
+  "s": "Warum knallt es, wenn ein Jet schneller als der Schall ist?",
+  "k": "Physik",
+  "cards": [
+   [
+    "🔭",
+    "Schall ist in der Luft etwa 1.200 Kilometer pro Stunde schnell. Das nennt man Mach 1."
+   ],
+   [
+    "🔭",
+    "Ein normales Flugzeug ist langsamer. Seine Schallwellen laufen ihm voraus und verteilen sich."
+   ],
+   [
+    "🔭",
+    "Fliegt ein Jet schneller, überholt er seine eigenen Schallwellen. Sie stauen sich zu einem Kegel hinter ihm."
+   ],
+   [
+    "🔭",
+    "Wenn dieser Kegel über dich hinwegzieht, hörst du einen lauten Knall."
+   ],
+   [
+    "🔭",
+    "Der Knall entsteht nicht nur im Moment des Durchbrechens. Der Jet zieht ihn die ganze Zeit wie eine Schleppe hinter sich her."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wann hört man den Überschallknall?",
+    "Wenn der Schallkegel des Jets über einen hinwegzieht",
+    "Nur genau in dem Moment, in dem er die Schallmauer durchbricht",
+    "Nur wenn der Jet landet",
+    4
+   ]
+  ],
+  "id": "ueberschall",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "DLR: Die Schallmauer",
+    "url": "https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/schall/die-schallmauer"
+   },
+   {
+    "publisher": "",
+    "title": "Spektrum Lexikon der Physik: Überschallknall",
+    "url": "https://www.spektrum.de/lexikon/physik/ueberschallknall/14858"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum kostet so vieles 9,99 €?",
+  "s": "Warum kostet so vieles 9,99 €?",
+  "k": "Alltag",
+  "cards": [
+   [
+    "💡",
+    "9,99 € statt 10 €. Ein Cent Unterschied, aber überall im Laden."
+   ],
+   [
+    "💡",
+    "Die Idee: Wir lesen Preise von links nach rechts. Und die erste Ziffer bleibt am stärksten hängen."
+   ],
+   [
+    "💡",
+    "9,99 fühlt sich darum eher nach neun Euro an als nach zehn. Man nennt das den Linksziffern-Effekt."
+   ],
+   [
+    "💡",
+    "Krumme Preise wirken außerdem wie ein Angebot, runde eher wie der normale Preis."
+   ],
+   [
+    "💡",
+    "Aber: Neuere Studien finden den Effekt oft kleiner als gedacht. Der beste Schutz: aufrunden und selbst kurz rechnen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie heißt der Effekt, auf den 9,99-Preise setzen?",
+    "Linksziffern-Effekt",
+    "Ankereffekt beim Rabatt",
+    "Zinseszins-Effekt",
+    4
+   ]
+  ],
+  "id": "preis999",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Studie (PMC): Left-digit effect schwächer als gedacht",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9387778/"
+   },
+   {
+    "publisher": "",
+    "title": "Frontiers (2026): Round, just-below and precise prices",
+    "url": "https://www.frontiersin.org/journals/behavioral-economics/articles/10.3389/frbhe.2026.1828446/full"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Der Kündigungsbutton",
+  "s": "Der Kündigungsbutton",
+  "k": "Alltag",
+  "cards": [
+   [
+    "💡",
+    "Ein Abo online abschließen: zwei Klicks. Kündigen: früher oft nur per Brief, Fax oder Anruf."
+   ],
+   [
+    "💡",
+    "Seit dem 1. Juli 2022 gilt in Deutschland: Wer Verträge online anbietet, braucht einen Kündigungsbutton."
+   ],
+   [
+    "💡",
+    "Der Knopf muss gut sichtbar sein und zum Beispiel Verträge hier kündigen heißen. Danach kommt eine Seite mit dem Knopf jetzt kündigen."
+   ],
+   [
+    "💡",
+    "Du bekommst eine Bestätigung, die du speichern kannst. So hast du einen Beweis."
+   ],
+   [
+    "💡",
+    "Fehlt der Button, kannst du den Vertrag laut Gesetz jederzeit ohne Frist kündigen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was gilt, wenn ein Anbieter keinen Kündigungsbutton anbietet?",
+    "Man kann jederzeit ohne Frist kündigen",
+    "Man muss per Einschreiben kündigen",
+    "Der Vertrag verlängert sich automatisch",
+    4
+   ]
+  ],
+  "id": "kuendigung",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Verbraucherzentrale: So muss die Online-Kündigung aussehen",
+    "url": "https://www.verbraucherzentrale.de/kuendigungsbutton"
+   },
+   {
+    "publisher": "",
+    "title": "IHK Karlsruhe: Kündigungsbutton bei Dauerschuldverhältnissen",
+    "url": "https://www.ihk.de/karlsruhe/fachthemen/recht/internetrecht/fallback1433495812828/kuendigungsbutton-bei-dauerschuldverhaeltnissen-5580702"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum kocht Milch über, Wasser aber nicht?",
+  "s": "Warum kocht Milch über, Wasser aber nicht?",
+  "k": "Alltag",
+  "cards": [
+   [
+    "💡",
+    "Kochendes Wasser blubbert einfach. Die Blasen platzen an der Oberfläche."
+   ],
+   [
+    "💡",
+    "Milch enthält Eiweiß und Fett. Beim Erhitzen bildet sich oben eine dünne Haut."
+   ],
+   [
+    "💡",
+    "Die Dampfblasen von unten kommen nicht mehr durch. Sie sammeln sich unter der Haut, als Schaum."
+   ],
+   [
+    "💡",
+    "Der Schaum drückt die Haut immer höher, bis alles über den Rand schießt. Und zwar in Sekunden."
+   ],
+   [
+    "💡",
+    "Der Trick: Hitze rechtzeitig runterdrehen und umrühren. Dann kann sich keine dichte Haut bilden."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum kocht Milch über?",
+    "Eine Haut aus Eiweiß hält die Dampfblasen fest",
+    "Milch siedet schon bei 50 Grad",
+    "In Milch ist mehr Luft als in Wasser",
+    4
+   ]
+  ],
+  "id": "milch",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Milch",
+    "url": "https://de.wikipedia.org/wiki/Milch"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Gewaltenteilung: Warum die Macht geteilt ist",
+  "s": "Gewaltenteilung: Warum die Macht geteilt ist",
+  "k": "Politik",
+  "cards": [
+   [
+    "🏛️",
+    "Wenn eine einzige Person Gesetze macht, sie durchsetzt und auch noch richtet, kann sie alles. Genau das soll verhindert werden."
+   ],
+   [
+    "🏛️",
+    "Der Philosoph Montesquieu beschrieb 1748, wie man die Macht des Staates aufteilt."
+   ],
+   [
+    "🏛️",
+    "Die Legislative macht die Gesetze, bei uns vor allem der Bundestag. Die Exekutive führt sie aus: Regierung, Verwaltung, Polizei."
+   ],
+   [
+    "🏛️",
+    "Die Judikative sind die unabhängigen Gerichte. Sie prüfen, ob alle sich an Recht und Gesetz halten."
+   ],
+   [
+    "🏛️",
+    "Im Grundgesetz steht das in Artikel 20. Die drei Gewalten sollen sich gegenseitig kontrollieren."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was ist die Aufgabe der Judikative?",
+    "Recht sprechen, also die Gerichte",
+    "Gesetze beschließen",
+    "Gesetze ausführen, etwa durch die Polizei",
+    4
+   ]
+  ],
+  "id": "gewaltenteilung",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "bpb: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   },
+   {
+    "publisher": "",
+    "title": "Bundestag: Prinzip der Gewaltenteilung",
+    "url": "https://www.bundestag.de/bundestag/aufgaben/rechtsgrundlagen/gewaltenteilung/246408"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Das Bundesverfassungsgericht",
+  "s": "Das Bundesverfassungsgericht",
+  "k": "Politik",
+  "cards": [
+   [
+    "🏛️",
+    "In Karlsruhe sitzt das höchste Gericht für unsere Verfassung, das Grundgesetz."
+   ],
+   [
+    "🏛️",
+    "Es prüft zum Beispiel, ob ein Gesetz mit dem Grundgesetz vereinbar ist. Wenn nicht, kann es das Gesetz stoppen."
+   ],
+   [
+    "🏛️",
+    "Dort arbeiten 16 Richterinnen und Richter in zwei Senaten. Die Hälfte wählt der Bundestag, die andere Hälfte der Bundesrat, jeweils mit Zweidrittelmehrheit."
+   ],
+   [
+    "🏛️",
+    "Sie bleiben zwölf Jahre im Amt und dürfen nicht wiedergewählt werden. So sollen sie unabhängig bleiben."
+   ],
+   [
+    "🏛️",
+    "Auch du kannst dich an das Gericht wenden. Mit einer Verfassungsbeschwerde, wenn der Staat deine Grundrechte verletzt."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie lange sind Verfassungsrichter im Amt?",
+    "Zwölf Jahre, ohne Wiederwahl",
+    "Auf Lebenszeit",
+    "Vier Jahre, wie der Bundestag",
+    4
+   ]
+  ],
+  "id": "verfgericht",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Bundesverfassungsgericht: Aufgaben und Organisation",
+    "url": "https://www.bundesverfassungsgericht.de/DE/DasBundesverfassungsgericht/AufgabenOrganisation/aufgaben-Organisation_artikel.html"
+   },
+   {
+    "publisher": "",
+    "title": "bpb: Bundesverfassungsgericht",
+    "url": "https://www.bpb.de/themen/politisches-system/24-deutschland/40457/bundesverfassungsgericht/"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie entsteht ein Gesetz?",
+  "s": "Wie entsteht ein Gesetz?",
+  "k": "Politik",
+  "cards": [
+   [
+    "🏛️",
+    "Ein neues Gesetz vorschlagen dürfen die Bundesregierung, der Bundesrat oder Abgeordnete aus dem Bundestag."
+   ],
+   [
+    "🏛️",
+    "Im Bundestag wird der Entwurf meist in drei Lesungen beraten. Dazwischen feilen Ausschüsse an den Details."
+   ],
+   [
+    "🏛️",
+    "Am Ende stimmt der Bundestag ab. Bei einer Mehrheit geht das Gesetz weiter zum Bundesrat."
+   ],
+   [
+    "🏛️",
+    "Der Bundesrat muss manchen Gesetzen zustimmen, bei anderen kann er Einspruch einlegen."
+   ],
+   [
+    "🏛️",
+    "Zum Schluss unterschreibt der Bundespräsident. Das Gesetz wird im Bundesgesetzblatt veröffentlicht und tritt in Kraft."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wer unterschreibt ein Gesetz ganz zum Schluss?",
+    "Der Bundespräsident",
+    "Der Bundesrat",
+    "Das Bundesverfassungsgericht",
+    4
+   ]
+  ],
+  "id": "gesetz",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "bpb: Wie ein Gesetz entsteht",
+    "url": "https://www.bpb.de/themen/politisches-system/24-deutschland/40463/wie-ein-gesetz-entsteht/"
+   },
+   {
+    "publisher": "",
+    "title": "Bundestag: Weg der Gesetzgebung",
+    "url": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie entsteht ein Echo?",
+  "s": "Wie entsteht ein Echo?",
+  "k": "Physik",
+  "cards": [
+   [
+    "🔭",
+    "Du rufst in den Bergen: Hallo! Und kurz danach ruft der Berg zurück."
+   ],
+   [
+    "🔭",
+    "Dein Ruf ist eine Schallwelle. Sie breitet sich durch die Luft aus. Mit rund 340 Metern pro Sekunde."
+   ],
+   [
+    "🔭",
+    "Trifft sie auf eine harte Wand, etwa einen Felsen, wird sie zurückgeworfen. Wie ein Ball, der von der Wand abprallt."
+   ],
+   [
+    "🔭",
+    "Getrennt hörst du das Echo erst, wenn es spürbar später ankommt. Faustregel: Die Wand sollte mindestens rund 17 Meter entfernt sein."
+   ],
+   [
+    "🔭",
+    "Fledermäuse und Delfine nutzen Echos, um sich zu orientieren. Und Schiffe messen damit, wie tief das Meer ist."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was passiert bei einem Echo?",
+    "Schall wird von einer Wand zurückgeworfen",
+    "Der Berg erzeugt selbst ein Geräusch",
+    "Der Schall wird unterwegs lauter",
+    4
+   ]
+  ],
+  "id": "echo",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Echo",
+    "url": "https://de.wikipedia.org/wiki/Echo"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Echolot",
+    "url": "https://de.wikipedia.org/wiki/Echolot"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816600,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum blinzeln wir?",
+  "s": "Warum blinzeln wir?",
+  "k": "Körper",
+  "cards": [
+   [
+    "🫀",
+    "Ein Erwachsener blinzelt etwa zehn- bis fünfzehnmal pro Minute. Meist, ohne es zu merken."
+   ],
+   [
+    "🫀",
+    "Bei jedem Lidschlag wischt das Lid einen hauchdünnen Tränenfilm über das Auge. Er hält die Oberfläche feucht und glatt."
+   ],
+   [
+    "🫀",
+    "Gleichzeitig spült er Staub und kleine Teilchen weg. Wie ein Scheibenwischer fürs Auge."
+   ],
+   [
+    "🫀",
+    "Am Bildschirm blinzeln wir oft viel seltener. Dann werden die Augen schnell trocken und müde."
+   ],
+   [
+    "🫀",
+    "Ein Tipp: Ab und zu bewusst blinzeln und in die Ferne schauen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was passiert, wenn wir lange auf einen Bildschirm schauen?",
+    "Wir blinzeln seltener und die Augen trocknen aus",
+    "Wir blinzeln doppelt so oft",
+    "Die Tränen werden salziger",
+    4
+   ]
+  ],
+  "id": "blinzeln",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Lidschlag",
+    "url": "https://de.wikipedia.org/wiki/Lidschlag"
+   },
+   {
+    "publisher": "",
+    "title": "TU Darmstadt: Die Strategie des Augenblicks",
+    "url": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/archiv_2/2018/2018quartal1/neuesausdertueinzelansichtbreitespalte_199104.de.jsp"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Was ist die Mehrwertsteuer?",
+  "s": "Was ist die Mehrwertsteuer?",
+  "k": "Geld",
+  "cards": [
+   [
+    "💶",
+    "Auf fast jedem Preis im Laden steckt eine Steuer, die du gar nicht siehst. Die Mehrwertsteuer."
+   ],
+   [
+    "💶",
+    "In Deutschland sind es meist 19 Prozent. Kostet etwas ohne Steuer 100 Euro, zahlst du 119 Euro."
+   ],
+   [
+    "💶",
+    "Für manche Dinge gilt der ermäßigte Satz von 7 Prozent. Zum Beispiel für viele Lebensmittel und für Bücher."
+   ],
+   [
+    "💶",
+    "Der Laden zahlt die Steuer nicht selbst, sondern sammelt sie nur ein. Er gibt sie ans Finanzamt weiter."
+   ],
+   [
+    "💶",
+    "Die Mehrwertsteuer gehört zu den größten Einnahmen des Staates. Am Ende zahlt sie immer der, der kauft."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wer trägt am Ende die Mehrwertsteuer?",
+    "Die Kundinnen und Kunden, die kaufen",
+    "Der Laden aus seinem Gewinn",
+    "Die Hersteller der Ware",
+    4
+   ]
+  ],
+  "id": "mwst",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Umsatzsteuer (Deutschland)",
+    "url": "https://de.wikipedia.org/wiki/Umsatzsteuer_(Deutschland)"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum stehen Flamingos auf einem Bein?",
+  "s": "Warum stehen Flamingos auf einem Bein?",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Flamingos stehen oft stundenlang auf einem Bein. Sie schlafen sogar so."
+   ],
+   [
+    "🐾",
+    "Lange gab es zwei Vermutungen. Weniger Wärme verlieren im kalten Wasser, oder die Beine abwechselnd ausruhen."
+   ],
+   [
+    "🐾",
+    "2017 haben Forschende im Zoo Flamingos auf eine Messplatte gestellt. Auf einem Bein schwankten sie kaum, besonders im Schlaf."
+   ],
+   [
+    "🐾",
+    "Die Überraschung: Das Bein rastet in dieser Haltung fast von selbst ein. Der Körper liegt genau über dem Fuß, dafür braucht es kaum Muskelkraft."
+   ],
+   [
+    "🐾",
+    "Für einen Flamingo ist ein Bein also wohl sogar bequemer als zwei."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was zeigte die Studie von 2017 über Flamingos?",
+    "Auf einem Bein brauchen sie kaum Muskelkraft",
+    "Sie stehen nur so, wenn es heiß ist",
+    "Auf einem Bein sehen sie besser",
+    4
+   ]
+  ],
+  "id": "flamingo",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Inside Science (AIP): How Flamingos Stand on One Leg",
+    "url": "https://www.aip.org/inside-science/how-flamingos-stand-on-one-leg"
+   },
+   {
+    "publisher": "",
+    "title": "Der Standard: Selbst tote Flamingos können auf einem Bein stehen",
+    "url": "https://www.derstandard.at/2000058254134/stabiler-stand-selbst-tote-flamingos-koennen-auf-einem-bein-stehen"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum ist der Mars rot?",
+  "s": "Warum ist der Mars rot?",
+  "k": "Weltall",
+  "cards": [
+   [
+    "🚀",
+    "Schon mit bloßem Auge leuchtet der Mars am Nachthimmel rötlich. Darum heißt er auch der Rote Planet."
+   ],
+   [
+    "🚀",
+    "Seine Oberfläche ist von feinem Staub bedeckt. Und darin steckt viel Eisen."
+   ],
+   [
+    "🚀",
+    "Eisen, das mit Sauerstoff reagiert, wird zu Eisenoxid. Wir kennen das von einem alten Fahrrad: Rost."
+   ],
+   [
+    "🚀",
+    "Stürme wirbeln den Staub hoch in die dünne Luft. Darum wirkt sogar der Himmel dort oft rötlich-braun."
+   ],
+   [
+    "🚀",
+    "Unter der Oberfläche ist das Gestein aber gar nicht überall rot. Der Mars ist nur außen eingerostet."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was macht den Mars rot?",
+    "Eisenoxid, also Rost, im Staub",
+    "Glühende Lava an der Oberfläche",
+    "Das Licht der roten Sonne",
+    4
+   ]
+  ],
+  "id": "mars",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Mars (Planet)",
+    "url": "https://de.wikipedia.org/wiki/Mars_(Planet)"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie merkt das Handy, wo du tippst?",
+  "s": "Wie merkt das Handy, wo du tippst?",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Unter dem Glas deines Handys liegt ein feines, unsichtbares Gitter aus Leiterbahnen."
+   ],
+   [
+    "⚙️",
+    "Durch das Gitter fließt ein winziger Strom. Darüber entsteht ein elektrisches Feld."
+   ],
+   [
+    "⚙️",
+    "Dein Finger leitet Strom, weil er viel Wasser enthält. Berührst du das Glas, verändert er das Feld an dieser Stelle."
+   ],
+   [
+    "⚙️",
+    "Der Chip misst ständig, wo sich etwas ändert. So weiß er auf den Millimeter genau, wo du tippst. Sogar mit mehreren Fingern."
+   ],
+   [
+    "⚙️",
+    "Darum funktionieren normale Handschuhe nicht: Stoff leitet kaum. Spezielle Touch-Handschuhe haben leitende Fäden."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum klappt das Tippen mit normalen Handschuhen nicht?",
+    "Stoff leitet kaum Strom und verändert das Feld nicht",
+    "Der Bildschirm braucht Körperwärme",
+    "Handschuhe sind zu weich zum Drücken",
+    4
+   ]
+  ],
+  "id": "touch",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Touchscreen",
+    "url": "https://de.wikipedia.org/wiki/Touchscreen"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Der Mann, der durch die Hand sah",
+  "s": "Der Mann, der durch die Hand sah",
+  "k": "Geschichte",
+  "cards": [
+   [
+    "📜",
+    "Würzburg, 8. November 1895. Wilhelm Conrad Röntgen experimentiert mit einer Glasröhre. Plötzlich leuchtet ein Schirm auf, obwohl die Röhre abgedeckt ist."
+   ],
+   [
+    "📜",
+    "Eine unsichtbare Strahlung geht durch Papier, Holz und sogar Haut. Er nennt sie X-Strahlen."
+   ],
+   [
+    "📜",
+    "Kurz vor Weihnachten bittet er seine Frau Bertha, die Hand auf eine Fotoplatte zu legen. Auf dem Bild: ihre Knochen und ihr Ring."
+   ],
+   [
+    "📜",
+    "Die Nachricht geht um die Welt. Ärzte können zum ersten Mal in den Körper sehen, ohne zu schneiden."
+   ],
+   [
+    "📜",
+    "Röntgen ließ seine Entdeckung nicht patentieren. Sie sollte allen gehören. 1901 bekam er den allerersten Nobelpreis für Physik."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was tat Röntgen mit seiner Entdeckung?",
+    "Er ließ sie nicht patentieren, damit alle sie nutzen können",
+    "Er verkaufte sie an eine Firma",
+    "Er hielt sie zehn Jahre geheim",
+    4
+   ]
+  ],
+  "id": "roentgen",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "DPMA: Röntgen-Strahlen",
+    "url": "https://www.dpma.de/entdecken/meilensteine/erfindungen-die-geschichten-schrieben/roentgen-strahlen"
+   },
+   {
+    "publisher": "",
+    "title": "Nobelprize.org: An illuminating accident",
+    "url": "https://www.nobelprize.org/nobel_prizes/physics/laureates/1901/speedread.html"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum ist ein Fußballtor 7,32 Meter breit?",
+  "s": "Warum ist ein Fußballtor 7,32 Meter breit?",
+  "k": "Sport",
+  "cards": [
+   [
+    "🏃",
+    "7,32 Meter breit und 2,44 Meter hoch. Krumme Zahlen, oder?"
+   ],
+   [
+    "🏃",
+    "Die Regeln des Fußballs stammen aus England. Dort maß man nicht in Metern, sondern in Yards und Fuß."
+   ],
+   [
+    "🏃",
+    "Ein Fußballtor ist genau 8 Yards breit und 8 Fuß hoch. Umgerechnet sind das 7,32 und 2,44 Meter."
+   ],
+   [
+    "🏃",
+    "Auch der Elfmeterpunkt hat so seine Zahl: 12 Yards, also 11 Meter. Und der Strafraum ist 18 Yards tief."
+   ],
+   [
+    "🏃",
+    "Das Tor ist bis heute weltweit genau gleich groß. Egal ob in der Bundesliga oder bei der WM."
+   ]
+  ],
+  "quiz": [
+   [
+    "Woher kommen die krummen Maße des Fußballtors?",
+    "Aus englischen Maßen: 8 Yards breit, 8 Fuß hoch",
+    "Aus der Größe eines Torwarts mit ausgestreckten Armen",
+    "Aus einem Losverfahren der FIFA",
+    4
+   ]
+  ],
+  "id": "tormass",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Tor (Fußball)",
+    "url": "https://de.wikipedia.org/wiki/Tor_(Fu%C3%9Fball)"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum ist es auf Bergen kälter?",
+  "s": "Warum ist es auf Bergen kälter?",
+  "k": "Erde",
+  "cards": [
+   [
+    "🌍",
+    "Auf dem Berg bist du näher an der Sonne. Trotzdem ist es kälter. Wie passt das zusammen?"
+   ],
+   [
+    "🌍",
+    "Die Sonne wärmt vor allem den Boden. Und der Boden wärmt dann die Luft darüber."
+   ],
+   [
+    "🌍",
+    "Steigt Luft nach oben, wird der Luftdruck geringer und sie dehnt sich aus. Beim Ausdehnen kühlt sie ab."
+   ],
+   [
+    "🌍",
+    "Im Durchschnitt wird es pro 100 Meter Höhe etwa 0,65 Grad kälter. Auf 3.000 Metern sind das rund 20 Grad weniger als am Meer."
+   ],
+   [
+    "🌍",
+    "Darum liegt auf hohen Bergen oft Schnee, selbst im Sommer."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum wird es mit der Höhe kälter?",
+    "Aufsteigende Luft dehnt sich aus und kühlt dabei ab",
+    "Die Sonne scheint oben schwächer",
+    "Oben weht immer kalter Wind vom Nordpol",
+    4
+   ]
+  ],
+  "id": "bergkalt",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Troposphäre",
+    "url": "https://de.wikipedia.org/wiki/Troposph%C3%A4re"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum schnurren Katzen?",
+  "s": "Warum schnurren Katzen?",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Das gemütliche Brummen einer Katze nennt man Schnurren. Es klingt beim Ein- und beim Ausatmen."
+   ],
+   [
+    "🐾",
+    "Es entsteht im Kehlkopf. Feine Muskeln ziehen sich rhythmisch zusammen, bei Hauskatzen etwa 25 Mal pro Sekunde."
+   ],
+   [
+    "🐾",
+    "Oft schnurren Katzen, wenn sie sich wohlfühlen, beim Streicheln oder Kuscheln."
+   ],
+   [
+    "🐾",
+    "Aber Achtung: Manche schnurren auch, wenn sie Angst haben oder krank sind. Vielleicht, um sich selbst zu beruhigen."
+   ],
+   [
+    "🐾",
+    "Schon Kätzchen schnurren beim Trinken. So weiß die Mutter: Alles in Ordnung."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was stimmt über das Schnurren?",
+    "Katzen schnurren auch, wenn sie Angst haben",
+    "Katzen schnurren nur beim Ausatmen",
+    "Nur erwachsene Katzen können schnurren",
+    4
+   ]
+  ],
+  "id": "schnurren",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Schnurren",
+    "url": "https://de.wikipedia.org/wiki/Schnurren"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Kommunikation der Hauskatze",
+    "url": "https://de.wikipedia.org/wiki/Kommunikation_der_Hauskatze"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum schwimmt Eis?",
+  "s": "Warum schwimmt Eis?",
+  "k": "Erde",
+  "cards": [
+   [
+    "🌍",
+    "Fast alle Stoffe werden dichter, wenn sie fest werden. Wasser macht es umgekehrt."
+   ],
+   [
+    "🌍",
+    "Beim Gefrieren ordnen sich die Wasserteilchen in einem Gitter mit viel Platz. Eis braucht darum rund neun Prozent mehr Raum als flüssiges Wasser."
+   ],
+   [
+    "🌍",
+    "Mehr Raum bei gleichem Gewicht heißt: Eis ist leichter als Wasser. Deshalb schwimmt es oben."
+   ],
+   [
+    "🌍",
+    "Vom Eisberg sieht man aber nur die Spitze. Rund neun Zehntel liegen unter Wasser."
+   ],
+   [
+    "🌍",
+    "Für Fische ist das ein Glück: Seen frieren von oben zu. Das Eis wirkt wie ein Deckel, darunter bleibt es flüssig."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum schwimmt Eis auf dem Wasser?",
+    "Gefrorenes Wasser braucht mehr Platz und ist darum leichter",
+    "Im Eis sind Luftblasen, die es tragen",
+    "Kaltes Wasser drückt das Eis nach oben",
+    4
+   ]
+  ],
+  "id": "eisberg",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Dichteanomalie",
+    "url": "https://de.wikipedia.org/wiki/Dichteanomalie"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Eisberg",
+    "url": "https://de.wikipedia.org/wiki/Eisberg"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie entsteht eine Schneeflocke?",
+  "s": "Wie entsteht eine Schneeflocke?",
+  "k": "Erde",
+  "cards": [
+   [
+    "🌍",
+    "Hoch oben in kalten Wolken schwebt Wasserdampf. Dazu winzige Staubkörnchen, kleiner als man sehen kann."
+   ],
+   [
+    "🌍",
+    "An so einem Körnchen gefriert der Dampf zu einem Eiskristall."
+   ],
+   [
+    "🌍",
+    "Wassermoleküle verbinden sich am liebsten im Winkel, der Sechsecke ergibt. Darum hat jede Schneeflocke sechs Arme."
+   ],
+   [
+    "🌍",
+    "Auf dem Weg nach unten wächst der Kristall weiter. Temperatur und Feuchtigkeit ändern sich ständig, und damit seine Form."
+   ],
+   [
+    "🌍",
+    "Weil jede Flocke ihren eigenen Weg nimmt, gleicht praktisch keine der anderen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum haben Schneeflocken sechs Arme?",
+    "Weil sich Wassermoleküle zu Sechsecken anordnen",
+    "Weil sie sich im Wind sechsmal drehen",
+    "Weil sechs Staubkörnchen zusammenkleben",
+    4
+   ]
+  ],
+  "id": "schnee",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Schneekristall",
+    "url": "https://de.wikipedia.org/wiki/Schneekristall"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum knurrt der Magen?",
+  "s": "Warum knurrt der Magen?",
+  "k": "Körper",
+  "cards": [
+   [
+    "🫀",
+    "Dein Magen und Darm sind ein langer Schlauch aus Muskeln. Diese Muskeln drücken den Inhalt in Wellen weiter."
+   ],
+   [
+    "🫀",
+    "Dabei werden auch Luft und Gase mitgeschoben. Wenn sie blubbern und gluckern, hörst du das Knurren."
+   ],
+   [
+    "🫀",
+    "Ist der Magen leer, ist es besonders laut. Denn dann dämpft kein Essen das Geräusch."
+   ],
+   [
+    "🫀",
+    "Der leere Darm räumt etwa alle eineinhalb bis zwei Stunden mit starken Muskelwellen auf. Darum knurrt es oft, wenn du länger nichts gegessen hast."
+   ],
+   [
+    "🫀",
+    "Knurren ist also kein Hilfeschrei, sondern ganz normal. Es knurrt auch, wenn du satt bist, nur leiser."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was hörst du, wenn der Magen knurrt?",
+    "Luft und Flüssigkeit, die von Muskelwellen weitergeschoben werden",
+    "Den Magen, der vor Hunger schrumpft",
+    "Das Herz, das schneller schlägt",
+    4
+   ]
+  ],
+  "id": "magen",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia (engl.): Stomach rumble",
+    "url": "https://en.wikipedia.org/wiki/Stomach_rumble"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Brutto, Netto: Wo bleibt mein Geld?",
+  "s": "Brutto, Netto: Wo bleibt mein Geld?",
+  "k": "Geld",
+  "cards": [
+   [
+    "💶",
+    "Auf jeder Gehaltsabrechnung stehen zwei Zahlen: Brutto und Netto. Brutto ist mehr. Aber ausgezahlt wird Netto."
+   ],
+   [
+    "💶",
+    "Zuerst geht die Lohnsteuer ab. Damit zahlt der Staat zum Beispiel Schulen, Straßen und Polizei."
+   ],
+   [
+    "💶",
+    "Dann kommen die Sozialversicherungen: Rente, Krankenkasse, Pflege und Arbeitslosenversicherung."
+   ],
+   [
+    "💶",
+    "Ungefähr genauso viel zahlt dein Arbeitgeber noch obendrauf. Er gibt also mehr für dich aus, als auf deinem Brutto steht."
+   ],
+   [
+    "💶",
+    "Was übrig bleibt, landet auf deinem Konto: das Netto. Merke: Bei Jobangeboten wird fast immer Brutto genannt."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was ist der Unterschied zwischen Brutto und Netto?",
+    "Netto ist, was nach Steuern und Sozialabgaben übrig bleibt",
+    "Netto ist das Gehalt plus Bonus",
+    "Brutto ist, was auf dem Konto landet",
+    4
+   ]
+  ],
+  "id": "brutto",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Nettolohn",
+    "url": "https://de.wikipedia.org/wiki/Nettolohn"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Ist dieser Geldschein echt?",
+  "s": "Ist dieser Geldschein echt?",
+  "k": "Geld",
+  "cards": [
+   [
+    "💶",
+    "Für echte Euro-Scheine gibt es einen einfachen Test: Fühlen, Sehen, Kippen."
+   ],
+   [
+    "💶",
+    "Fühlen: Das Papier ist fest und griffig. Manche Stellen, etwa die großen Zahlen, sind erhaben. Du spürst sie mit dem Finger."
+   ],
+   [
+    "💶",
+    "Sehen: Halte den Schein gegen das Licht. Dann erscheint ein Wasserzeichen mit einem Porträt und dem Wert."
+   ],
+   [
+    "💶",
+    "Kippen: Das Hologramm glitzert und ändert sein Bild. Und die Zahl unten links wechselt ihre Farbe."
+   ],
+   [
+    "💶",
+    "Kommt dir ein Schein komisch vor, vergleich ihn mit einem anderen. Und prüf nie nur ein Merkmal, sondern mehrere."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie lautet der Prüftest für Euro-Scheine?",
+    "Fühlen, Sehen, Kippen",
+    "Riechen, Falten, Reißen",
+    "Wiegen, Messen, Zählen",
+    4
+   ]
+  ],
+  "id": "euroecht",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Eurobanknoten",
+    "url": "https://de.wikipedia.org/wiki/Eurobanknoten"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum haben Zebras Streifen?",
+  "s": "Warum haben Zebras Streifen?",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Über die Streifen der Zebras rätselte schon Darwin. Tarnung? Kühlung? Lange war es unklar."
+   ],
+   [
+    "🐾",
+    "Wo Zebras leben, gibt es viele Bremsen und Stechfliegen. Sie übertragen Krankheiten."
+   ],
+   [
+    "🐾",
+    "Forschende stellten Zebras und Pferde auf eine Weide. Die Fliegen umkreisten beide, landeten auf Zebras aber seltener."
+   ],
+   [
+    "🐾",
+    "Dann bekamen Pferde einen gestreiften Mantel. Auch darauf landeten kaum noch Fliegen."
+   ],
+   [
+    "🐾",
+    "Die Streifen bringen die Fliegen beim Landeanflug durcheinander. Sie bremsen nicht richtig und prallen ab."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wozu dienen die Streifen der Zebras nach heutigem Wissen vor allem?",
+    "Sie halten stechende Fliegen ab",
+    "Sie machen Zebras schneller",
+    "Sie helfen beim Finden von Wasser",
+    4
+   ]
+  ],
+  "id": "zebra",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "UC Davis: How zebra stripes disrupt flies’ flight patterns",
+    "url": "https://www.ucdavis.edu/curiosity/news/how-zebra-stripes-disrupt-flies-flight-patterns"
+   },
+   {
+    "publisher": "",
+    "title": "Spektrum: Streifen schützen vor Insekten",
+    "url": "https://www.spektrum.de/news/streifen-schuetzen-vor-insekten/1625520"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie atmen Fische unter Wasser?",
+  "s": "Wie atmen Fische unter Wasser?",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Wir atmen Luft. Fische atmen auch Sauerstoff. Aber den, der im Wasser gelöst ist."
+   ],
+   [
+    "🐾",
+    "Im Wasser steckt viel weniger Sauerstoff als in der Luft. Fische müssen ihn also sehr gründlich herausholen."
+   ],
+   [
+    "🐾",
+    "Dafür haben sie Kiemen, seitlich am Kopf. Sie bestehen aus hauchdünnen, gut durchbluteten Blättchen."
+   ],
+   [
+    "🐾",
+    "Der Fisch nimmt Wasser ins Maul und drückt es durch die Kiemen. Dabei geht der Sauerstoff ins Blut über."
+   ],
+   [
+    "🐾",
+    "An Land fallen die feinen Blättchen zusammen. Darum kann ein Fisch an der Luft nicht atmen, obwohl dort mehr Sauerstoff ist."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum kann ein Fisch an Land nicht atmen?",
+    "Seine Kiemenblättchen fallen an der Luft zusammen",
+    "An Land gibt es weniger Sauerstoff",
+    "Fische brauchen gar keinen Sauerstoff",
+    4
+   ]
+  ],
+  "id": "fische",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Kieme",
+    "url": "https://de.wikipedia.org/wiki/Kieme"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum zeigt der Kompass nach Norden?",
+  "s": "Warum zeigt der Kompass nach Norden?",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Die Nadel im Kompass ist ein kleiner Magnet. Sie kann sich frei drehen."
+   ],
+   [
+    "⚙️",
+    "Und die Erde selbst ist wie ein riesiger Magnet. Ihr Magnetfeld entsteht tief im Inneren, im flüssigen Eisenkern."
+   ],
+   [
+    "⚙️",
+    "Die Nadel richtet sich nach diesem Feld aus. Ihr eines Ende zeigt darum immer Richtung Norden."
+   ],
+   [
+    "⚙️",
+    "Aber Achtung: Der magnetische Nordpol liegt nicht genau am geografischen. Und er wandert sogar, jedes Jahr ein Stück."
+   ],
+   [
+    "⚙️",
+    "Für Wanderungen ist der Unterschied meist klein. Seeleute nutzen den Kompass schon seit fast tausend Jahren."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum zeigt eine Kompassnadel nach Norden?",
+    "Sie richtet sich nach dem Magnetfeld der Erde aus",
+    "Sie wird vom Nordstern angezogen",
+    "Weil der Wind meist von Norden weht",
+    4
+   ]
+  ],
+  "id": "kompass",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Kompass",
+    "url": "https://de.wikipedia.org/wiki/Kompass"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Erdmagnetfeld",
+    "url": "https://de.wikipedia.org/wiki/Erdmagnetfeld"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Das Pferd frisst keinen Gurkensalat",
+  "s": "Das Pferd frisst keinen Gurkensalat",
+  "k": "Geschichte",
+  "cards": [
+   [
+    "📜",
+    "Philipp Reis war Lehrer in Friedrichsdorf, nahe Frankfurt. Er wollte Töne mit Strom in die Ferne schicken."
+   ],
+   [
+    "📜",
+    "Er baute ein Gerät mit einer Membran, die beim Sprechen schwingt. Die Schwingungen steuerten einen elektrischen Strom."
+   ],
+   [
+    "📜",
+    "Im Oktober 1861 zeigte er es in Frankfurt. Er nannte es Telephon."
+   ],
+   [
+    "📜",
+    "Damit niemand an Absprache glaubt, sprach er einen unsinnigen Satz: Das Pferd frisst keinen Gurkensalat."
+   ],
+   [
+    "📜",
+    "Reis starb jung, sein Gerät setzte sich nicht durch. 1876 meldete Alexander Graham Bell in den USA sein Telefon zum Patent an."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum wählte Philipp Reis einen so unsinnigen Satz?",
+    "Damit niemand glaubt, der Satz sei vorher abgesprochen",
+    "Weil er Pferde und Salat mochte",
+    "Weil das Gerät nur kurze Wörter übertragen konnte",
+    4
+   ]
+  ],
+  "id": "telefon",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "LeMO (DHM): Oktober 1861, die Erfindung des Telefons",
+    "url": "https://www.dhm.de/lemo/rueckblick/lemo-rueckblick-oktober-2011-1861-die-erfindung-des-telefons-vor-150-jahren"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum hat der klassische Fußball 32 Felder?",
+  "s": "Warum hat der klassische Fußball 32 Felder?",
+  "k": "Sport",
+  "cards": [
+   [
+    "🏃",
+    "Früher bestanden Fußbälle aus länglichen Lederstreifen, wie ein Volleyball. Richtig rund waren sie nicht."
+   ],
+   [
+    "🏃",
+    "Dann kam eine clevere Form: 12 Fünfecke und 20 Sechsecke. Zusammen 32 Felder, fast schon eine Kugel."
+   ],
+   [
+    "🏃",
+    "Nur mit Sechsecken wird es flach wie ein Teppich. Erst die Fünfecke biegen die Fläche zur Kugel."
+   ],
+   [
+    "🏃",
+    "Bei der WM 1970 in Mexiko wurde der Ball weltberühmt: der Telstar. Schwarze Fünfecke, weiße Sechsecke, gut zu sehen im Schwarzweiß-Fernsehen."
+   ],
+   [
+    "🏃",
+    "Heute haben WM-Bälle oft viel weniger Teile, verklebt statt genäht. Aber gemalt wird der Fußball fast immer noch so."
+   ]
+  ],
+  "quiz": [
+   [
+    "Woraus besteht der klassische Fußball?",
+    "12 Fünfecken und 20 Sechsecken",
+    "32 gleich großen Sechsecken",
+    "16 Quadraten und 16 Dreiecken",
+    4
+   ]
+  ],
+  "id": "fussball",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Planet Wissen: Fußball und Geometrie",
+    "url": "https://www.planet-wissen.de/natur/forschung/mathematik/pwiewissensfrage120.html"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie entsteht ein Regenbogen?",
+  "s": "Wie entsteht ein Regenbogen?",
+  "k": "Erde",
+  "cards": [
+   [
+    "🌍",
+    "Für einen Regenbogen brauchst du zwei Dinge: Sonne und Regentropfen. Und die Sonne muss hinter dir stehen."
+   ],
+   [
+    "🌍",
+    "Sonnenlicht wirkt weiß, besteht aber aus allen Farben. Fällt es in einen Tropfen, wird es beim Eintreten gebrochen, also abgeknickt."
+   ],
+   [
+    "🌍",
+    "Jede Farbe knickt ein bisschen anders ab. Im Tropfen wird das Licht gespiegelt und kommt aufgefächert wieder heraus."
+   ],
+   [
+    "🌍",
+    "Zu dir kommt es in einem Winkel von etwa 42 Grad. Darum ist ein Regenbogen immer ein Kreisbogen um den Punkt gegenüber der Sonne."
+   ],
+   [
+    "🌍",
+    "Rot ist immer außen, Violett innen. Und jeder Mensch sieht seinen ganz eigenen Regenbogen, aus anderen Tropfen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wo muss die Sonne stehen, damit du einen Regenbogen siehst?",
+    "Hinter dir",
+    "Vor dir, direkt über dem Regen",
+    "Genau über deinem Kopf",
+    4
+   ]
+  ],
+  "id": "regenbogen",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Regenbogen",
+    "url": "https://de.wikipedia.org/wiki/Regenbogen"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum sieht der Mond mal rund, mal schmal aus?",
+  "s": "Warum sieht der Mond mal rund, mal schmal aus?",
+  "k": "Weltall",
+  "cards": [
+   [
+    "🚀",
+    "Der Mond leuchtet nicht selbst. Er wird von der Sonne angestrahlt, wie ein Ball von einer Lampe."
+   ],
+   [
+    "🚀",
+    "Dabei ist immer genau eine Hälfte des Mondes hell. Die Seite, die gerade zur Sonne zeigt."
+   ],
+   [
+    "🚀",
+    "Der Mond kreist um die Erde. Je nachdem, wo er steht, sehen wir mehr oder weniger von seiner hellen Seite."
+   ],
+   [
+    "🚀",
+    "Steht er zwischen Erde und Sonne, sehen wir nur die dunkle Seite: Neumond. Steht er gegenüber, sehen wir die ganze helle Seite: Vollmond."
+   ],
+   [
+    "🚀",
+    "Ein ganzer Durchlauf dauert gut 29 Tage. Daher kommt auch unser Wort Monat."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum sehen wir bei Neumond den Mond nicht?",
+    "Er zeigt uns seine unbeleuchtete Seite",
+    "Der Schatten der Erde verdeckt ihn",
+    "Er ist dann am weitesten weg",
+    4
+   ]
+  ],
+  "id": "mondphasen",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Mondphase",
+    "url": "https://de.wikipedia.org/wiki/Mondphase"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum weinen wir beim Zwiebelschneiden?",
+  "s": "Warum weinen wir beim Zwiebelschneiden?",
+  "k": "Körper",
+  "cards": [
+   [
+    "🫀",
+    "Solange die Zwiebel ganz ist, passiert nichts. Erst beim Schneiden werden ihre Zellen zerstört."
+   ],
+   [
+    "🫀",
+    "Dann treffen Stoffe aufeinander, die sonst getrennt sind. Dabei entsteht ein reizendes Gas."
+   ],
+   [
+    "🫀",
+    "Das Gas steigt auf und erreicht deine Augen. Dort reizt es die Nerven, und es brennt."
+   ],
+   [
+    "🫀",
+    "Dein Körper reagiert sofort: Er bildet Tränen. Sie sollen den Reizstoff wegspülen."
+   ],
+   [
+    "🫀",
+    "Ein Trick: Kühle die Zwiebel vorher im Kühlschrank. Und nimm ein scharfes Messer, das zerdrückt weniger Zellen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum tränen die Augen beim Zwiebelschneiden?",
+    "Beim Schneiden entsteht ein Gas, das die Augen reizt",
+    "Der Saft der Zwiebel spritzt direkt ins Auge",
+    "Der Geruch macht traurig",
+    4
+   ]
+  ],
+  "id": "zwiebel",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Küchenzwiebel",
+    "url": "https://de.wikipedia.org/wiki/K%C3%BCchenzwiebel"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum schwitzen wir?",
+  "s": "Warum schwitzen wir?",
+  "k": "Körper",
+  "cards": [
+   [
+    "🫀",
+    "Dein Körper fühlt sich bei etwa 37 Grad am wohlsten. Beim Sport oder in der Hitze wird es ihm zu warm."
+   ],
+   [
+    "🫀",
+    "Dann schalten sich Millionen kleiner Schweißdrüsen ein. Sie geben Wasser auf die Haut ab."
+   ],
+   [
+    "🫀",
+    "Der Trick ist nicht der Schweiß selbst, sondern sein Verdunsten. Dafür braucht er Wärme, und die holt er sich aus deiner Haut."
+   ],
+   [
+    "🫀",
+    "So kühlt dich das Verdunsten ab. Wie nach dem Schwimmen, wenn du nass im Wind stehst."
+   ],
+   [
+    "🫀",
+    "Ist die Luft feucht und schwül, verdunstet Schweiß schlecht. Darum fühlt sich Schwüle so viel heißer an."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wodurch kühlt Schweiß den Körper?",
+    "Durch das Verdunsten auf der Haut",
+    "Weil Schweiß kälter ist als Wasser",
+    "Weil er die Haut vor der Sonne abschirmt",
+    4
+   ]
+  ],
+  "id": "schwitzen",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Schweiß",
+    "url": "https://de.wikipedia.org/wiki/Schwei%C3%9F"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Verdunstungskälte",
+    "url": "https://de.wikipedia.org/wiki/Verdunstungsk%C3%A4lte"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie macht Seife die Hände sauber?",
+  "s": "Wie macht Seife die Hände sauber?",
+  "k": "Alltag",
+  "cards": [
+   [
+    "💡",
+    "Viel Schmutz auf den Händen ist fettig. Und Fett lässt sich mit Wasser allein kaum abwaschen."
+   ],
+   [
+    "💡",
+    "Seife besteht aus besonderen Teilchen. Ein Ende mag Wasser, das andere Ende mag Fett."
+   ],
+   [
+    "💡",
+    "Die Fett-Enden bohren sich in den Schmutz. Die Wasser-Enden zeigen nach außen."
+   ],
+   [
+    "💡",
+    "So wird der Schmutz in winzige Kügelchen verpackt. Die kann das Wasser einfach wegspülen."
+   ],
+   [
+    "💡",
+    "Wichtig ist die Zeit: 20 bis 30 Sekunden einseifen. Auch zwischen den Fingern und an den Daumen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum hilft Seife gegen fettigen Schmutz?",
+    "Ihre Teilchen verbinden sich mit Fett und mit Wasser",
+    "Sie macht das Wasser heißer",
+    "Sie löst den Schmutz in Luft auf",
+    4
+   ]
+  ],
+  "id": "seife",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Seife",
+    "url": "https://de.wikipedia.org/wiki/Seife"
+   },
+   {
+    "publisher": "",
+    "title": "infektionsschutz.de: Händewaschen",
+    "url": "https://www.infektionsschutz.de/haendewaschen"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum taut Salz das Eis?",
+  "s": "Warum taut Salz das Eis?",
+  "k": "Alltag",
+  "cards": [
+   [
+    "💡",
+    "Reines Wasser gefriert bei null Grad. Dann ordnen sich seine Teilchen zu festem Eis."
+   ],
+   [
+    "💡",
+    "Streut man Salz darauf, löst es sich im Wasser auf. Die Salzteilchen stören die Wasserteilchen beim Ordnen."
+   ],
+   [
+    "💡",
+    "Salzwasser gefriert darum erst bei tieferen Temperaturen. Man sagt: Der Gefrierpunkt wird gesenkt."
+   ],
+   [
+    "💡",
+    "Normales Streusalz wirkt etwa bis minus zehn Grad. Ist es kälter, hilft es kaum noch."
+   ],
+   [
+    "💡",
+    "Aber Salz schadet Bäumen, Böden und Hundepfoten. Darum ist es in vielen Städten für Privatleute verboten. Sand oder Splitt helfen auch."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum schmilzt Eis, wenn man Salz streut?",
+    "Salzwasser gefriert erst bei tieferen Temperaturen",
+    "Salz wird beim Auflösen heiß",
+    "Salz macht das Eis schwerer",
+    4
+   ]
+  ],
+  "id": "streusalz",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Quarks: Darum ist Streusalz schlecht für die Umwelt",
+    "url": "https://www.quarks.de/?p=9242"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Gefrierpunktserniedrigung",
+    "url": "https://de.wikipedia.org/wiki/Gefrierpunktserniedrigung"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum frieren Pinguine nicht an den Füßen?",
+  "s": "Warum frieren Pinguine nicht an den Füßen?",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Kaiserpinguine stehen wochenlang auf dem Eis. Bei Kälte bis minus 50 Grad, und das barfuß."
+   ],
+   [
+    "🐾",
+    "Ihr Trick: Die Füße dürfen kalt sein. Kalte Füße geben kaum Wärme ans Eis ab. Und sie frieren nicht fest."
+   ],
+   [
+    "🐾",
+    "In den Beinen liegen warme und kalte Adern dicht nebeneinander. Das nennt man ein Wundernetz."
+   ],
+   [
+    "🐾",
+    "Das warme Blut, das nach unten fließt, gibt seine Wärme an das kalte Blut ab, das hochfließt. So bleibt die Wärme im Körper."
+   ],
+   [
+    "🐾",
+    "Und wird es richtig kalt, kuscheln sie sich eng zusammen. Sie wechseln dabei ab, wer innen im Warmen steht."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie verhindern Pinguine, dass sie über die Füße zu viel Wärme verlieren?",
+    "Das Blut gibt seine Wärme schon im Bein wieder ab, die Füße bleiben kalt",
+    "Sie haben dicke Federn an den Füßen",
+    "Sie stehen immer auf einem Bein",
+    4
+   ]
+  ],
+  "id": "pinguin",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Planet Wissen: Wieso können Pinguine barfuß auf dem Eis stehen?",
+    "url": "https://www.planet-wissen.de/natur/voegel/pinguine/barfuss-auf-eis-100.html"
+   },
+   {
+    "publisher": "",
+    "title": "Wikipedia: Wundernetz",
+    "url": "https://de.wikipedia.org/wiki/Wundernetz"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Der erste Motorflug der Welt",
+  "s": "Der erste Motorflug der Welt",
+  "k": "Geschichte",
+  "cards": [
+   [
+    "📜",
+    "Orville und Wilbur Wright hatten in den USA eine Fahrradwerkstatt. Ihr Traum: ein Flugzeug mit Motor."
+   ],
+   [
+    "📜",
+    "Jahrelang testeten sie Gleitflieger und bauten sogar einen eigenen Windkanal. Ihre wichtigste Idee: das Flugzeug in der Luft steuern können."
+   ],
+   [
+    "📜",
+    "Am 17. Dezember 1903 war es so weit, bei Kitty Hawk am Strand. Orville lag auf dem Flügel, Wilbur lief nebenher."
+   ],
+   [
+    "📜",
+    "Der erste Flug dauerte nur 12 Sekunden. Er reichte etwa 37 Meter weit. Kürzer als die Flügel eines heutigen Jumbojets."
+   ],
+   [
+    "📜",
+    "Am selben Tag schaffte Wilbur schon 59 Sekunden. Nur 66 Jahre später landeten Menschen auf dem Mond."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie lange dauerte der erste Motorflug der Brüder Wright?",
+    "12 Sekunden",
+    "12 Minuten",
+    "2 Stunden",
+    4
+   ]
+  ],
+  "id": "wright",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Brüder Wright",
+    "url": "https://de.wikipedia.org/wiki/Br%C3%BCder_Wright"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Abseits einfach erklärt",
+  "s": "Abseits einfach erklärt",
+  "k": "Sport",
+  "cards": [
+   [
+    "🏃",
+    "Ohne Abseits könnte ein Stürmer einfach vor dem Tor warten. Die Regel sorgt dafür, dass das Spiel offen bleibt."
+   ],
+   [
+    "🏃",
+    "Abseits steht, wer beim Pass näher am gegnerischen Tor ist als Ball und vorletzter Gegner. Meist ist der letzte Gegner der Torwart."
+   ],
+   [
+    "🏃",
+    "Entscheidend ist der Moment, in dem der Ball gespielt wird. Nicht, wo der Stürmer steht, wenn er ihn annimmt."
+   ],
+   [
+    "🏃",
+    "In der eigenen Hälfte gibt es kein Abseits. Und auf gleicher Höhe ist auch kein Abseits."
+   ],
+   [
+    "🏃",
+    "Bei Einwurf, Eckstoß und Abstoß gilt die Regel nicht. Und strafbar ist Abseits erst, wenn der Spieler ins Spiel eingreift."
+   ]
+  ],
+  "quiz": [
+   [
+    "Ein Stürmer steht beim Pass auf gleicher Höhe mit dem vorletzten Verteidiger. Ist das Abseits?",
+    "Nein, gleiche Höhe ist kein Abseits",
+    "Ja, gleiche Höhe ist immer Abseits",
+    "Nur wenn der Torwart im Tor steht",
+    4
+   ]
+  ],
+  "id": "abseits",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Bundesliga: Abseits im Fußball einfach erklärt",
+    "url": "https://www.bundesliga.com/de/faq/wie-sehen-die-fussball-regeln-aus/abseits-im-fussball-einfach-erklaert-23048"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum nicht alle Eier in einen Korb?",
+  "s": "Warum nicht alle Eier in einen Korb?",
+  "k": "Geld",
+  "cards": [
+   [
+    "💶",
+    "Trägst du alle Eier in einem Korb und stolperst, sind alle kaputt. Mit Geld ist es genauso."
+   ],
+   [
+    "💶",
+    "Steckst du alles in eine Firma und sie hat Probleme, ist viel weg. Das ist ein Klumpenrisiko."
+   ],
+   [
+    "💶",
+    "Stell dir zwei Firmen vor: Eine verkauft Eis, eine Regenschirme. Im Sommer läuft das Eis, im Regen die Schirme."
+   ],
+   [
+    "💶",
+    "Besitzt du beide, gleichen sich gute und schlechte Zeiten oft aus. Das nennt man Streuung oder Diversifikation."
+   ],
+   [
+    "💶",
+    "Ein breiter ETF steckt dein Geld auf einen Schlag in hunderte Firmen. Risiko verschwindet nie ganz, aber es wird kleiner."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum ist Streuung beim Anlegen sinnvoll?",
+    "Verluste einzelner Firmen fallen weniger ins Gewicht",
+    "Man bekommt garantiert mehr Zinsen",
+    "Dann kann man gar kein Geld mehr verlieren",
+    4
+   ]
+  ],
+  "id": "streuung",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "SIX: Wie Diversifikation das Portfoliorisiko senkt",
+    "url": "https://www.six-group.com/de/investing/education/investment-knowledge/articles/how-diversification-helps-reduce-portfolio-risk.html"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum ist das Meer salzig?",
+  "s": "Warum ist das Meer salzig?",
+  "k": "Erde",
+  "cards": [
+   [
+    "🌍",
+    "Flüsse schmecken nicht salzig. Aber genau sie bringen das Salz ins Meer."
+   ],
+   [
+    "🌍",
+    "Regen löst winzige Mengen Salz aus Gestein. Flüsse tragen es mit, Jahr für Jahr, seit Jahrmillionen."
+   ],
+   [
+    "🌍",
+    "Im Meer verdunstet das Wasser in der Sonne. Das Salz verdunstet aber nicht mit. Es bleibt zurück."
+   ],
+   [
+    "🌍",
+    "So hat sich im Meer viel Salz angesammelt. Im Schnitt rund 35 Gramm pro Liter, etwa zwei Esslöffel."
+   ],
+   [
+    "🌍",
+    "Im Toten Meer ist es fast zehnmal so viel. Darum kann man dort auf dem Wasser liegen wie auf einer Luftmatratze."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum wird das Meer salzig, obwohl Flüsse süß schmecken?",
+    "Flüsse bringen Spuren von Salz, und beim Verdunsten bleibt es im Meer zurück",
+    "Salz fällt mit dem Regen direkt ins Meer",
+    "Fische geben Salz ans Wasser ab",
+    4
+   ]
+  ],
+  "id": "meersalz",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Meerwasser",
+    "url": "https://de.wikipedia.org/wiki/Meerwasser"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum fliegt ein Flugzeug?",
+  "s": "Warum fliegt ein Flugzeug?",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Ein großes Passagierflugzeug wiegt mehrere hundert Tonnen. Was hält es oben? Die Tragflächen."
+   ],
+   [
+    "⚙️",
+    "Der Flügel ist leicht schräg gestellt und gewölbt. Er lenkt die Luft, die an ihm vorbeiströmt, nach unten."
+   ],
+   [
+    "⚙️",
+    "Drückt der Flügel Luft nach unten, drückt die Luft den Flügel nach oben. Wie deine Hand, wenn du sie aus dem fahrenden Auto hältst."
+   ],
+   [
+    "⚙️",
+    "Dabei entsteht über dem Flügel ein Unterdruck, darunter ein Überdruck. Beides zusammen ergibt den Auftrieb."
+   ],
+   [
+    "⚙️",
+    "Damit das reicht, braucht das Flugzeug Tempo. Darum rollt es vor dem Start so lange über die Startbahn."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was erzeugt beim Flugzeug den Auftrieb?",
+    "Die Flügel lenken Luft nach unten, dadurch werden sie nach oben gedrückt",
+    "Die Triebwerke schieben das Flugzeug nach oben",
+    "Warme Luft im Rumpf macht das Flugzeug leichter",
+    4
+   ]
+  ],
+  "id": "flugzeug",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Dynamischer Auftrieb",
+    "url": "https://de.wikipedia.org/wiki/Dynamischer_Auftrieb"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie weit ist das Gewitter weg?",
+  "s": "Wie weit ist das Gewitter weg?",
+  "k": "Erde",
+  "cards": [
+   [
+    "🌍",
+    "Ein Blitz erhitzt die Luft in einem Augenblick auf rund 30.000 Grad. Sie dehnt sich explosionsartig aus. Das hören wir als Donner."
+   ],
+   [
+    "🌍",
+    "Licht ist fast unvorstellbar schnell. Den Blitz siehst du sofort. Schall ist viel langsamer: rund 340 Meter pro Sekunde."
+   ],
+   [
+    "🌍",
+    "Zähl also die Sekunden zwischen Blitz und Donner. Drei Sekunden sind ungefähr ein Kilometer."
+   ],
+   [
+    "🌍",
+    "Neun Sekunden heißt: Das Gewitter ist rund drei Kilometer weg."
+   ],
+   [
+    "🌍",
+    "Aber Achtung: Blitze können über zehn Kilometer weit einschlagen. Hörst du Donner, such dir Schutz, zum Beispiel in einem Haus oder Auto."
+   ]
+  ],
+  "quiz": [
+   [
+    "Zwischen Blitz und Donner vergehen 6 Sekunden. Wie weit ist das Gewitter etwa weg?",
+    "Rund 2 Kilometer",
+    "Rund 6 Kilometer",
+    "Rund 200 Meter",
+    4
+   ]
+  ],
+  "id": "gewitter",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Donner",
+    "url": "https://de.wikipedia.org/wiki/Donner"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Was kostet dich eine Entscheidung wirklich?",
+  "s": "Was kostet dich eine Entscheidung wirklich?",
+  "k": "Geld",
+  "cards": [
+   [
+    "💶",
+    "Du hast 50 Euro und einen freien Samstag. Konzert oder neue Schuhe?"
+   ],
+   [
+    "💶",
+    "Wählst du das Konzert, kosten dich nicht nur die 50 Euro. Du verzichtest auch auf die Schuhe."
+   ],
+   [
+    "💶",
+    "Das, worauf du verzichtest, nennt man Opportunitätskosten. Sie stehen auf keinem Kassenbon."
+   ],
+   [
+    "💶",
+    "Das gilt auch für Zeit. Wer abends jobbt statt lernt, bekommt Geld, gibt aber Lernzeit dafür her."
+   ],
+   [
+    "💶",
+    "Merke: Frag nicht nur, was etwas kostet. Frag auch: Was ist die beste Alternative, die ich dafür aufgebe?"
+   ]
+  ],
+  "quiz": [
+   [
+    "Was sind Opportunitätskosten?",
+    "Der Wert der besten Alternative, auf die du verzichtest",
+    "Die Gebühren, die beim Bezahlen anfallen",
+    "Die Steuer, die auf einen Kauf aufgeschlagen wird",
+    4
+   ]
+  ],
+  "id": "opportunitaet",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Opportunitätskosten",
+    "url": "https://de.wikipedia.org/wiki/Opportunit%C3%A4tskosten"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum sind Konzertkarten so schnell teuer?",
+  "s": "Warum sind Konzertkarten so schnell teuer?",
+  "k": "Geld",
+  "cards": [
+   [
+    "💶",
+    "Ein beliebtes Konzert, 10.000 Plätze. Und 100.000 Leute wollen hin."
+   ],
+   [
+    "💶",
+    "Steigt der Preis, wollen weniger Leute kaufen. Das ist die Nachfrage: Je teurer, desto weniger."
+   ],
+   [
+    "💶",
+    "Beim Angebot ist es umgekehrt: Je höher der Preis, desto mehr wird angeboten. Nur die Halle ist voll: Mehr als 10.000 Plätze gehen nicht."
+   ],
+   [
+    "💶",
+    "Wo sich beide Kurven treffen, liegt der Gleichgewichtspreis. Bei diesem Preis passen Angebot und Nachfrage genau zusammen."
+   ],
+   [
+    "💶",
+    "Verkauft der Veranstalter darunter, sind die Karten sofort weg. Und auf Weiterverkaufsplattformen tauchen sie teurer wieder auf."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was passiert, wenn viel mehr Leute eine Karte wollen, als es Plätze gibt?",
+    "Der Preis steigt, bis Angebot und Nachfrage zusammenpassen",
+    "Der Preis sinkt, damit alle eine Karte bekommen",
+    "Der Preis bleibt immer gleich, egal wie viele wollen",
+    4
+   ]
+  ],
+  "id": "angebot",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Marktgleichgewicht",
+    "url": "https://de.wikipedia.org/wiki/Marktgleichgewicht"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum schwimmt ein Schiff aus Stahl?",
+  "s": "Warum schwimmt ein Schiff aus Stahl?",
+  "k": "Technik",
+  "cards": [
+   [
+    "⚙️",
+    "Ein Stahlklotz geht im Wasser sofort unter. Ein Riesenschiff aus Stahl aber schwimmt. Wie geht das?"
+   ],
+   [
+    "⚙️",
+    "Alles, was ins Wasser taucht, verdrängt Wasser. Und das Wasser drückt mit genau so viel Kraft zurück, wie das verdrängte Wasser wiegt."
+   ],
+   [
+    "⚙️",
+    "Das hat schon Archimedes vor über 2.000 Jahren beschrieben."
+   ],
+   [
+    "⚙️",
+    "Der Trick des Schiffs: Es ist hohl und innen voller Luft. So verdrängt es sehr viel Wasser, ohne selbst so schwer zu sein."
+   ],
+   [
+    "⚙️",
+    "Je mehr man lädt, desto tiefer sinkt es ein. Eine Markierung am Rumpf zeigt, wie tief es höchstens eintauchen darf."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum schwimmt ein Schiff aus Stahl, ein Stahlklotz aber nicht?",
+    "Der hohle Rumpf verdrängt so viel Wasser, wie das Schiff wiegt",
+    "Stahl wird im Salzwasser leichter",
+    "Die Schiffsschraube hält es an der Oberfläche",
+    4
+   ]
+  ],
+  "id": "schiff",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Archimedisches Prinzip",
+    "url": "https://de.wikipedia.org/wiki/Archimedisches_Prinzip"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie Elefanten mit den Füßen hören",
+  "s": "Wie Elefanten mit den Füßen hören",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Elefanten verständigen sich mit tiefem Grollen. Vieles davon ist so tief, dass wir Menschen es gar nicht hören."
+   ],
+   [
+    "🐾",
+    "Das Grollen reist nicht nur durch die Luft. Es läuft auch als feine Erschütterung durch den Boden."
+   ],
+   [
+    "🐾",
+    "In ihren Füßen und im Rüssel haben Elefanten empfindliche Tastkörperchen. Damit spüren sie die Schwingungen."
+   ],
+   [
+    "🐾",
+    "Forschende sahen, wie Herden plötzlich erstarren. Sie verlagern ihr Gewicht nach vorn und drücken die Füße in den Boden."
+   ],
+   [
+    "🐾",
+    "Gemessen wurden solche Bodenwellen über mehr als zwei Kilometer. Vielleicht reichen sie noch viel weiter."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wie können Elefanten Artgenossen wahrnehmen, die sie nicht hören?",
+    "Sie spüren Schwingungen im Boden mit Füßen und Rüssel",
+    "Sie riechen sie über viele Kilometer",
+    "Sie sehen sie mit besonders scharfen Augen",
+    4
+   ]
+  ],
+  "id": "elefant",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Physics World: Elephants turn to seismic communication",
+    "url": "https://physicsworld.com/a/elephants-turn-to-seismic-communication/"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816601,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum leuchten Glühwürmchen?",
+  "s": "Warum leuchten Glühwürmchen?",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Eine warme Sommernacht im Juni. Kleine Lichter schweben über der Wiese. Das sind Leuchtkäfer, auch Glühwürmchen genannt."
+   ],
+   [
+    "🐾",
+    "Das Licht entsteht durch eine chemische Reaktion im Hinterleib. Ein Leuchtstoff reagiert mit Sauerstoff."
+   ],
+   [
+    "🐾",
+    "Dabei wird fast keine Wärme frei. Man spricht von kaltem Licht, ganz anders als bei einer alten Glühbirne."
+   ],
+   [
+    "🐾",
+    "Das Leuchten ist eine Botschaft: Hier bin ich! Damit finden Männchen und Weibchen zueinander."
+   ],
+   [
+    "🐾",
+    "Viele Arten blinken in einem eigenen Rhythmus. So erkennen sie Partner der eigenen Art, wie an einem Lichtcode."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wozu leuchten Glühwürmchen vor allem?",
+    "Um Partner der eigenen Art zu finden",
+    "Um im Dunkeln den Weg zu sehen",
+    "Um sich an kalten Nächten zu wärmen",
+    4
+   ]
+  ],
+  "id": "gluehwurm",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Leuchtkäfer",
+    "url": "https://de.wikipedia.org/wiki/Leuchtk%C3%A4fer"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Die erste Programmiererin der Welt",
+  "s": "Die erste Programmiererin der Welt",
+  "k": "Geschichte",
+  "cards": [
+   [
+    "📜",
+    "London, 19. Jahrhundert. Ada Lovelace, Tochter des Dichters Lord Byron. Ihre Mutter lässt sie Mathematik lernen."
+   ],
+   [
+    "📜",
+    "Ada lernt Charles Babbage kennen. Er plant eine mechanische Rechenmaschine, die Analytical Engine."
+   ],
+   [
+    "📜",
+    "1843 übersetzt Ada einen Artikel über die Maschine. Ihre eigenen Anmerkungen werden dreimal so lang wie der Text."
+   ],
+   [
+    "📜",
+    "Darin steht eine Schritt-für-Schritt-Anleitung für die Maschine. Sie gilt als eines der ersten Computerprogramme."
+   ],
+   [
+    "📜",
+    "Ada ahnte sogar: Solche Maschinen könnten mehr als rechnen, etwa Musik verarbeiten. Gebaut wurde die Maschine nie. Eine Programmiersprache trägt heute ihren Namen: Ada."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wofür ist Ada Lovelace berühmt?",
+    "Sie schrieb eine der ersten Anleitungen für eine Rechenmaschine",
+    "Sie baute den ersten funktionierenden Computer",
+    "Sie erfand die Glühbirne",
+    4
+   ]
+  ],
+  "id": "lovelace",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Ada Lovelace",
+    "url": "https://de.wikipedia.org/wiki/Ada_Lovelace"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum haben Golfbälle Dellen?",
+  "s": "Warum haben Golfbälle Dellen?",
+  "k": "Sport",
+  "cards": [
+   [
+    "🏃",
+    "Golfer merkten früher etwas Seltsames. Alte, zerkratzte Bälle flogen weiter als neue, glatte."
+   ],
+   [
+    "🏃",
+    "Fliegt ein glatter Ball, reißt die Luft hinten früh ab. Dahinter entsteht ein großer Sog, der den Ball bremst."
+   ],
+   [
+    "🏃",
+    "Die Dellen wirbeln die Luft direkt an der Oberfläche auf. Dadurch bleibt sie länger am Ball haften."
+   ],
+   [
+    "🏃",
+    "Der Sog dahinter wird kleiner, der Ball wird weniger gebremst. Etwas mehr Reibung, aber viel weniger Bremswirkung."
+   ],
+   [
+    "🏃",
+    "Ein glatter Ball flöge nur etwa halb so weit. Darum haben Golfbälle meist 300 bis 500 Dellen."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum fliegt ein Golfball mit Dellen weiter?",
+    "Die Luft bleibt länger am Ball, der bremsende Sog dahinter wird kleiner",
+    "Die Dellen machen den Ball leichter",
+    "Die Dellen speichern Luft wie kleine Ballons",
+    4
+   ]
+  ],
+  "id": "golfball",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Scientific American: How do dimples in golf balls affect their flight?",
+    "url": "https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie macht die Mikrowelle Essen warm?",
+  "s": "Wie macht die Mikrowelle Essen warm?",
+  "k": "Alltag",
+  "cards": [
+   [
+    "💡",
+    "Um 1945 steht ein Ingenieur vor einem Radargerät. Plötzlich ist der Schokoriegel in seiner Tasche geschmolzen."
+   ],
+   [
+    "💡",
+    "Das Gerät sendet Mikrowellen aus. In der Mikrowelle schwingen sie rund 2,4 Milliarden Mal pro Sekunde."
+   ],
+   [
+    "💡",
+    "Wassermoleküle haben ein Plus- und ein Minus-Ende. Die Wellen zerren sie ständig hin und her. Diese Bewegung wird zu Wärme."
+   ],
+   [
+    "💡",
+    "Die Wellen dringen nur ein paar Zentimeter tief ein. Das Innere wird von außen nach innen mit erwärmt. Darum soll man zwischendurch umrühren."
+   ],
+   [
+    "💡",
+    "Die erste Mikrowelle war fast zwei Meter hoch. Sie wog rund 340 Kilo."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was erwärmt die Mikrowelle vor allem?",
+    "Wassermoleküle, die von den Wellen hin und her gedreht werden",
+    "Die Luft im Garraum, die dann das Essen erhitzt",
+    "Das Metall der Wände, das die Hitze abstrahlt",
+    4
+   ]
+  ],
+  "id": "mikrowelle",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Mikrowellenherd",
+    "url": "https://de.wikipedia.org/wiki/Mikrowellenherd"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie macht ein Kühlschrank kalt?",
+  "s": "Wie macht ein Kühlschrank kalt?",
+  "k": "Alltag",
+  "cards": [
+   [
+    "💡",
+    "Ein Kühlschrank macht eigentlich keine Kälte. Er pumpt Wärme aus dem Inneren nach draußen."
+   ],
+   [
+    "💡",
+    "Kennst du das Frösteln nach dem Schwimmen? Wasser, das verdunstet, nimmt Wärme mit. Genau dieser Trick steckt im Kühlschrank."
+   ],
+   [
+    "💡",
+    "Ein Kältemittel kreist durch Rohre. Innen verdampft es und schluckt dabei Wärme."
+   ],
+   [
+    "💡",
+    "Der Kompressor presst den Dampf zusammen. Dadurch wird er heiß. Hinten am Gitter gibt er die Wärme an die Küche ab."
+   ],
+   [
+    "💡",
+    "Darum ist die Rückseite eines Kühlschranks warm. Und eine offene Tür kühlt die Küche nicht, sie heizt sie sogar."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was macht ein Kühlschrank eigentlich?",
+    "Er befördert Wärme von innen nach außen",
+    "Er erzeugt Kälte und bläst sie hinein",
+    "Er saugt die warme Luft ab und ersetzt sie",
+    4
+   ]
+  ],
+  "id": "kuehlschrank",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Kühlschrank",
+    "url": "https://de.wikipedia.org/wiki/K%C3%BChlschrank"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Was ist eigentlich Muskelkater?",
+  "s": "Was ist eigentlich Muskelkater?",
+  "k": "Körper",
+  "cards": [
+   [
+    "🫀",
+    "Lange hieß es: Muskelkater kommt von Milchsäure. Das gilt heute als widerlegt."
+   ],
+   [
+    "🫀",
+    "Schuld sind winzige Risse in den Muskelfasern. Der Körper repariert sie mit einer kleinen Entzündung."
+   ],
+   [
+    "🫀",
+    "Darum kommt der Schmerz erst später. Meist nach einem halben Tag, am stärksten nach ein bis drei Tagen."
+   ],
+   [
+    "🫀",
+    "Besonders fies: Bergab laufen oder langsames Absetzen. Dabei bremst der Muskel, während er gedehnt wird."
+   ],
+   [
+    "🫀",
+    "Die gute Nachricht: Der Muskel lernt dazu. Beim nächsten Mal fällt der Kater meist viel schwächer aus."
+   ]
+  ],
+  "quiz": [
+   [
+    "Woher kommt Muskelkater nach heutigem Wissen?",
+    "Von winzigen Rissen in den Muskelfasern",
+    "Von Milchsäure, die sich im Muskel staut",
+    "Von zu wenig Wasser im Muskel",
+    4
+   ]
+  ],
+  "id": "muskelkater",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Muskelkater",
+    "url": "https://de.wikipedia.org/wiki/Muskelkater"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum siehst du dein Loch im Auge nicht?",
+  "s": "Warum siehst du dein Loch im Auge nicht?",
+  "k": "Körper",
+  "cards": [
+   [
+    "🫀",
+    "Hinten im Auge liegt die Netzhaut mit Millionen Sehzellen."
+   ],
+   [
+    "🫀",
+    "An einer Stelle verlässt der Sehnerv das Auge. Dort gibt es keine Sehzellen, also einen blinden Fleck."
+   ],
+   [
+    "🫀",
+    "Halte das linke Auge zu und schau auf das Kreuz. Bewegst du dich näher, verschwindet der Punkt daneben."
+   ],
+   [
+    "🫀",
+    "Im Alltag merkst du davon nichts. Das Gehirn füllt die Lücke mit dem, was drumherum ist. Und das zweite Auge sieht die Stelle ja."
+   ],
+   [
+    "🫀",
+    "Entdeckt hat das der Franzose Edme Mariotte. Um 1660 beschrieb er ihn als Erster."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum fällt dir der blinde Fleck im Alltag nicht auf?",
+    "Das Gehirn füllt die Lücke und das andere Auge deckt sie ab",
+    "Weil er nur im Dunkeln auftritt",
+    "Weil er bei Erwachsenen zuwächst",
+    4
+   ]
+  ],
+  "id": "blinderfleck",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Blinder Fleck",
+    "url": "https://de.wikipedia.org/wiki/Blinder_Fleck_(Auge)"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Was steckt wirklich im Kamelhöcker?",
+  "s": "Was steckt wirklich im Kamelhöcker?",
+  "k": "Tiere",
+  "cards": [
+   [
+    "🐾",
+    "Viele denken, im Höcker ist Wasser. Falsch. Darin steckt Fett."
+   ],
+   [
+    "🐾",
+    "Das Fett ist eine Energiereserve für magere Zeiten. Und weil es nur oben liegt, kann der restliche Körper Wärme besser abgeben."
+   ],
+   [
+    "🐾",
+    "Das Wasser ist im Blut und im Gewebe. Findet ein Kamel Wasser, trinkt es in wenigen Minuten über 100 Liter."
+   ],
+   [
+    "🐾",
+    "Das schafft kaum ein anderes Tier. Kamele haben ovale rote Blutkörperchen, die so viel Wasser aushalten."
+   ],
+   [
+    "🐾",
+    "Und tagsüber lässt das Kamel seinen Körper heißer werden. So muss es weniger schwitzen und spart Wasser."
+   ]
+  ],
+  "quiz": [
+   [
+    "Wozu dient der Kamelhöcker hauptsächlich?",
+    "Er speichert Fett als Energiereserve",
+    "Er speichert Wasser für die Wüste",
+    "Er schützt die Wirbelsäule vor Schlägen",
+    4
+   ]
+  ],
+  "id": "kamel",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Kamele",
+    "url": "https://de.wikipedia.org/wiki/Kamele"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum werden Blätter im Herbst bunt?",
+  "s": "Warum werden Blätter im Herbst bunt?",
+  "k": "Natur",
+  "cards": [
+   [
+    "🌱",
+    "Im Sommer ist ein Blatt voller Chlorophyll. Der grüne Farbstoff fängt Sonnenlicht für die Fotosynthese."
+   ],
+   [
+    "🌱",
+    "Darunter stecken schon das ganze Jahr Gelb und Orange. Man sieht sie nur nicht, weil das Grün sie überdeckt."
+   ],
+   [
+    "🌱",
+    "Im Herbst baut der Baum das Chlorophyll ab. Wertvolle Stoffe wie Stickstoff holt er zurück in Stamm und Wurzeln."
+   ],
+   [
+    "🌱",
+    "Das Rot entsteht dagegen neu. Manche Bäume bilden dafür im Herbst extra Farbstoffe."
+   ],
+   [
+    "🌱",
+    "Danach wirft der Baum die Blätter ab. Im Winter kommt er an das gefrorene Wasser im Boden kaum heran. Ohne Blätter verdunstet er viel weniger."
+   ]
+  ],
+  "quiz": [
+   [
+    "Woher kommt das Gelb im Herbstlaub?",
+    "Es war schon im Blatt und wird sichtbar, wenn das Grün verschwindet",
+    "Der Frost färbt die Blätter gelb",
+    "Der Baum malt die Blätter mit neuem Farbstoff gelb an",
+    4
+   ]
+  ],
+  "id": "herbstlaub",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Laubfärbung",
+    "url": "https://de.wikipedia.org/wiki/Laubf%C3%A4rbung"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Folgen Sonnenblumen wirklich der Sonne?",
+  "s": "Folgen Sonnenblumen wirklich der Sonne?",
+  "k": "Natur",
+  "cards": [
+   [
+    "🌱",
+    "Junge Sonnenblumen tun das wirklich. Morgens schauen sie nach Osten, abends nach Westen."
+   ],
+   [
+    "🌱",
+    "Und nachts drehen sie sich zurück nach Osten. Gesteuert von einer inneren Uhr."
+   ],
+   [
+    "🌱",
+    "Der Trick: Tagsüber wächst die Ostseite des Stängels schneller, nachts die Westseite."
+   ],
+   [
+    "🌱",
+    "Erwachsene Blüten hören damit auf. Sie bleiben fest nach Osten ausgerichtet."
+   ],
+   [
+    "🌱",
+    "Der Grund: Die Morgensonne wärmt sie früh auf. Warme Blüten bekamen im Versuch fünfmal so viel Besuch von Insekten."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum schauen erwachsene Sonnenblumen nach Osten?",
+    "Die Morgensonne wärmt sie und lockt mehr Insekten an",
+    "Weil sie dort am meisten Regen abbekommen",
+    "Weil sie sich nachts an den Mond hängen",
+    4
+   ]
+  ],
+  "id": "sonnenblume",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "UC Davis: Sunflowers Move by the Clock",
+    "url": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Wie Schimmel die Medizin veränderte",
+  "s": "Wie Schimmel die Medizin veränderte",
+  "k": "Geschichte",
+  "cards": [
+   [
+    "📜",
+    "London, 1928. Alexander Fleming kommt aus dem Urlaub zurück. Er hatte Bakterienschalen herumstehen lassen."
+   ],
+   [
+    "📜",
+    "Auf einer Schale wächst ein Schimmelpilz. Und rund um den Pilz sind die Bakterien verschwunden."
+   ],
+   [
+    "📜",
+    "Der Pilz gibt einen Stoff ab, der Bakterien tötet. Fleming nennt ihn Penicillin."
+   ],
+   [
+    "📜",
+    "Erst über zehn Jahre später gelingt es anderen Forschern, es in großer Menge herzustellen. Im Zweiten Weltkrieg rettet es viele Verwundete."
+   ],
+   [
+    "📜",
+    "1945 gibt es den Nobelpreis. Für Fleming, Howard Florey und Ernst Chain."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was bemerkte Fleming auf der Schale?",
+    "Rund um den Schimmel wuchsen keine Bakterien",
+    "Der Schimmel färbte die Bakterien blau",
+    "Die Bakterien fraßen den Schimmel auf",
+    4
+   ]
+  ],
+  "id": "fleming",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Nobelpreis 1945 Medizin",
+    "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum zählt man im Tennis 15, 30, 40?",
+  "s": "Warum zählt man im Tennis 15, 30, 40?",
+  "k": "Sport",
+  "cards": [
+   [
+    "🏃",
+    "Null, 15, 30, 40, Spiel. Kein anderer Sport zählt so seltsam."
+   ],
+   [
+    "🏃",
+    "Eine beliebte Erklärung: eine Uhr mit Viertelstunden. 15, 30, 45 Minuten, und bei 60 ist das Spiel gewonnen."
+   ],
+   [
+    "🏃",
+    "Aus 45 wurde vermutlich 40, weil es kürzer ist. Ganz sicher weiß das aber niemand."
+   ],
+   [
+    "🏃",
+    "Beim Einstand braucht man zwei Punkte Vorsprung. Das englische Wort Deuce kommt wohl vom französischen à deux."
+   ],
+   [
+    "🏃",
+    "Und Null heißt auf Englisch Love. Eine Theorie: vom französischen l’œuf, das Ei, weil eine Null wie ein Ei aussieht."
+   ]
+  ],
+  "quiz": [
+   [
+    "Was gilt beim Einstand im Tennis?",
+    "Man braucht zwei Punkte Vorsprung",
+    "Der nächste Punkt entscheidet sofort",
+    "Der Aufschläger gewinnt automatisch",
+    4
+   ]
+  ],
+  "id": "tennispunkte",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Tennis-Zählweise",
+    "url": "https://de.wikipedia.org/wiki/Tennis#Z%C3%A4hlweise"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
+ },
+ {
+  "t": "Warum fällt die ISS nicht runter?",
+  "s": "Warum fällt die ISS nicht runter?",
+  "k": "Weltall",
+  "cards": [
+   [
+    "🚀",
+    "Die Raumstation ISS fliegt rund 400 Kilometer über uns. Dort ist die Schwerkraft fast so stark wie am Boden."
+   ],
+   [
+    "🚀",
+    "Die ISS fällt also ständig. Aber sie ist so schnell, dass sie immer an der Erde vorbeifällt."
+   ],
+   [
+    "🚀",
+    "Dafür braucht sie rund 28.000 Kilometer pro Stunde. Einmal um die Erde dauert etwa 90 Minuten."
+   ],
+   [
+    "🚀",
+    "Darum schweben die Astronauten. Sie fallen mit der Station gemeinsam, nicht weil keine Schwerkraft da ist."
+   ],
+   [
+    "🚀",
+    "Ganz oben gibt es noch ein bisschen Luft, die bremst. Darum muss die ISS regelmäßig mit Triebwerken angehoben werden."
+   ]
+  ],
+  "quiz": [
+   [
+    "Warum schweben Astronauten in der ISS?",
+    "Sie fallen zusammen mit der Station um die Erde",
+    "Weil es dort oben keine Schwerkraft gibt",
+    "Weil die Station sich um sich selbst dreht",
+    4
+   ]
+  ],
+  "id": "iss",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "Wikipedia: Internationale Raumstation",
+    "url": "https://de.wikipedia.org/wiki/Internationale_Raumstation"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798829816602,
+  "review": {
+   "date": "2027-01-01",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
  }
 ]

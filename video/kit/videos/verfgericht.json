@@ -1,0 +1,118 @@
+{
+ "title": "Das Bundesverfassungsgericht",
+ "k": "Politik",
+ "pal": [
+  "#140a1e",
+  "#241236",
+  "#341c4e"
+ ],
+ "quiz": [
+  "Wie lange sind Verfassungsrichter im Amt?",
+  "Zwölf Jahre, ohne Wiederwahl",
+  "Auf Lebenszeit",
+  "Vier Jahre, wie der Bundestag"
+ ],
+ "sources": [
+  {
+   "t": "Bundesverfassungsgericht: Aufgaben und Organisation",
+   "u": "https://www.bundesverfassungsgericht.de/DE/DasBundesverfassungsgericht/AufgabenOrganisation/aufgaben-Organisation_artikel.html"
+  },
+  {
+   "t": "bpb: Bundesverfassungsgericht",
+   "u": "https://www.bpb.de/themen/politisches-system/24-deutschland/40457/bundesverfassungsgericht/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "court",
+   "p": {
+    "mode": "what"
+   },
+   "lines": [
+    "In *Karlsruhe* sitzt das höchste Gericht für unsere Verfassung, das Grundgesetz."
+   ]
+  },
+  {
+   "block": "court",
+   "p": {
+    "mode": "check"
+   },
+   "lines": [
+    "Es prüft zum Beispiel, ob ein *Gesetz* mit dem Grundgesetz vereinbar ist.",
+    "Wenn nicht, kann es das Gesetz stoppen."
+   ]
+  },
+  {
+   "block": "court",
+   "p": {
+    "mode": "judges"
+   },
+   "lines": [
+    "Dort arbeiten *16 Richterinnen und Richter* in zwei Senaten.",
+    "Die Hälfte wählt der Bundestag, die andere Hälfte der Bundesrat, jeweils mit *Zweidrittelmehrheit*."
+   ]
+  },
+  {
+   "block": "court",
+   "p": {
+    "mode": "term"
+   },
+   "lines": [
+    "Sie bleiben *zwölf Jahre* im Amt und dürfen *nicht wiedergewählt* werden.",
+    "So sollen sie unabhängig bleiben."
+   ]
+  },
+  {
+   "block": "court",
+   "p": {
+    "mode": "you"
+   },
+   "lines": [
+    "Auch du kannst dich an das Gericht wenden.",
+    "Mit einer *Verfassungsbeschwerde*, wenn der Staat deine Grundrechte verletzt."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/verfgericht-v0.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.99
+  },
+  {
+   "src": "audio/verfgericht-v1.mp3",
+   "at": [
+    0,
+    4.12
+   ],
+   "t1": 6.09
+  },
+  {
+   "src": "audio/verfgericht-v2.mp3",
+   "at": [
+    0,
+    4.01
+   ],
+   "t1": 8.91
+  },
+  {
+   "src": "audio/verfgericht-v3.mp3",
+   "at": [
+    0,
+    3.95
+   ],
+   "t1": 5.43
+  },
+  {
+   "src": "audio/verfgericht-v4.mp3",
+   "at": [
+    0,
+    2.7
+   ],
+   "t1": 6.19
+  }
+ ],
+ "voiceName": "Bodi"
+}

@@ -1,0 +1,116 @@
+{
+ "title": "Wie kommt das Internet durch die Luft?",
+ "k": "Technik",
+ "pal": [
+  "#04182a",
+  "#082c48",
+  "#0e4266"
+ ],
+ "quiz": [
+  "Wie überträgt WLAN Daten?",
+  "Mit unsichtbaren Funkwellen",
+  "Über Lichtblitze durch die Luft",
+  "Über die Stromleitungen im Haus"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Wireless Local Area Network",
+   "u": "https://de.wikipedia.org/wiki/Wireless_Local_Area_Network"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "wifi",
+   "p": {
+    "mode": "router"
+   },
+   "lines": [
+    "Der *Router* bekommt das Internet über ein Kabel ins Haus.",
+    "Dann schickt er es per *Funk* weiter."
+   ]
+  },
+  {
+   "block": "wifi",
+   "p": {
+    "mode": "waves"
+   },
+   "lines": [
+    "Er verwandelt die Daten in unsichtbare *Funkwellen*.",
+    "Sie schwingen milliardenfach pro Sekunde, meist mit *2,4* oder *5 Gigahertz*."
+   ]
+  },
+  {
+   "block": "wifi",
+   "p": {
+    "mode": "code"
+   },
+   "lines": [
+    "Dein Handy fängt die Wellen auf und übersetzt sie zurück in *Nullen und Einsen*.",
+    "Und es funkt auch selbst zurück."
+   ]
+  },
+  {
+   "block": "wifi",
+   "p": {
+    "mode": "walls"
+   },
+   "lines": [
+    "Wände, Decken und besonders *Metall* schwächen die Wellen.",
+    "Darum ist das WLAN im Keller oft schlecht."
+   ]
+  },
+  {
+   "block": "wifi",
+   "p": {
+    "mode": "micro"
+   },
+   "lines": [
+    "Übrigens: Eine *Mikrowelle* arbeitet mit einer ähnlichen Frequenz.",
+    "Darum kann das WLAN stocken, wenn nebenan Essen warm gemacht wird."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/wlan-v0.mp3",
+   "at": [
+    0,
+    3.65
+   ],
+   "t1": 5.45
+  },
+  {
+   "src": "audio/wlan-v1.mp3",
+   "at": [
+    0,
+    3.41
+   ],
+   "t1": 8.11
+  },
+  {
+   "src": "audio/wlan-v2.mp3",
+   "at": [
+    0,
+    5.73
+   ],
+   "t1": 6.99
+  },
+  {
+   "src": "audio/wlan-v3.mp3",
+   "at": [
+    0,
+    3.61
+   ],
+   "t1": 5.7
+  },
+  {
+   "src": "audio/wlan-v4.mp3",
+   "at": [
+    0,
+    4.53
+   ],
+   "t1": 7.57
+  }
+ ],
+ "voiceName": "Bodi"
+}

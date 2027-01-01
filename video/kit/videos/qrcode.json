@@ -1,0 +1,120 @@
+{
+ "title": "Die Geschichte des QR-Codes",
+ "k": "Technik",
+ "pal": [
+  "#0a0a0a",
+  "#1a1a1a",
+  "#2a2a2a"
+ ],
+ "quiz": [
+  "Wofür wurde der QR-Code ursprünglich erfunden?",
+  "Um Autoteile in Fabriken schneller zu erfassen",
+  "Für Bahntickets",
+  "Für Speisekarten in Restaurants"
+ ],
+ "sources": [
+  {
+   "t": "Europäisches Patentamt: Masahiro Hara und das QR-Code-Team",
+   "u": "https://epo.org/learning-events/european-inventor/finalists/2014/hara.html"
+  },
+  {
+   "t": "IEEE Spectrum: How a board game inspired the QR code",
+   "u": "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "qr",
+   "p": {
+    "mode": "car"
+   },
+   "lines": [
+    "Japan, Anfang der 90er. In Autofabriken mussten Arbeiter an jedem Bauteil viele *Strichcodes* scannen.",
+    "Das dauerte."
+   ]
+  },
+  {
+   "block": "qr",
+   "p": {
+    "mode": "hara"
+   },
+   "lines": [
+    "Der Ingenieur Masahiro *Hara* bei der Firma *Denso* sollte etwas Besseres bauen.",
+    "*1994* war der QR-Code fertig. QR heißt *Quick Response*, schnelle Antwort."
+   ]
+  },
+  {
+   "block": "qr",
+   "p": {
+    "mode": "squares"
+   },
+   "lines": [
+    "Die drei großen *Quadrate* in den Ecken verraten dem Scanner sofort, wie der Code liegt.",
+    "Darum klappt es auch schräg."
+   ]
+  },
+  {
+   "block": "qr",
+   "p": {
+    "mode": "damage"
+   },
+   "lines": [
+    "Ein Teil der Punkte ist *Reserve*.",
+    "Selbst wenn ein Stück verschmutzt oder kaputt ist, lässt er sich oft noch lesen."
+   ]
+  },
+  {
+   "block": "qr",
+   "p": {
+    "mode": "free"
+   },
+   "lines": [
+    "Die Firma ließ jeden den Code *frei* nutzen.",
+    "Darum findest du ihn heute überall, von der Speisekarte bis zum Ticket."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/qrcode-v0.mp3",
+   "at": [
+    0,
+    7.71
+   ],
+   "t1": 8.37
+  },
+  {
+   "src": "audio/qrcode-v1.mp3",
+   "at": [
+    0,
+    5.03
+   ],
+   "t1": 12.59
+  },
+  {
+   "src": "audio/qrcode-v2.mp3",
+   "at": [
+    0,
+    5.77
+   ],
+   "t1": 6.84
+  },
+  {
+   "src": "audio/qrcode-v3.mp3",
+   "at": [
+    0,
+    2.37
+   ],
+   "t1": 6.44
+  },
+  {
+   "src": "audio/qrcode-v4.mp3",
+   "at": [
+    0,
+    3.37
+   ],
+   "t1": 6.88
+  }
+ ],
+ "voiceName": "Bodi"
+}

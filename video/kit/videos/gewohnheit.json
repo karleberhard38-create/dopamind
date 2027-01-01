@@ -1,0 +1,120 @@
+{
+ "title": "Wie lange dauert eine neue Gewohnheit?",
+ "k": "Psyche",
+ "pal": [
+  "#0f1a14",
+  "#1a3024",
+  "#264634"
+ ],
+ "quiz": [
+  "Was zeigte die Londoner Studie über Gewohnheiten?",
+  "Im Schnitt dauerte es 66 Tage, aber sehr unterschiedlich",
+  "Nach genau 21 Tagen sitzt jede Gewohnheit",
+  "Ein ausgelassener Tag macht alles wieder kaputt"
+ ],
+ "sources": [
+  {
+   "t": "UCL: How long does it take to form a habit?",
+   "u": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+  },
+  {
+   "t": "Scientific American: How Long Does It Really Take to Form a Habit?",
+   "u": "https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "habit2",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Oft heißt es: Nach *21 Tagen* ist eine neue Gewohnheit fest drin.",
+    "Diese Zahl stammt aber nicht aus einer Studie."
+   ]
+  },
+  {
+   "block": "habit2",
+   "p": {
+    "mode": "study"
+   },
+   "lines": [
+    "2009 hat ein Team in London das genauer getestet.",
+    "Die Teilnehmenden übten jeden Tag etwas Neues, zum Beispiel ein Stück Obst zum Mittagessen."
+   ]
+  },
+  {
+   "block": "habit2",
+   "p": {
+    "mode": "result"
+   },
+   "lines": [
+    "Im Schnitt dauerte es *66 Tage*, bis es automatisch lief.",
+    "Aber je nach Person und Gewohnheit zwischen *18* und über *200* Tagen."
+   ]
+  },
+  {
+   "block": "habit2",
+   "p": {
+    "mode": "cue"
+   },
+   "lines": [
+    "Am besten klappt es mit einem festen *Auslöser*.",
+    "Zum Beispiel: Nach dem Zähneputzen mache ich zehn Kniebeugen."
+   ]
+  },
+  {
+   "block": "habit2",
+   "p": {
+    "mode": "miss"
+   },
+   "lines": [
+    "Und wenn du mal einen Tag *auslässt*? Kein Drama.",
+    "Das hat in der Studie kaum geschadet. Wichtig ist, danach weiterzumachen."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/gewohnheit-v0.mp3",
+   "at": [
+    0,
+    4.22
+   ],
+   "t1": 6.87
+  },
+  {
+   "src": "audio/gewohnheit-v1.mp3",
+   "at": [
+    0,
+    4.37
+   ],
+   "t1": 9.27
+  },
+  {
+   "src": "audio/gewohnheit-v2.mp3",
+   "at": [
+    0,
+    4.37
+   ],
+   "t1": 8.49
+  },
+  {
+   "src": "audio/gewohnheit-v3.mp3",
+   "at": [
+    0,
+    4.15
+   ],
+   "t1": 6.78
+  },
+  {
+   "src": "audio/gewohnheit-v4.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 7.35
+  }
+ ],
+ "voiceName": "Bodi"
+}

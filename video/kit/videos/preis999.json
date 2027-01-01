@@ -1,0 +1,116 @@
+{
+ "title": "Warum kostet so vieles 9,99 €?",
+ "k": "Alltag",
+ "pal": [
+  "#1a0a14",
+  "#301424",
+  "#4a1e36"
+ ],
+ "quiz": [
+  "Wie heißt der Effekt, auf den 9,99-Preise setzen?",
+  "Linksziffern-Effekt",
+  "Ankereffekt beim Rabatt",
+  "Zinseszins-Effekt"
+ ],
+ "sources": [
+  {
+   "t": "Studie (PMC): Left-digit effect schwächer als gedacht",
+   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9387778/"
+  },
+  {
+   "t": "Frontiers (2026): Round, just-below and precise prices",
+   "u": "https://www.frontiersin.org/journals/behavioral-economics/articles/10.3389/frbhe.2026.1828446/full"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "p999",
+   "p": {
+    "mode": "see"
+   },
+   "lines": [
+    "9,99 € statt 10 €. Ein Cent Unterschied, aber überall im Laden."
+   ]
+  },
+  {
+   "block": "p999",
+   "p": {
+    "mode": "left"
+   },
+   "lines": [
+    "Die Idee: Wir lesen Preise von *links* nach rechts.",
+    "Und die erste Ziffer bleibt am stärksten hängen."
+   ]
+  },
+  {
+   "block": "p999",
+   "p": {
+    "mode": "feel"
+   },
+   "lines": [
+    "9,99 fühlt sich darum eher nach *neun* Euro an als nach zehn.",
+    "Man nennt das den *Linksziffern-Effekt*."
+   ]
+  },
+  {
+   "block": "p999",
+   "p": {
+    "mode": "sale"
+   },
+   "lines": [
+    "Krumme Preise wirken außerdem wie ein *Angebot*, runde eher wie der normale Preis."
+   ]
+  },
+  {
+   "block": "p999",
+   "p": {
+    "mode": "truth"
+   },
+   "lines": [
+    "Aber: Neuere Studien finden den Effekt oft *kleiner* als gedacht.",
+    "Der beste Schutz: *aufrunden* und selbst kurz rechnen."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/preis999-v0.mp3",
+   "at": [
+    0
+   ],
+   "t1": 5.72
+  },
+  {
+   "src": "audio/preis999-v1.mp3",
+   "at": [
+    0,
+    3.74
+   ],
+   "t1": 5.72
+  },
+  {
+   "src": "audio/preis999-v2.mp3",
+   "at": [
+    0,
+    4.96
+   ],
+   "t1": 7.07
+  },
+  {
+   "src": "audio/preis999-v3.mp3",
+   "at": [
+    0
+   ],
+   "t1": 5.55
+  },
+  {
+   "src": "audio/preis999-v4.mp3",
+   "at": [
+    0,
+    3.69
+   ],
+   "t1": 6.65
+  }
+ ],
+ "voiceName": "Bodi"
+}
