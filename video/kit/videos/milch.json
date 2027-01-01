@@ -68,5 +68,47 @@
     "Dann kann sich keine dichte Haut bilden."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/milch-v0.mp3",
+   "at": [
+    0
+   ],
+   "t1": 4.52
+  },
+  {
+   "src": "audio/milch-v1.mp3",
+   "at": [
+    0,
+    2.94
+   ],
+   "t1": 5.42
+  },
+  {
+   "src": "audio/milch-v2.mp3",
+   "at": [
+    0,
+    3.2
+   ],
+   "t1": 5.55
+  },
+  {
+   "src": "audio/milch-v3.mp3",
+   "at": [
+    0,
+    4.97
+   ],
+   "t1": 6.07
+  },
+  {
+   "src": "audio/milch-v4.mp3",
+   "at": [
+    0,
+    4.48
+   ],
+   "t1": 6.13
+  }
+ ],
+ "voiceName": "Bodi"
 }

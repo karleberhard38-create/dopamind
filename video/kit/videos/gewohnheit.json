@@ -73,5 +73,48 @@
     "Das hat in der Studie kaum geschadet. Wichtig ist, danach weiterzumachen."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/gewohnheit-v0.mp3",
+   "at": [
+    0,
+    4.22
+   ],
+   "t1": 6.87
+  },
+  {
+   "src": "audio/gewohnheit-v1.mp3",
+   "at": [
+    0,
+    4.37
+   ],
+   "t1": 9.27
+  },
+  {
+   "src": "audio/gewohnheit-v2.mp3",
+   "at": [
+    0,
+    4.37
+   ],
+   "t1": 8.49
+  },
+  {
+   "src": "audio/gewohnheit-v3.mp3",
+   "at": [
+    0,
+    4.15
+   ],
+   "t1": 6.78
+  },
+  {
+   "src": "audio/gewohnheit-v4.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 7.35
+  }
+ ],
+ "voiceName": "Bodi"
 }

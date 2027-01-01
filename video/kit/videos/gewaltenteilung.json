@@ -72,5 +72,47 @@
     "Die drei Gewalten sollen sich gegenseitig *kontrollieren*."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/gewaltenteilung-v0.mp3",
+   "at": [
+    0,
+    5.85
+   ],
+   "t1": 7.57
+  },
+  {
+   "src": "audio/gewaltenteilung-v1.mp3",
+   "at": [
+    0
+   ],
+   "t1": 5.92
+  },
+  {
+   "src": "audio/gewaltenteilung-v2.mp3",
+   "at": [
+    0,
+    4.94
+   ],
+   "t1": 9.12
+  },
+  {
+   "src": "audio/gewaltenteilung-v3.mp3",
+   "at": [
+    0,
+    3.5
+   ],
+   "t1": 6.1
+  },
+  {
+   "src": "audio/gewaltenteilung-v4.mp3",
+   "at": [
+    0,
+    3.45
+   ],
+   "t1": 5.84
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -71,5 +71,46 @@
     "Der Jet zieht ihn die ganze Zeit wie eine *Schleppe* hinter sich her."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/ueberschall-v0.mp3",
+   "at": [
+    0,
+    4.49
+   ],
+   "t1": 6.23
+  },
+  {
+   "src": "audio/ueberschall-v1.mp3",
+   "at": [
+    0
+   ],
+   "t1": 5.41
+  },
+  {
+   "src": "audio/ueberschall-v2.mp3",
+   "at": [
+    0,
+    3.89
+   ],
+   "t1": 5.87
+  },
+  {
+   "src": "audio/ueberschall-v3.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.84
+  },
+  {
+   "src": "audio/ueberschall-v4.mp3",
+   "at": [
+    0,
+    3.13
+   ],
+   "t1": 6.57
+  }
+ ],
+ "voiceName": "Bodi"
 }

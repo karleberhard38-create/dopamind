@@ -73,5 +73,48 @@
     "Ein Kaffee am späten Nachmittag kann deshalb noch den *Schlaf* stören."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/koffein-v0.mp3",
+   "at": [
+    0,
+    4.71
+   ],
+   "t1": 6.84
+  },
+  {
+   "src": "audio/koffein-v1.mp3",
+   "at": [
+    0,
+    4.25
+   ],
+   "t1": 6.06
+  },
+  {
+   "src": "audio/koffein-v2.mp3",
+   "at": [
+    0,
+    3.3
+   ],
+   "t1": 6.93
+  },
+  {
+   "src": "audio/koffein-v3.mp3",
+   "at": [
+    0,
+    3.84
+   ],
+   "t1": 6.16
+  },
+  {
+   "src": "audio/koffein-v4.mp3",
+   "at": [
+    0,
+    5.25
+   ],
+   "t1": 8.49
+  }
+ ],
+ "voiceName": "Bodi"
 }

@@ -73,5 +73,48 @@
     "Darum fragt dich Dopamind später noch einmal nach dem, was du gelernt hast."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/vergessen-v0.mp3",
+   "at": [
+    0,
+    6.13
+   ],
+   "t1": 8.77
+  },
+  {
+   "src": "audio/vergessen-v1.mp3",
+   "at": [
+    0,
+    3.95
+   ],
+   "t1": 7.93
+  },
+  {
+   "src": "audio/vergessen-v2.mp3",
+   "at": [
+    0,
+    3.27
+   ],
+   "t1": 5.36
+  },
+  {
+   "src": "audio/vergessen-v3.mp3",
+   "at": [
+    0,
+    4.58
+   ],
+   "t1": 6.67
+  },
+  {
+   "src": "audio/vergessen-v4.mp3",
+   "at": [
+    0,
+    3.71
+   ],
+   "t1": 7.34
+  }
+ ],
+ "voiceName": "Bodi"
 }

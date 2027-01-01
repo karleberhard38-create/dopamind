@@ -71,5 +71,46 @@
     "Fehlt der Button, kannst du den Vertrag laut Gesetz *jederzeit ohne Frist* kündigen."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/kuendigung-v0.mp3",
+   "at": [
+    0,
+    3.75
+   ],
+   "t1": 7.31
+  },
+  {
+   "src": "audio/kuendigung-v1.mp3",
+   "at": [
+    0
+   ],
+   "t1": 8.42
+  },
+  {
+   "src": "audio/kuendigung-v2.mp3",
+   "at": [
+    0,
+    5.83
+   ],
+   "t1": 8.78
+  },
+  {
+   "src": "audio/kuendigung-v3.mp3",
+   "at": [
+    0,
+    2.97
+   ],
+   "t1": 4.33
+  },
+  {
+   "src": "audio/kuendigung-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 5.24
+  }
+ ],
+ "voiceName": "Bodi"
 }

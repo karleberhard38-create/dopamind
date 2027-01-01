@@ -68,5 +68,47 @@
     "Viele Hersteller raten: Das Handy nicht in der prallen Sonne oder auf dem heißen Armaturenbrett liegen lassen."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/akku-v0.mp3",
+   "at": [
+    0,
+    4.42
+   ],
+   "t1": 8.99
+  },
+  {
+   "src": "audio/akku-v1.mp3",
+   "at": [
+    0,
+    5.14
+   ],
+   "t1": 8.2
+  },
+  {
+   "src": "audio/akku-v2.mp3",
+   "at": [
+    0,
+    3.06
+   ],
+   "t1": 5.1
+  },
+  {
+   "src": "audio/akku-v3.mp3",
+   "at": [
+    0,
+    4.3
+   ],
+   "t1": 5.79
+  },
+  {
+   "src": "audio/akku-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 6.03
+  }
+ ],
+ "voiceName": "Bodi"
 }

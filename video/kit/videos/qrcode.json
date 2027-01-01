@@ -73,5 +73,48 @@
     "Darum findest du ihn heute überall, von der Speisekarte bis zum Ticket."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/qrcode-v0.mp3",
+   "at": [
+    0,
+    7.71
+   ],
+   "t1": 8.37
+  },
+  {
+   "src": "audio/qrcode-v1.mp3",
+   "at": [
+    0,
+    5.03
+   ],
+   "t1": 12.59
+  },
+  {
+   "src": "audio/qrcode-v2.mp3",
+   "at": [
+    0,
+    5.77
+   ],
+   "t1": 6.84
+  },
+  {
+   "src": "audio/qrcode-v3.mp3",
+   "at": [
+    0,
+    2.37
+   ],
+   "t1": 6.44
+  },
+  {
+   "src": "audio/qrcode-v4.mp3",
+   "at": [
+    0,
+    3.37
+   ],
+   "t1": 6.88
+  }
+ ],
+ "voiceName": "Bodi"
 }

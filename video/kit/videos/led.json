@@ -71,5 +71,46 @@
     "Und sie hält viel *länger*. Darum sind klassische Glühbirnen in der EU weitgehend aus dem Handel verschwunden."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/led-v0.mp3",
+   "at": [
+    0,
+    4.49
+   ],
+   "t1": 7.83
+  },
+  {
+   "src": "audio/led-v1.mp3",
+   "at": [
+    0
+   ],
+   "t1": 3.66
+  },
+  {
+   "src": "audio/led-v2.mp3",
+   "at": [
+    0,
+    3.69
+   ],
+   "t1": 9.26
+  },
+  {
+   "src": "audio/led-v3.mp3",
+   "at": [
+    0,
+    3.35
+   ],
+   "t1": 7.35
+  },
+  {
+   "src": "audio/led-v4.mp3",
+   "at": [
+    0
+   ],
+   "t1": 5.98
+  }
+ ],
+ "voiceName": "Bodi"
 }
