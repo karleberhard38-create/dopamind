@@ -1,0 +1,75 @@
+{
+ "title": "Warum knallt es, wenn ein Jet schneller als der Schall ist?",
+ "k": "Physik",
+ "pal": [
+  "#0a1a2e",
+  "#16304e",
+  "#22466e"
+ ],
+ "quiz": [
+  "Wann hört man den Überschallknall?",
+  "Wenn der Schallkegel des Jets über einen hinwegzieht",
+  "Nur genau in dem Moment, in dem er die Schallmauer durchbricht",
+  "Nur wenn der Jet landet"
+ ],
+ "sources": [
+  {
+   "t": "DLR: Die Schallmauer",
+   "u": "https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/schall/die-schallmauer"
+  },
+  {
+   "t": "Spektrum Lexikon der Physik: Überschallknall",
+   "u": "https://www.spektrum.de/lexikon/physik/ueberschallknall/14858"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "boom",
+   "p": {
+    "mode": "speed"
+   },
+   "lines": [
+    "Schall ist in der Luft etwa *1.200 Kilometer pro Stunde* schnell.",
+    "Das nennt man *Mach 1*."
+   ]
+  },
+  {
+   "block": "boom",
+   "p": {
+    "mode": "slow"
+   },
+   "lines": [
+    "Ein normales Flugzeug ist langsamer. Seine Schallwellen laufen ihm *voraus* und verteilen sich."
+   ]
+  },
+  {
+   "block": "boom",
+   "p": {
+    "mode": "faster"
+   },
+   "lines": [
+    "Fliegt ein Jet *schneller*, überholt er seine eigenen Schallwellen.",
+    "Sie stauen sich zu einem *Kegel* hinter ihm."
+   ]
+  },
+  {
+   "block": "boom",
+   "p": {
+    "mode": "bang"
+   },
+   "lines": [
+    "Wenn dieser Kegel über dich hinwegzieht, hörst du einen lauten *Knall*."
+   ]
+  },
+  {
+   "block": "boom",
+   "p": {
+    "mode": "myth"
+   },
+   "lines": [
+    "Der Knall entsteht nicht nur im Moment des Durchbrechens.",
+    "Der Jet zieht ihn die ganze Zeit wie eine *Schleppe* hinter sich her."
+   ]
+  }
+ ]
+}

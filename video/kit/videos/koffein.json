@@ -1,0 +1,77 @@
+{
+ "title": "Warum macht Kaffee wach?",
+ "k": "Körper",
+ "pal": [
+  "#1a0f08",
+  "#2e1a0e",
+  "#442614"
+ ],
+ "quiz": [
+  "Wie macht Koffein wach?",
+  "Es blockiert die Andockstellen für den Müdemacher Adenosin",
+  "Es liefert dem Körper zusätzliche Energie",
+  "Es lässt das Herz Zucker ins Gehirn pumpen"
+ ],
+ "sources": [
+  {
+   "t": "AOK: Koffein – so schnell und lang wirkt es",
+   "u": "https://www.aok.de/pk/magazin/koerper-psyche/herz-und-kreislauf/koffein-so-schnell-und-lang-wirkt-die-psychoaktive-substanz/"
+  },
+  {
+   "t": "Pharmazeutische Zeitung: Koffein",
+   "u": "https://www.pharmazeutische-zeitung.de/genussmittel-mit-pharmakologischer-wirkung-151867/seite/alle/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "caff",
+   "p": {
+    "mode": "tired"
+   },
+   "lines": [
+    "Den ganzen Tag über sammelt sich in deinem Gehirn ein Stoff namens *Adenosin*.",
+    "Je mehr davon da ist, desto *müder* wirst du."
+   ]
+  },
+  {
+   "block": "caff",
+   "p": {
+    "mode": "lock"
+   },
+   "lines": [
+    "Adenosin dockt an kleine *Andockstellen* der Nervenzellen an.",
+    "Wie ein Schlüssel, der in ein Schloss passt."
+   ]
+  },
+  {
+   "block": "caff",
+   "p": {
+    "mode": "block"
+   },
+   "lines": [
+    "Koffein sieht dem Adenosin sehr *ähnlich*.",
+    "Es setzt sich in dieselben Schlösser, schließt aber nicht auf."
+   ]
+  },
+  {
+   "block": "caff",
+   "p": {
+    "mode": "still"
+   },
+   "lines": [
+    "Die Müdigkeit ist also weiter da, sie wird nur *verdeckt*.",
+    "Darum kommt sie später oft mit voller Wucht zurück."
+   ]
+  },
+  {
+   "block": "caff",
+   "p": {
+    "mode": "half"
+   },
+   "lines": [
+    "Nach etwa *vier bis fünf Stunden* ist im Schnitt erst die Hälfte des Koffeins abgebaut.",
+    "Ein Kaffee am späten Nachmittag kann deshalb noch den *Schlaf* stören."
+   ]
+  }
+ ]
+}

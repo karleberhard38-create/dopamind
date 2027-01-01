@@ -1,0 +1,77 @@
+{
+ "title": "Was bedeutet der Lichtschutzfaktor?",
+ "k": "Gesundheit",
+ "pal": [
+  "#1a1408",
+  "#30260f",
+  "#4a3a18"
+ ],
+ "quiz": [
+  "Was bewirkt Nachcremen?",
+  "Es hält den Schutz aufrecht, verlängert die Zeit aber nicht",
+  "Es startet die Schutzzeit wieder ganz von vorn",
+  "Es verdoppelt den Lichtschutzfaktor"
+ ],
+ "sources": [
+  {
+   "t": "BfR & BfS: Sonnencreme und Co.",
+   "u": "https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/"
+  },
+  {
+   "t": "LGL Bayern: Fragen rund um Sonnenschutz",
+   "u": "https://www.lgl.bayern.de/produkte/kosmetika/kosmetische_mittel/et_sonnenschutz_faq.htm"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "spf",
+   "p": {
+    "mode": "uv"
+   },
+   "lines": [
+    "Sonnenlicht enthält unsichtbare *UV-Strahlung*.",
+    "Zu viel davon verbrennt die Haut: ein Sonnenbrand."
+   ]
+  },
+  {
+   "block": "spf",
+   "p": {
+    "mode": "own"
+   },
+   "lines": [
+    "Jede Haut hat eine *Eigenschutzzeit*, je nach Hauttyp etwa 5 bis 30 Minuten.",
+    "So lange geht es ohne Schutz gut, dann wird sie rot."
+   ]
+  },
+  {
+   "block": "spf",
+   "p": {
+    "mode": "factor"
+   },
+   "lines": [
+    "Der *Lichtschutzfaktor* verlängert diese Zeit, zumindest in der Theorie.",
+    "Mit Faktor 30 und 10 Minuten Eigenschutz wären es bis zu 300 Minuten."
+   ]
+  },
+  {
+   "block": "spf",
+   "p": {
+    "mode": "amount"
+   },
+   "lines": [
+    "Aber nur, wenn man *genug* aufträgt. Die meisten nehmen viel zu wenig.",
+    "Für den ganzen Körper brauchen Erwachsene etwa *vier Esslöffel*."
+   ]
+  },
+  {
+   "block": "spf",
+   "p": {
+    "mode": "again"
+   },
+   "lines": [
+    "Nachcremen hält den Schutz *aufrecht*, zum Beispiel nach dem Baden.",
+    "Aber es verlängert die Zeit *nicht*. Danach hilft nur Schatten."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "title": "Gewaltenteilung: Warum die Macht geteilt ist",
+ "k": "Politik",
+ "pal": [
+  "#0a1428",
+  "#142444",
+  "#1e3660"
+ ],
+ "quiz": [
+  "Was ist die Aufgabe der Judikative?",
+  "Recht sprechen, also die Gerichte",
+  "Gesetze beschließen",
+  "Gesetze ausführen, etwa durch die Polizei"
+ ],
+ "sources": [
+  {
+   "t": "bpb: Gewaltenteilung",
+   "u": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+  },
+  {
+   "t": "Bundestag: Prinzip der Gewaltenteilung",
+   "u": "https://www.bundestag.de/bundestag/aufgaben/rechtsgrundlagen/gewaltenteilung/246408"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "powers",
+   "p": {
+    "mode": "why"
+   },
+   "lines": [
+    "Wenn eine einzige Person Gesetze macht, sie durchsetzt und auch noch richtet, kann sie *alles*.",
+    "Genau das soll verhindert werden."
+   ]
+  },
+  {
+   "block": "powers",
+   "p": {
+    "mode": "mont"
+   },
+   "lines": [
+    "Der Philosoph *Montesquieu* beschrieb 1748, wie man die Macht des Staates *aufteilt*."
+   ]
+  },
+  {
+   "block": "powers",
+   "p": {
+    "mode": "three"
+   },
+   "lines": [
+    "Die *Legislative* macht die Gesetze, bei uns vor allem der Bundestag.",
+    "Die *Exekutive* führt sie aus: Regierung, Verwaltung, Polizei."
+   ]
+  },
+  {
+   "block": "powers",
+   "p": {
+    "mode": "court"
+   },
+   "lines": [
+    "Die *Judikative* sind die unabhängigen Gerichte.",
+    "Sie prüfen, ob alle sich an Recht und Gesetz halten."
+   ]
+  },
+  {
+   "block": "powers",
+   "p": {
+    "mode": "gg"
+   },
+   "lines": [
+    "Im *Grundgesetz* steht das in Artikel 20.",
+    "Die drei Gewalten sollen sich gegenseitig *kontrollieren*."
+   ]
+  }
+ ]
+}

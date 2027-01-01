@@ -1,0 +1,76 @@
+{
+ "title": "Was macht der Bundesrat?",
+ "k": "Politik",
+ "pal": [
+  "#1a0a0a",
+  "#301414",
+  "#4a1e1e"
+ ],
+ "quiz": [
+  "Wie viele Stimmen hat der Bundesrat insgesamt?",
+  "69",
+  "16",
+  "630"
+ ],
+ "sources": [
+  {
+   "t": "bpb: Bundesrat",
+   "u": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319988/bundesrat/"
+  },
+  {
+   "t": "Bundestag: Grundgesetz-Serie, Bundesrat",
+   "u": "https://www.bundestag.de/parlament/grundgesetz/gg-serie-05-bundesrat-634568"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "brat",
+   "p": {
+    "mode": "lands"
+   },
+   "lines": [
+    "Deutschland besteht aus *16 Bundesländern*.",
+    "Über den *Bundesrat* reden sie bei der Politik im Bund mit."
+   ]
+  },
+  {
+   "block": "brat",
+   "p": {
+    "mode": "who"
+   },
+   "lines": [
+    "Im Bundesrat sitzen keine gewählten Abgeordneten.",
+    "Sondern Mitglieder der *Landesregierungen*."
+   ]
+  },
+  {
+   "block": "brat",
+   "p": {
+    "mode": "votes"
+   },
+   "lines": [
+    "Zusammen haben sie *69 Stimmen*.",
+    "Jedes Land hat je nach Einwohnerzahl *3 bis 6* Stimmen."
+   ]
+  },
+  {
+   "block": "brat",
+   "p": {
+    "mode": "block"
+   },
+   "lines": [
+    "Ein Land muss seine Stimmen immer *einheitlich* abgeben, alle gleich."
+   ]
+  },
+  {
+   "block": "brat",
+   "p": {
+    "mode": "laws"
+   },
+   "lines": [
+    "Bei vielen Gesetzen, die die Länder betreffen, muss der Bundesrat *zustimmen*.",
+    "Ohne ihn geht es dann nicht."
+   ]
+  }
+ ]
+}

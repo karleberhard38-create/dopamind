@@ -1,0 +1,77 @@
+{
+ "title": "Was ist eigentlich eine Kalorie?",
+ "k": "Ernährung",
+ "pal": [
+  "#1c0b02",
+  "#34160a",
+  "#4e2210"
+ ],
+ "quiz": [
+  "Was liefert pro Gramm am meisten Energie?",
+  "Fett",
+  "Eiweiß",
+  "Kohlenhydrate"
+ ],
+ "sources": [
+  {
+   "t": "Wikipedia: Kalorie",
+   "u": "https://de.wikipedia.org/wiki/Kalorie"
+  },
+  {
+   "t": "Wikipedia: Physiologischer Brennwert",
+   "u": "https://de.wikipedia.org/wiki/Physiologischer_Brennwert"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "kcal",
+   "p": {
+    "mode": "energy"
+   },
+   "lines": [
+    "Eine *Kalorie* ist einfach ein Maß für *Energie*.",
+    "So wie Meter ein Maß für Länge ist."
+   ]
+  },
+  {
+   "block": "kcal",
+   "p": {
+    "mode": "water"
+   },
+   "lines": [
+    "Eine Kilokalorie ist die Energie, die man braucht, um *einen Liter Wasser* um *ein Grad* zu erwärmen.",
+    "Auf Packungen steht meist kcal."
+   ]
+  },
+  {
+   "block": "kcal",
+   "p": {
+    "mode": "macro"
+   },
+   "lines": [
+    "Ein Gramm *Fett* liefert etwa *9* kcal.",
+    "Ein Gramm *Kohlenhydrate* oder *Eiweiß* etwa *4* kcal."
+   ]
+  },
+  {
+   "block": "kcal",
+   "p": {
+    "mode": "rest"
+   },
+   "lines": [
+    "Dein Körper verbraucht Energie, selbst wenn du nur daliegst.",
+    "Herz, Atmung, Gehirn, alles braucht ständig Nachschub."
+   ]
+  },
+  {
+   "block": "kcal",
+   "p": {
+    "mode": "brain"
+   },
+   "lines": [
+    "Allein das *Gehirn* braucht etwa ein *Fünftel* dieser Energie.",
+    "Denken ist also echte Arbeit."
+   ]
+  }
+ ]
+}

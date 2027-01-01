@@ -2,9 +2,35 @@
  "voice": "Bodi",
  "videos": [
   {
-   "id": "echo",
-   "script": "video/kit/videos/echo.json",
+   "id": "koffein",
+   "script": "video/kit/videos/koffein.json",
    "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "vergessen",
+   "script": "video/kit/videos/vergessen.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
     [
      "models/gemini-3.8-flash-tts",
      "Bodi"
@@ -14,8 +40,26 @@
      "Kore"
     ],
     [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "gewohnheit",
+   "script": "video/kit/videos/gewohnheit.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
      "models/gemini-3.8-flash-lite-tts",
      "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
     ],
     [
      "models/gemini-2.5-pro-preview-tts",
@@ -24,108 +68,20 @@
    ]
   },
   {
-   "id": "blinzeln",
-   "script": "video/kit/videos/blinzeln.json",
+   "id": "aufschieben",
+   "script": "video/kit/videos/aufschieben.json",
    "tries": [
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Charon"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
     [
      "models/gemini-3.8-flash-lite-tts",
      "Bodi"
     ],
     [
-     "models/gemini-2.5-pro-preview-tts",
-     "Charon"
-    ]
-   ]
-  },
-  {
-   "id": "mwst",
-   "script": "video/kit/videos/mwst.json",
-   "tries": [
-    [
      "models/gemini-3.8-flash-tts",
      "Bodi"
     ],
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Leda"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Leda"
-    ]
-   ]
-  },
-  {
-   "id": "flamingo",
-   "script": "video/kit/videos/flamingo.json",
-   "tries": [
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Puck"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Puck"
-    ]
-   ]
-  },
-  {
-   "id": "mars",
-   "script": "video/kit/videos/mars.json",
-   "tries": [
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-2.5-flash-preview-tts",
-     "Aoede"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-2.5-pro-preview-tts",
-     "Aoede"
-    ]
-   ]
-  },
-  {
-   "id": "touch",
-   "script": "video/kit/videos/touch.json",
-   "tries": [
     [
      "models/gemini-2.5-flash-preview-tts",
      "Kore"
-    ],
-    [
-     "models/gemini-3.8-flash-tts",
-     "Bodi"
-    ],
-    [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
     ],
     [
      "models/gemini-2.5-pro-preview-tts",
@@ -134,79 +90,97 @@
    ]
   },
   {
-   "id": "roentgen",
-   "script": "video/kit/videos/roentgen.json",
+   "id": "sonnencreme",
+   "script": "video/kit/videos/sonnencreme.json",
    "tries": [
     [
      "models/gemini-3.8-flash-tts",
      "Bodi"
     ],
     [
-     "models/gemini-2.5-flash-preview-tts",
-     "Charon"
-    ],
-    [
      "models/gemini-3.8-flash-lite-tts",
      "Bodi"
     ],
     [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
-     "Charon"
+     "Kore"
     ]
    ]
   },
   {
-   "id": "tormass",
-   "script": "video/kit/videos/tormass.json",
+   "id": "kalorien",
+   "script": "video/kit/videos/kalorien.json",
    "tries": [
     [
-     "models/gemini-2.5-flash-preview-tts",
-     "Leda"
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
     ],
     [
      "models/gemini-3.8-flash-tts",
      "Bodi"
     ],
     [
-     "models/gemini-3.8-flash-lite-tts",
-     "Bodi"
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
     ],
     [
      "models/gemini-2.5-pro-preview-tts",
-     "Leda"
+     "Kore"
     ]
    ]
   },
   {
-   "id": "bergkalt",
-   "script": "video/kit/videos/bergkalt.json",
+   "id": "schlaflernen",
+   "script": "video/kit/videos/schlaflernen.json",
    "tries": [
     [
      "models/gemini-3.8-flash-tts",
      "Bodi"
     ],
     [
-     "models/gemini-2.5-flash-preview-tts",
-     "Puck"
-    ],
-    [
      "models/gemini-3.8-flash-lite-tts",
      "Bodi"
     ],
     [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
-     "Puck"
+     "Kore"
     ]
    ]
   },
   {
-   "id": "schnurren",
-   "script": "video/kit/videos/schnurren.json",
+   "id": "akku",
+   "script": "video/kit/videos/akku.json",
    "tries": [
     [
-     "models/gemini-2.5-flash-preview-tts",
-     "Aoede"
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
     ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "led",
+   "script": "video/kit/videos/led.json",
+   "tries": [
     [
      "models/gemini-3.8-flash-tts",
      "Bodi"
@@ -216,11 +190,257 @@
      "Bodi"
     ],
     [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
      "models/gemini-2.5-pro-preview-tts",
-     "Aoede"
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "qrcode",
+   "script": "video/kit/videos/qrcode.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "wlan",
+   "script": "video/kit/videos/wlan.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "induktion",
+   "script": "video/kit/videos/induktion.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "ueberschall",
+   "script": "video/kit/videos/ueberschall.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "preis999",
+   "script": "video/kit/videos/preis999.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "kuendigung",
+   "script": "video/kit/videos/kuendigung.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "milch",
+   "script": "video/kit/videos/milch.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "gewaltenteilung",
+   "script": "video/kit/videos/gewaltenteilung.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "bundesrat",
+   "script": "video/kit/videos/bundesrat.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "verfgericht",
+   "script": "video/kit/videos/verfgericht.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
+    ]
+   ]
+  },
+  {
+   "id": "gesetz",
+   "script": "video/kit/videos/gesetz.json",
+   "tries": [
+    [
+     "models/gemini-3.8-flash-lite-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-3.8-flash-tts",
+     "Bodi"
+    ],
+    [
+     "models/gemini-2.5-flash-preview-tts",
+     "Kore"
+    ],
+    [
+     "models/gemini-2.5-pro-preview-tts",
+     "Kore"
     ]
    ]
   }
  ],
- "run": "2026-12-31a"
+ "run": "2027-01-01a"
 }

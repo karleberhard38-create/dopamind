@@ -1,0 +1,75 @@
+{
+ "title": "Wie entsteht ein Gesetz?",
+ "k": "Politik",
+ "pal": [
+  "#0f1a14",
+  "#1a3024",
+  "#264634"
+ ],
+ "quiz": [
+  "Wer unterschreibt ein Gesetz ganz zum Schluss?",
+  "Der Bundespräsident",
+  "Der Bundesrat",
+  "Das Bundesverfassungsgericht"
+ ],
+ "sources": [
+  {
+   "t": "bpb: Wie ein Gesetz entsteht",
+   "u": "https://www.bpb.de/themen/politisches-system/24-deutschland/40463/wie-ein-gesetz-entsteht/"
+  },
+  {
+   "t": "Bundestag: Weg der Gesetzgebung",
+   "u": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "law",
+   "p": {
+    "mode": "idea"
+   },
+   "lines": [
+    "Ein neues Gesetz vorschlagen dürfen die *Bundesregierung*, der *Bundesrat* oder Abgeordnete aus dem *Bundestag*."
+   ]
+  },
+  {
+   "block": "law",
+   "p": {
+    "mode": "read"
+   },
+   "lines": [
+    "Im Bundestag wird der Entwurf meist in *drei Lesungen* beraten.",
+    "Dazwischen feilen Ausschüsse an den Details."
+   ]
+  },
+  {
+   "block": "law",
+   "p": {
+    "mode": "vote"
+   },
+   "lines": [
+    "Am Ende *stimmt* der Bundestag ab.",
+    "Bei einer Mehrheit geht das Gesetz weiter zum Bundesrat."
+   ]
+  },
+  {
+   "block": "law",
+   "p": {
+    "mode": "brat"
+   },
+   "lines": [
+    "Der Bundesrat muss manchen Gesetzen *zustimmen*, bei anderen kann er *Einspruch* einlegen."
+   ]
+  },
+  {
+   "block": "law",
+   "p": {
+    "mode": "sign"
+   },
+   "lines": [
+    "Zum Schluss *unterschreibt* der Bundespräsident.",
+    "Das Gesetz wird im *Bundesgesetzblatt* veröffentlicht und tritt in Kraft."
+   ]
+  }
+ ]
+}

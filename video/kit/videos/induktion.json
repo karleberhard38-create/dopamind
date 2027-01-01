@@ -1,0 +1,77 @@
+{
+ "title": "Warum bleibt das Induktionsfeld kühl?",
+ "k": "Physik",
+ "pal": [
+  "#140a1e",
+  "#241236",
+  "#341c4e"
+ ],
+ "quiz": [
+  "Wo entsteht beim Induktionsherd die Hitze?",
+  "Im Topfboden selbst",
+  "In einer glühenden Platte unter dem Glas",
+  "In der Luft über dem Herd"
+ ],
+ "sources": [
+  {
+   "t": "AEG: Wie funktioniert ein Induktionskochfeld?",
+   "u": "https://www.aeg.de/kitchen/cooking/hobs/induction-hob/"
+  },
+  {
+   "t": "EnBW: Induktionsherd erklärt",
+   "u": "https://www.enbw.com/blog/wohnen/energie-sparen/induktionsherd-kochen-mit-dem-turbo-boost/"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "induct",
+   "p": {
+    "mode": "odd"
+   },
+   "lines": [
+    "Beim Induktionsherd wird das Essen heiß, die Kochfläche daneben bleibt aber eher *kühl*.",
+    "Wie geht das?"
+   ]
+  },
+  {
+   "block": "induct",
+   "p": {
+    "mode": "coil"
+   },
+   "lines": [
+    "Unter dem Glas liegt eine *Kupferspule*.",
+    "Durch sie fließt Wechselstrom und erzeugt ein schnell wechselndes *Magnetfeld*."
+   ]
+  },
+  {
+   "block": "induct",
+   "p": {
+    "mode": "eddy"
+   },
+   "lines": [
+    "Das Magnetfeld erzeugt im Topfboden kleine kreisende Ströme, *Wirbelströme*.",
+    "Dadurch wird der *Topf selbst* heiß."
+   ]
+  },
+  {
+   "block": "induct",
+   "p": {
+    "mode": "pot"
+   },
+   "lines": [
+    "Das klappt nur mit Töpfen, die *magnetisch* sind, etwa aus Eisen.",
+    "Test: Bleibt ein *Magnet* am Boden haften, passt der Topf."
+   ]
+  },
+  {
+   "block": "induct",
+   "p": {
+    "mode": "warm"
+   },
+   "lines": [
+    "Warm wird das Glas nur durch den heißen Topf darauf.",
+    "Nach dem Kochen also trotzdem vorsichtig sein."
+   ]
+  }
+ ]
+}
