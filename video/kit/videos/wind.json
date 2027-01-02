@@ -73,5 +73,48 @@
     "Gemessen wird seine Stärke in *Beaufort*: ab 9 ist es ein Sturm, bei 12 ein *Orkan*."
    ]
   }
- ]
+ ],
+ "audio": [
+  {
+   "src": "audio/wind-v0.mp3",
+   "at": [
+    0,
+    2.22
+   ],
+   "t1": 7.13
+  },
+  {
+   "src": "audio/wind-v1.mp3",
+   "at": [
+    0,
+    6.67
+   ],
+   "t1": 10.13
+  },
+  {
+   "src": "audio/wind-v2.mp3",
+   "at": [
+    0,
+    4.79
+   ],
+   "t1": 11.08
+  },
+  {
+   "src": "audio/wind-v3.mp3",
+   "at": [
+    0,
+    6.84
+   ],
+   "t1": 9.53
+  },
+  {
+   "src": "audio/wind-v4.mp3",
+   "at": [
+    0,
+    5.52
+   ],
+   "t1": 10.95
+  }
+ ],
+ "voiceName": "Bodi"
 }
