@@ -1,0 +1,120 @@
+{
+ "title": "Wie entsteht Wind?",
+ "k": "Erde",
+ "pal": [
+  "#0a1a2e",
+  "#16304e",
+  "#22466e"
+ ],
+ "quiz": [
+  "In welche Richtung strömt die Luft, wenn Wind entsteht?",
+  "Vom Hochdruck zum Tiefdruck",
+  "Vom Tiefdruck zum Hochdruck",
+  "Immer vom Meer zum Land"
+ ],
+ "sources": [
+  {
+   "t": "wetterdienst.de: Lexikon Wind",
+   "u": "https://www.wetterdienst.de/Service/Lexikon/Wind"
+  },
+  {
+   "t": "wetter.de: Wetterlexikon – Was ist Wind?",
+   "u": "https://www.wetter.de/cms/wetterlexikon-was-ist-wind-2398761.html"
+  }
+ ],
+ "scenes": [
+  {
+   "block": "windb",
+   "p": {
+    "mode": "sun"
+   },
+   "lines": [
+    "Alles beginnt mit der *Sonne*.",
+    "Sie erwärmt die Erde ungleichmäßig. Land wird zum Beispiel *schneller* warm als Wasser."
+   ]
+  },
+  {
+   "block": "windb",
+   "p": {
+    "mode": "rise"
+   },
+   "lines": [
+    "Über warmem Boden wird auch die Luft warm. Sie *dehnt sich aus*, wird leichter und *steigt auf*.",
+    "Am Boden entsteht so ein Gebiet mit weniger Luftdruck: ein *Tief*."
+   ]
+  },
+  {
+   "block": "windb",
+   "p": {
+    "mode": "flow"
+   },
+   "lines": [
+    "Kühlere Luft ist schwerer und drückt stärker: ein *Hoch*.",
+    "Die Luft strömt vom Hoch ins Tief, bis der Druck ausgeglichen ist. Diese strömende Luft ist *Wind*."
+   ]
+  },
+  {
+   "block": "windb",
+   "p": {
+    "mode": "sea"
+   },
+   "lines": [
+    "Am Strand kannst du das spüren. Tagsüber ist das Land wärmer, also weht der Wind *vom Meer* her.",
+    "Nachts kühlt das Land schneller ab, dann dreht er sich um."
+   ]
+  },
+  {
+   "block": "windb",
+   "p": {
+    "mode": "turn"
+   },
+   "lines": [
+    "Weil sich die Erde dreht, wird der Wind abgelenkt, bei uns im Norden nach *rechts*.",
+    "Gemessen wird seine Stärke in *Beaufort*: ab 9 ist es ein Sturm, bei 12 ein *Orkan*."
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/wind-v0.mp3",
+   "at": [
+    0,
+    2.22
+   ],
+   "t1": 7.13
+  },
+  {
+   "src": "audio/wind-v1.mp3",
+   "at": [
+    0,
+    6.67
+   ],
+   "t1": 10.13
+  },
+  {
+   "src": "audio/wind-v2.mp3",
+   "at": [
+    0,
+    4.79
+   ],
+   "t1": 11.08
+  },
+  {
+   "src": "audio/wind-v3.mp3",
+   "at": [
+    0,
+    6.84
+   ],
+   "t1": 9.53
+  },
+  {
+   "src": "audio/wind-v4.mp3",
+   "at": [
+    0,
+    5.52
+   ],
+   "t1": 10.95
+  }
+ ],
+ "voiceName": "Bodi"
+}

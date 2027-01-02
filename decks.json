@@ -16867,5 +16867,63 @@
    "rounds": 1,
    "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
   }
+ },
+ {
+  "t": "Wie entsteht Wind?",
+  "s": "Wie entsteht Wind?",
+  "k": "Erde",
+  "cards": [
+   [
+    "🌍",
+    "Alles beginnt mit der Sonne. Sie erwärmt die Erde ungleichmäßig. Land wird zum Beispiel schneller warm als Wasser."
+   ],
+   [
+    "🌍",
+    "Über warmem Boden wird auch die Luft warm. Sie dehnt sich aus, wird leichter und steigt auf. Am Boden entsteht so ein Gebiet mit weniger Luftdruck: ein Tief."
+   ],
+   [
+    "🌍",
+    "Kühlere Luft ist schwerer und drückt stärker: ein Hoch. Die Luft strömt vom Hoch ins Tief, bis der Druck ausgeglichen ist. Diese strömende Luft ist Wind."
+   ],
+   [
+    "🌍",
+    "Am Strand kannst du das spüren. Tagsüber ist das Land wärmer, also weht der Wind vom Meer her. Nachts kühlt das Land schneller ab, dann dreht er sich um."
+   ],
+   [
+    "🌍",
+    "Weil sich die Erde dreht, wird der Wind abgelenkt, bei uns im Norden nach rechts. Gemessen wird seine Stärke in Beaufort: ab 9 ist es ein Sturm, bei 12 ein Orkan."
+   ]
+  ],
+  "quiz": [
+   [
+    "In welche Richtung strömt die Luft, wenn Wind entsteht?",
+    "Vom Hochdruck zum Tiefdruck",
+    "Vom Tiefdruck zum Hochdruck",
+    "Immer vom Meer zum Land",
+    4
+   ]
+  ],
+  "id": "wind",
+  "prod": null,
+  "sources": [
+   {
+    "publisher": "",
+    "title": "wetterdienst.de: Lexikon Wind",
+    "url": "https://www.wetterdienst.de/Service/Lexikon/Wind"
+   },
+   {
+    "publisher": "",
+    "title": "wetter.de: Wetterlexikon – Was ist Wind?",
+    "url": "https://www.wetter.de/cms/wetterlexikon-was-ist-wind-2398761.html"
+   }
+  ],
+  "status": "approved",
+  "ts": 1798881501944,
+  "review": {
+   "date": "2027-01-02",
+   "facts": "pass",
+   "rounds": 1,
+   "method": "Aus dem geprüften Video-Skript übernommen (Fakten vorher mit Quellen abgeglichen)."
+  }
  }
 ]
